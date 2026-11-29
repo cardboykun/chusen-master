@@ -35,6 +35,16 @@
       syncWatchButtons();
     }
   }
+  // X の速報のリンク（…#l-<抽選のid>）で来た人を、その抽選のカードへ連れていく（目当てのお店をすぐ見つけられるように）
+  let target = decodeURIComponent((location.hash.match(/^#l-(.+)$/) || [])[1] || "");
+  function mark() {
+    if (!target) return;
+    const el = [...sec.querySelectorAll(".card[data-lid]")].find((c) => c.dataset.lid === target);
+    if (el) el.classList.add("is-target");
+    return el;
+  }
   render();
-  setInterval(render, 60000);
+  const first = mark();
+  if (first) requestAnimationFrame(() => first.scrollIntoView({ block: "start" }));
+  setInterval(() => { render(); mark(); }, 60000);
 })();

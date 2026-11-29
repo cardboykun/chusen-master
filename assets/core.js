@@ -120,7 +120,7 @@
       : `<span class="badge cond">条件：${c.map(esc).join("・")}</span>`;
     const forms = (l.forms || []).filter((f) => FORM[f]);
     const formBadge = forms.length ? forms.map((f) => `<span class="badge form">${FORM[f]}</span>`).join("") : `<span class="badge muted">販売形態：不明</span>`;
-    return `<li class="card ${st === "closed" ? "is-closed" : ""} ${urgent ? "is-urgent" : ""}">
+    return `<li class="card ${st === "closed" ? "is-closed" : ""} ${urgent ? "is-urgent" : ""}" data-lid="${esc(l.id)}">
       <div class="card-main">
         <div class="card-top">${opts.isNew ? `<span class="badge new">NEW</span>` : ""}<span class="badge ${st}">${stLabel}</span><span class="badge method">${METHOD[l.method] || esc(l.method)}</span></div>
         <h3>${storeHref(l) ? `<a href="${storeHref(l)}">${esc(l.store)}</a>` : esc(l.store)}</h3>
