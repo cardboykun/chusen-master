@@ -47,7 +47,7 @@
     $("#stat-upcoming").textContent = upcoming.length;
 
     $("#today").hidden = !today.length;
-    $("#today-list").innerHTML = today.map((l) => `<li>${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">` : `<a href="lotteries.html">`}${esc(l.store)}</a><span>${fmt(l.end).split(" ")[1]} まで</span><b>${left(l.end, now)}</b></li>`).join("");
+    $("#today-list").innerHTML = today.map((l) => `<li>${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">` : `<a href="lotteries.html">`}${esc(l.store)}</a><span>${fmt(l.end).split(" ")[1]} まで</span><b>${left(l.end, now)}</b><small class="tl-prod">${l.products.map(esc).join(" / ")}</small></li>`).join(""); // 商品名は2行目（2026-11-29 持ち主の希望）
 
     const tiles = allProducts(now).map((p) => tile(p, now));
     tiles.sort((a, b) => (b.active > 0) - (a.active > 0));
