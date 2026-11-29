@@ -1,7 +1,7 @@
 // マイ抽選のページ：応募予定・結果待ち・当選・落選を、このブラウザの中だけで管理する（サーバーには送らない）。
 // X への共有は Web インテント（押すと文面入りの投稿画面が開く）。共有文には当サイトのページへのリンクを入れる。
 (() => {
-  const { MY_STATUS, myLoad, mySave, myRemove, statusOf, fmt, left, esc, METHOD, BASE, toast, track } = window.CM;
+  const { MY_STATUS, myLoad, mySave, myAdd, myRemove, statusOf, fmt, left, esc, METHOD, BASE, toast, track } = window.CM;
   const $ = (s) => document.querySelector(s);
   const PAGES = window.PAGES || { stores: [] };
   const ORDER = ["plan", "applied", "won", "lost"];
@@ -213,6 +213,45 @@
     toast(n ? `${n}件の記録を読み込みました` : "新しく読み込む記録はありませんでした");
   });
 
+  // X の速報などのリンク（my.html?add=<抽選の id>。まとめた投稿は , 区切り）から来たら、その抽選を「応募予定」に追加する。
+  // 速報は公開の直後に出るので、手元に残っていた古い抽選データに id が無いときは、最新の抽選データを読み直してからもう一度さがす
+  function addFromLink() {
+    const q = new URLSearchParams(location.search);
+    const ids = [...new Set((q.get("add") || "").split(",").map((s) => s.trim()).filter(Boolean))].slice(0, 10);
+    if (!ids.length) return;
+    q.delete("add");
+    const rest = q.toString();
+    history.replaceState(null, "", location.pathname + (rest ? `?${rest}` : "") + location.hash);  // 読み込み直しで何度も動かないように
+    const find = (id) => (window.LOTTERIES || []).find((l) => l.id === id);
+    const run = () => {
+      const items = myLoad().items, now = Date.now();
+      const added = [];
+      let had = 0, closed = 0, none = 0;
+      ids.forEach((id) => {
+        if (items[id]) { had++; return; }
+        const l = find(id);
+        if (!l) { none++; return; }
+        if (statusOf(l, now) === "closed") { closed++; return; }
+        myAdd(l);
+        added.push(l);
+      });
+      if (added.length) { tab = "plan"; track("my_list", { action: "add_link" }); }
+      else if (had) tab = "plan";
+      render();
+      const go = ` <a href="${BASE}lotteries.html">受付中の抽選を見る →</a>`;
+      if (added.length) toast(`${esc(shopName(added[0]))}の抽選を「応募予定」に追加しました${added.length > 1 ? `（${added.length}件）` : ""}`);
+      else if (had) toast("この抽選は、もうマイ抽選に入っています");
+      else if (closed) toast(`この抽選は受付が終わっています${go}`);
+      else if (none) toast(`この抽選は見つかりませんでした。受付が終わったのかもしれません${go}`);
+    };
+    if (ids.every((id) => find(id) || myLoad().items[id])) { run(); return; }
+    const s = document.createElement("script");
+    s.src = `${BASE}data/lotteries.js?t=${Date.now()}`;
+    s.onload = s.onerror = run;
+    document.head.appendChild(s);
+  }
+
   render();
+  addFromLink();
   setInterval(() => { if (!(document.activeElement && document.activeElement.classList.contains("my-memo"))) render(); }, 60000);
 })();

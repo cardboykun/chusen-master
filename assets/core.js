@@ -240,5 +240,5 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => syncMyButtons());
   else syncMyButtons();
 
-  window.CM = { TZ, METHOD, FORM, esc, dayKey, fmt, fmtDate, statusOf, left, condMatch, sortLotteries, card, PRODUCTS, productOf, lotteriesFor, productHref, storeOf, BASE, productKey, watchLoad, watchSave, watchToggle, syncWatchButtons, activeIds, MY_STATUS, myLoad, mySave, myRemove, syncMyButtons, toast, track };
+  window.CM = { TZ, METHOD, FORM, esc, dayKey, fmt, fmtDate, statusOf, left, condMatch, sortLotteries, card, PRODUCTS, productOf, lotteriesFor, productHref, storeOf, BASE, productKey, watchLoad, watchSave, watchToggle, syncWatchButtons, activeIds, MY_STATUS, myLoad, mySave, myAdd, myRemove, syncMyButtons, toast, track };
 })();
