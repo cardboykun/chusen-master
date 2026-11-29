@@ -104,6 +104,18 @@
     return `<details class="req-more"><summary><span class="req-short">${esc(s.slice(0, REQ_HEAD).join(""))}…</span><span class="req-btn"></span></summary><p class="req">${esc(t)}</p></details>`;
   }
 
+  // スマホ（幅600px以下）では抽選カードをたたんで「締切・店名・商品」だけ見せ、タップで中身を開く（2026-11-29 持ち主の希望）。
+  // 開いたカードは OPEN に覚えておき、1分ごとの描き直しでも開いたままにする。見た目は style.css の「たたみ式カード」
+  const OPEN = new Set();
+  const FOLD_MQ = window.matchMedia ? window.matchMedia("(max-width:600px)") : { matches: false };
+  document.addEventListener("click", (e) => {
+    if (!FOLD_MQ.matches) return;
+    const c = e.target.closest(".list:not(.my-list) > .card");
+    if (!c || e.target.closest("a, button, summary, details, input, select")) return;
+    const open = c.classList.toggle("is-open");
+    if (c.dataset.lid) open ? OPEN.add(c.dataset.lid) : OPEN.delete(c.dataset.lid);
+  });
+
   function card(l, now = Date.now(), opts = {}) {
     const st = statusOf(l, now);
     const stLabel = { open: "受付中", upcoming: l.tentative ? "予定" : "開始前", closed: "受付終了" }[st];
@@ -120,7 +132,7 @@
       : `<span class="badge cond">条件：${c.map(esc).join("・")}</span>`;
     const forms = (l.forms || []).filter((f) => FORM[f]);
     const formBadge = forms.length ? forms.map((f) => `<span class="badge form">${FORM[f]}</span>`).join("") : `<span class="badge muted">販売形態：不明</span>`;
-    return `<li class="card ${st === "closed" ? "is-closed" : ""} ${urgent ? "is-urgent" : ""}" data-lid="${esc(l.id)}">
+    return `<li class="card ${st === "closed" ? "is-closed" : ""} ${urgent ? "is-urgent" : ""}${OPEN.has(l.id) ? " is-open" : ""}" data-lid="${esc(l.id)}">
       <div class="card-main">
         <div class="card-top">${opts.isNew ? `<span class="badge new">NEW</span>` : ""}<span class="badge ${st}">${stLabel}</span><span class="badge method">${METHOD[l.method] || esc(l.method)}</span></div>
         <h3>${storeHref(l) ? `<a href="${storeHref(l)}">${esc(l.store)}</a>` : esc(l.store)}</h3>
