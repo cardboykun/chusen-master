@@ -82,13 +82,26 @@ h1,h2,h3{font-family:var(--font-head);letter-spacing:.01em}
 .today .section-head h2::before{display:none}
 .pulse{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(240,57,74,.6);animation:pulse 1.8s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(240,57,74,0)}100%{box-shadow:0 0 0 0 rgba(240,57,74,0)}}
-.today-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.today-list li{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 12px;border-radius:10px;background:var(--surface-2)}
-.today-list a{font-weight:800;text-decoration:none}
-.today-list a:hover{text-decoration:underline}
-.today-list span{color:var(--muted);font-size:.85rem;font-variant-numeric:tabular-nums}
-.today-list b{margin-left:auto;color:var(--accent);font-size:.85rem}
-.today-list .tl-prod{flex-basis:100%;margin-top:-6px;color:var(--text);font-size:.82rem;line-height:1.4}
+/* 今日締切：店ごとに1行。押すと商品ごとのボタンが開く。6店目からは「ほか○店舗」の中（2026-11-29 持ち主の希望） */
+.today-list,.today-more{display:grid;gap:6px}
+.tl-store{border-radius:10px;background:var(--surface-2)}
+.tl-store>summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 12px;cursor:pointer;list-style:none;border-radius:10px}
+.tl-store>summary::-webkit-details-marker,.today-more>summary::-webkit-details-marker{display:none}
+.tl-store>summary:hover{background:rgba(127,127,127,.08)}
+.tl-name{font-weight:800}
+.tl-name::before{content:"▸";display:inline-block;margin-right:6px;color:var(--muted);transition:transform .15s}
+.tl-store[open] .tl-name::before{transform:rotate(90deg)}
+.tl-time,.tl-n{color:var(--muted);font-size:.85rem;font-variant-numeric:tabular-nums}
+.tl-store>summary b{margin-left:auto;color:var(--accent);font-size:.85rem}
+.tl-prods{list-style:none;margin:0;padding:2px 12px 10px;display:flex;flex-wrap:wrap;gap:6px}
+.tl-prods a{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.85rem;font-weight:700;line-height:1.35;text-decoration:none;color:var(--text)}
+.tl-prods a:hover{border-color:var(--accent);color:var(--accent)}
+.tl-prods small{color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.today-more>summary{justify-self:center;list-style:none;cursor:pointer;margin-top:4px;padding:7px 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.85rem;font-weight:800}
+.today-more>summary:hover{border-color:var(--accent);color:var(--accent)}
+.today-more[open]>summary{order:99}
+.today-more .when-open,.today-more[open] .when-closed{display:none}
+.today-more[open] .when-open{display:inline}
 
 /* ---------- Product tiles (booster-pack style) ---------- */
 .product-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:16px}

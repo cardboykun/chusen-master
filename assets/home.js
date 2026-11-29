@@ -37,6 +37,36 @@
     };
   }
 
+  // 今日締切：同じ店は1行にまとめ、押すと商品ごとのボタンが開く。6店目からは「ほか○店舗」の中。
+  // 店名の（オープン記念）（Loppi抽選）など店と関係ないカッコ書きは出さない（2026-11-29 持ち主の希望）。
+  // tools/build_pages.py の today_html と**両方そろえる**。
+  const TODAY_SHOW = 5;
+  const TODAY_DROP = /記念|抽選|一部|QR|応募|先着|予約|招待|販売|第\s*\d+\s*回|限定/;
+  const todayStore = (name) => name.replace(/[（(]([^）)]*)[）)]/g, (m, x) => (TODAY_DROP.test(x) ? "" : m)).trim();
+  function todayHtml(today, now) {
+    const groups = new Map();
+    today.forEach((l) => { const k = todayStore(l.store); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(l); });
+    const rows = [...groups].map(([name, ls]) => {
+      const first = fmt(ls[0].end).split(" ")[1];
+      const seen = new Set(), btns = [];
+      ls.forEach((l) => {
+        const href = l.url || "lotteries.html", tm = fmt(l.end).split(" ")[1];
+        l.products.forEach((p) => {
+          const key = p + "\n" + href;
+          if (seen.has(key)) return;
+          seen.add(key);
+          const ext = l.url ? ` target="_blank" rel="noopener nofollow"` : "";
+          btns.push(`<li><a href="${esc(href)}"${ext}>${esc(p)}${tm !== first ? `<small>${tm} まで</small>` : ""}</a></li>`);
+        });
+      });
+      const n = btns.length > 1 ? `<span class="tl-n">${btns.length}商品</span>` : "";
+      return `<details class="tl-store" data-k="${esc(name)}"><summary><span class="tl-name">${esc(name)}</span><span class="tl-time">${first} まで</span>${n}<b>${left(ls[0].end, now)}</b></summary><ul class="tl-prods">${btns.join("")}</ul></details>`;
+    });
+    const head = rows.slice(0, TODAY_SHOW), rest = rows.slice(TODAY_SHOW);
+    const more = rest.length ? `<details class="today-more" data-k="__more"><summary><span class="when-closed">ほか ${rest.length}店舗を見る ▾</span><span class="when-open">とじる ▴</span></summary>${rest.join("")}</details>` : "";
+    return head.join("") + more;
+  }
+
   function render() {
     const now = Date.now();
     const open = DATA.filter((l) => statusOf(l, now) === "open");
@@ -47,7 +77,10 @@
     $("#stat-upcoming").textContent = upcoming.length;
 
     $("#today").hidden = !today.length;
-    $("#today-list").innerHTML = today.map((l) => `<li>${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">` : `<a href="lotteries.html">`}${esc(l.store)}</a><span>${fmt(l.end).split(" ")[1]} まで</span><b>${left(l.end, now)}</b><small class="tl-prod">${l.products.map(esc).join(" / ")}</small></li>`).join(""); // 商品名は2行目（2026-11-29 持ち主の希望）
+    const box = $("#today-list");
+    const opened = new Set([...box.querySelectorAll("details[open]")].map((d) => d.dataset.k)); // 1分ごとの作り直しで、開いた行を閉じない
+    box.innerHTML = todayHtml(today, now);
+    box.querySelectorAll("details").forEach((d) => { if (opened.has(d.dataset.k)) d.open = true; });
 
     const tiles = allProducts(now).map((p) => tile(p, now));
     tiles.sort((a, b) => (b.active > 0) - (a.active > 0));
