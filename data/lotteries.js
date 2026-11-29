@@ -2124,6 +2124,292 @@ window.LOTTERIES = [
     "verified": true
   },
   {
+    "id": "amazon-invite-storm-emeralda",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はストームエメラルダの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://link.amazon/B0dlHmFjh",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-abyss-eye",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "アビスアイ"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はアビスアイの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://link.amazon/B0c5p0bnY",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-ninja-spinner",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はニンジャスピナーの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://link.amazon/B0gotrBGm",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-munikis-zero",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はムニキスゼロの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://link.amazon/B001NVDTE",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-inferno-x",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "インフェルノX"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はインフェルノXの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://link.amazon/B0bJxFspZ",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-mega-brave",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "メガブレイブ"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はメガブレイブの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://link.amazon/B04f4CUvm",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-mega-symphonia",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "メガシンフォニア"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はメガシンフォニアの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://link.amazon/B09eGzfDp",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-cardset-kanto",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION カードセット フシギダネ・ヒトカゲ・ゼニガメ"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION カードセット フシギダネ・ヒトカゲ・ゼニガメの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://link.amazon/B0gwjFdTh",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-cardset-johto",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION カードセット チコリータ・ヒノアラシ・ワニノコ"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION カードセット チコリータ・ヒノアラシ・ワニノコの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://link.amazon/B05HT3qKo",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-cardset-hoenn",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION カードセット キモリ・アチャモ・ミズゴロウ"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION カードセット キモリ・アチャモ・ミズゴロウの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://link.amazon/B05VMh21T",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-cardset-sinnoh",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION カードセット ナエトル・ヒコザル・ポッチャマ"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION カードセット ナエトル・ヒコザル・ポッチャマの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://link.amazon/B0gFxOFXb",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-cardset-unova",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION カードセット ツタージャ・ポカブ・ミジュマル"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION カードセット ツタージャ・ポカブ・ミジュマルの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://link.amazon/B0hqEwckv",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-cardset-kalos",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION カードセット ハリマロン・フォッコ・ケロマツ"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION カードセット ハリマロン・フォッコ・ケロマツの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://link.amazon/B02hO0K23",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-cardset-alola",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION カードセット モクロー・ニャビー・アシマリ"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION カードセット モクロー・ニャビー・アシマリの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://link.amazon/B004HFjk7",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-cardset-galar",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION カードセット サルノリ・ヒバニー・メッソン"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION カードセット サルノリ・ヒバニー・メッソンの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://link.amazon/B0egC2Y7p",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-cardset-paldea",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION カードセット ニャオハ・ホゲータ・クワッス"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION カードセット ニャオハ・ホゲータ・クワッスの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://link.amazon/B0hvqrSv1",
+    "verified": true
+  },
+  {
     "id": "shibuyatsutaya-20261127",
     "store": "SHIBUYA TSUTAYA（POKÉMON CARD LOUNGE）",
     "products": [

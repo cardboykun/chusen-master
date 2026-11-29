@@ -537,7 +537,14 @@ a.badge.market:hover{text-decoration:underline}
   .list:not(.my-list)>.card .products{font-size:.85rem;color:var(--muted)}
   .list:not(.my-list)>.card .card-top{position:absolute;top:11px;right:12px;margin:0;gap:4px}
   .list:not(.my-list)>.card .card-top .badge{font-size:.68rem;padding:1px 7px}
-  .list:not(.my-list)>.card:not(.is-open):not(.is-target) :is(.req,.req-more,.result-how,.unverified-note,.meta,.branches,.card-foot){display:none}
+  .list:not(.my-list)>.card:not(.is-open):not(.is-target) :is(.req,.req-more,.result-how,.unverified-note,.meta,.branches,.my-btn){display:none}
+  /* たたんだままでも応募先へ行けるボタン（2026-11-29 持ち主の希望）。受付終了のカードには出さない。文字は CSS で短くしている（HTML のリンクの文は長いまま） */
+  .list:not(.my-list)>.card.is-closed:not(.is-open):not(.is-target) .card-foot{display:none}
+  .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot{margin-top:6px;padding-top:0}
+  .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot .go{flex:1 1 100%;display:block;text-align:center;padding:9px 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:0;line-height:1.2;text-decoration:none}
+  .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot .go::after{content:"申し込む →";font-size:.92rem;font-weight:800}
+  .list:not(.my-list)>.card:not(.is-open):not(.is-target):has(.badge.upcoming) .card-foot .go::after{content:"告知を見る →"}
+  .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot .go[rel~="sponsored"]::after{content:"Amazonで見る（広告）→"}
   .list:not(.my-list)>.card .products::after{content:"　詳しく ▼";color:var(--accent);font-weight:700;font-size:.76rem;white-space:nowrap}
   .list:not(.my-list)>.card:is(.is-open,.is-target) .products::after{content:"　閉じる ▲"}
   .list:not(.my-list)>.card.is-target .products::after{content:""}
