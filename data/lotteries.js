@@ -8,8 +8,32 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-29T22:50:00+09:00";
+window.SITE_UPDATED = "2026-11-29T22:55:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "gameplaza-genki-20261128",
+    "store": "ゲームプラザ元気",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-11-28T12:00:00+09:00",
+    "end": "2026-12-01T23:59:00+09:00",
+    "result": "2026-12-02",
+    "result_how": "当選者だけにメールで連絡（12/2以降）",
+    "requirement": "滋賀県大津市のお店の抽選で、応募フォームから申し込む。1BOX（税込6,000円）・1人（1家族）1回・1BOXまで。お店での受け取りのみで、代理の購入はできない。受け取りのときに当選メールの画面（スクリーンショット不可）と顔写真つきの身分証を見せる。BOX はシュリンクを外して渡される",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLScw7TpOlPcVxH54gVaWCgTKHBr9MMpgKbnF9H94mFM8IbAxBA/viewform",
+    "verified": true,
+    "buy_start": "2026-12-03",
+    "buy_end": "2026-12-07",
+    "note": "フォームに入れる名前・住所は身分証と同じに。gmail.com からのメールを受け取れるようにしておく"
+  },
   {
     "id": "tsutaya-nishigotanda-20261129",
     "store": "TSUTAYA 西五反田店",
