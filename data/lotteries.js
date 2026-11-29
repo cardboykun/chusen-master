@@ -1764,67 +1764,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "pokecen-online-4th-30th-box",
-    "store": "ポケモンセンターオンライン（第4回追加抽選）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": null,
-    "end": null,
-    "requirement": "12月頃に実施予定。日程は未発表",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "url": "https://www.pokemoncenter-online.com/news/?id=20260929",
-    "verified": true,
-    "tentative": true
-  },
-  {
-    "id": "pokecen-online-4th-30th-premium-deck",
-    "store": "ポケモンセンターオンライン（第4回追加抽選）",
-    "products": [
-      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
-    ],
-    "method": "web",
-    "start": null,
-    "end": null,
-    "requirement": "12月頃に実施予定。日程は未発表",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [],
-    "url": "https://www.pokemoncenter-online.com/news/?id=20260929",
-    "verified": true,
-    "tentative": true
-  },
-  {
-    "id": "pokecen-online-4th-30th-futuristic",
-    "store": "ポケモンセンターオンライン（第4回追加抽選）",
-    "products": [
-      "30th CELEBRATION FUTURISTIC BOX"
-    ],
-    "method": "web",
-    "start": null,
-    "end": null,
-    "requirement": "12月頃に実施予定。日程は未発表",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "url": "https://www.pokemoncenter-online.com/news/?id=20260929",
-    "verified": true,
-    "tentative": true
-  },
-  {
     "id": "dmmmyca-20261127",
     "store": "DMMマイカ",
     "products": [
