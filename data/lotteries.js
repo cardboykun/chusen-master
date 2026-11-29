@@ -37,16 +37,24 @@ window.LOTTERIES = [
     "products": [
       "30th CELEBRATION BOX"
     ],
-    "method": "store",
-    "start": null,
+    "method": "web",
+    "start": "2026-11-28T13:00:00+09:00",
     "end": "2026-11-29T22:00:00+09:00",
-    "requirement": "三重・津市のカードショップの抽選。11/29 22時まで受付。応募方法・条件はお店の案内で確認してください",
-    "conditions": null,
+    "result": "2026-11-30",
+    "result_how": "応募結果の確認ページで自分で確認（お店からの連絡はなし）",
+    "buy_start": "2026-11-30",
+    "buy_end": "2026-12-06",
+    "requirement": "三重・津市のカードショップ。1BOXの購入権利の抽選で、応募は1人1口。お店の中のフリーWi-Fiにつないだときだけ応募できる（来店が必要）。カードボックス各店の会員カードの会員番号が必要。当選したら11/30〜12/6に、本人確認書類・会員カード・当選の画面（スクリーンショット不可）を持って店頭で購入。代理購入はできない",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
     "forms": [
       "box_shrink"
     ],
-    "url": null,
-    "verified": false
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=LrjfuvWI53",
+    "verified": true
   },
   {
     "id": "pokemoncardlounge-20261129",
@@ -55,15 +63,22 @@ window.LOTTERIES = [
       "30th CELEBRATION BOX"
     ],
     "method": "web",
-    "start": null,
+    "start": "2026-11-27T10:00:00+09:00",
     "end": "2026-11-29T23:59:00+09:00",
-    "requirement": "東京のポケモンカードラウンジの抽選。11/29まで受付。応募方法・条件はお店の案内で確認してください",
-    "conditions": null,
+    "result": "2026-12-08T18:00:00+09:00",
+    "result_how": "当選メールか、応募サイトのマイページで確認",
+    "buy_start": "2026-12-15",
+    "buy_end": "2026-12-20",
+    "requirement": "東京・渋谷（SHIBUYA TSUTAYA 5階）のお店。1BOX 7,200円・1人1BOX・応募は1人1回。応募サイト（CLOUD PASS）で受け取り日を選んで申し込む。当選したら、選んだ受け取り日（12/15〜12/20、10時〜22時30分）に来店し、チケットの画面と登録した顔写真つきの本人確認書類を見せて購入。支払いはキャッシュレスのみ。配送はなし",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
     "forms": [
       "box_shrink"
     ],
-    "url": null,
-    "verified": false
+    "url": "https://cloud-pass.jp/pr/98e6a804c482ebeb4e329c49224a346767bc80eb5e4ca4372d5960292993347b",
+    "verified": true
   },
   {
     "id": "kirin-otaroad-20261129",
@@ -72,13 +87,20 @@ window.LOTTERIES = [
       "ハドウシーカー"
     ],
     "method": "web",
-    "start": null,
+    "start": "2026-11-26T00:00:00+09:00",
     "end": "2026-11-29T23:58:00+09:00",
-    "requirement": "大阪・日本橋オタロードのカードショップの抽選。11/29 23時58分まで受付。応募方法・条件はお店の案内で確認してください",
-    "conditions": null,
+    "result": "2026-12-01",
+    "result_how": "12/1以降に発表（前後することがある）",
+    "buy_start": "2026-12-04",
+    "buy_end": "2026-12-07",
+    "requirement": "大阪・日本橋オタロードのカードショップ。1BOX 6,000円の抽選で、応募は1人1回。LivePocketの会員登録が必要。当選したら12/4〜12/7の営業時間中に、本人が店頭で購入（郵送・代理購入はなし）。購入のときに身分証明書とQRコードで本人確認があり、応募した名前と違うと無効になる",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
     "forms": [],
-    "url": null,
-    "verified": false
+    "url": "https://livepocket.jp/e/gufw7",
+    "verified": true
   },
   {
     "id": "ryubundo-okayama-20261129",
@@ -87,13 +109,16 @@ window.LOTTERIES = [
       "ハドウシーカー"
     ],
     "method": "x",
-    "start": null,
+    "start": "2026-11-27T00:00:00+09:00",
     "end": "2026-11-29T23:59:00+09:00",
-    "requirement": "岡山の書店の抽選。11/29まで受付。応募方法・条件はお店のXの案内で確認してください",
-    "conditions": null,
+    "result": "2026-11-30",
+    "requirement": "岡山の書店の抽選。お店のXをフォローして、抽選の案内の投稿に「いいね」とリポストをすると応募になる。受付は11/27〜11/29。くわしい条件はお店の投稿で確認してください",
+    "conditions": [
+      "SNS"
+    ],
     "forms": [],
     "url": "https://x.com/RyubunOkayama/status/2126175926132277439",
-    "verified": false
+    "verified": true
   },
   {
     "id": "pitin-nishikasai-20261129",
