@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-29T17:40:00+09:00";
+window.SITE_UPDATED = "2026-11-29T22:10:00+09:00";
 window.LOTTERIES = [
   {
     "id": "tcg193-20261129",
@@ -661,6 +661,30 @@ window.LOTTERIES = [
     "verified": false,
     "buy_start": "2026-11-29",
     "buy_end": "2026-12-05"
+  },
+  {
+    "id": "dorasuta-20261129",
+    "store": "ドラゴンスター",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-02T23:59:00+09:00",
+    "result": "2026-12-04",
+    "requirement": "ドラゴンスター メンバーサービス（モバイル会員）の抽選申し込みページから応募・店頭での販売のみ（発送なし）・1人1BOXまで、1BOX 6,000円（税込）",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://dorasuta.membercard.jp/lottery",
+    "verified": false,
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-07",
+    "note": "会員アカウントは1人1つまで。当選したら、買うときに身分証で本人確認があります"
   },
   {
     "id": "oretan-20261125",
