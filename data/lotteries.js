@@ -8,8 +8,29 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-29T22:10:00+09:00";
+window.SITE_UPDATED = "2026-11-29T22:50:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "tsutaya-nishigotanda-20261129",
+    "store": "TSUTAYA 西五反田店",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "x",
+    "start": "2026-11-29T10:00:00+09:00",
+    "end": "2026-11-30T23:59:00+09:00",
+    "result": "2026-12-01",
+    "result_how": "当選者だけに X のチャット（DM）で連絡",
+    "requirement": "東京・西五反田のお店の抽選で、当選は1名・1BOX（税込6,000円）。お店で受け取れる人が対象。お店の X をフォローして、抽選の案内の投稿をリポストすると応募になる。BOX はシュリンクとペリペリを外して渡される",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [
+      "box_noperi"
+    ],
+    "url": "https://x.com/nishigotsutaya/status/2126843587849859142",
+    "verified": true
+  },
   {
     "id": "tcg193-20261129",
     "store": "TCGショップ193",
