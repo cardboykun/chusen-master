@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-29T09:40:00+09:00";
+window.SITE_UPDATED = "2026-11-29T12:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "yellowsubmarine-20261129-munikis-zero",
