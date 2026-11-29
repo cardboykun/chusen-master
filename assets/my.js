@@ -91,7 +91,7 @@
       <div class="deadline">${dl}</div>
       <div class="my-actions">${actions(it)}</div>
       <input class="my-memo" type="text" maxlength="120" value="${esc(it.memo || "")}" placeholder="メモ（例：当選したら11/30までに受け取り）" aria-label="メモ">
-      <div class="card-foot">${it.url ? `<a class="go" href="${esc(it.url)}" target="_blank" rel="noopener nofollow">お店のページを見る →</a>` : ""}<a class="x-share" href="${intent(shareText(it))}" target="_blank" rel="noopener" data-share="${it.status}">𝕏 でシェア</a></div>
+      <div class="card-foot">${it.url ? `<a class="go" href="${esc(it.url)}" target="_blank" rel="noopener nofollow${/^https:\/\/link\.amazon\//.test(it.url) ? " sponsored" : ""}">${/^https:\/\/link\.amazon\//.test(it.url) ? "Amazonの商品ページを見る（広告）→" : "お店のページを見る →"}</a>` : ""}<a class="x-share" href="${intent(shareText(it))}" target="_blank" rel="noopener" data-share="${it.status}">𝕏 でシェア</a></div>
     </li>`;
   }
 

@@ -2029,7 +2029,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
-    "url": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
+    "url": "https://link.amazon/B02Dn5LT0",
     "verified": true
   },
   {
@@ -2048,7 +2048,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
-    "url": "https://www.amazon.co.jp/dp/B0GXCRBL5J",
+    "url": "https://link.amazon/B0dly6e7a",
     "verified": true
   },
   {
@@ -2065,7 +2065,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
-    "url": "https://www.amazon.co.jp/dp/B0GXCM4BCZ",
+    "url": "https://link.amazon/B0eHMaYp0",
     "verified": true
   },
   {
@@ -2082,7 +2082,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
-    "url": "https://www.amazon.co.jp/dp/B0FLD7HMRP",
+    "url": "https://link.amazon/B00Hmcg5r",
     "verified": true
   },
   {
@@ -2101,7 +2101,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
-    "url": "https://www.amazon.co.jp/dp/B0FLCWJ1VK",
+    "url": "https://link.amazon/B0fDRxsCp",
     "verified": true
   },
   {

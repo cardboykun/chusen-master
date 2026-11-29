@@ -9,6 +9,8 @@
   const storeHref = (l) => { const s = storeOf(l); return s ? `${BASE}stores/${s.slug}.html` : null; };
   const METHOD = { web: "Web", app: "アプリ", store: "店頭", x: "X", invite: "招待制" };
   const FORM = { box_shrink: "BOX（シュリンク付き）", box_noshrink: "BOX（シュリンクなし）", box_noperi: "BOX（ペリペリなし）", pack: "パック", set: "デッキ・セット商品" };
+  // Amazon のアフィリエイトリンク（link.amazon の短いリンク）か。tools/build_pages.py の is_ad() と同じ
+  const isAd = (u) => /^https:\/\/link\.amazon\//.test(u || "");
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const dayKey = (d) => new Intl.DateTimeFormat("sv-SE", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
   const fmt = (iso) => {
@@ -140,7 +142,7 @@
         ${reqHtml(l.requirement)}${l.result_how ? `<p class="result-how">結果の確認：${esc(l.result_how)}</p>` : ""}        <div class="meta">${condBadge}${formBadge}${period}${resultBadge}${marketHtml(l, st)}</div>${branchesHtml(l, now)}
       </div>
       <div class="deadline">${dl}</div>
-      <div class="card-foot">${l.url ? `<a class="go" href="${esc(l.url)}" target="_blank" rel="noopener nofollow">${l.verified === false ? "お店のページを見る →" : "公式の応募ページ・告知を見る →"}</a>` : ""}${st !== "closed" ? myButton(l.id) : ""}</div>
+      <div class="card-foot">${l.url ? `<a class="go" href="${esc(l.url)}" target="_blank" rel="noopener nofollow${isAd(l.url) ? " sponsored" : ""}">${isAd(l.url) ? "Amazonの商品ページを見る（広告）→" : l.verified === false ? "お店のページを見る →" : "公式の応募ページ・告知を見る →"}</a>` : ""}${st !== "closed" ? myButton(l.id) : ""}</div>
     </li>`;
   }
 
