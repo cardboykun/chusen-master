@@ -57,8 +57,8 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "tsutaya-stores-20261127",
-    "store": "TSUTAYA 各店（店ごとの抽選）",
+    "id": "tsutaya-stores-20261127-imaichi",
+    "store": "TSUTAYA 今市店",
     "products": [
       "ハドウシーカー"
     ],
@@ -68,7 +68,7 @@ window.LOTTERIES = [
     "result": "2026-12-01",
     "buy_start": "2026-12-05",
     "buy_end": "2026-12-07",
-    "requirement": "今市店（栃木）でLivePocketの抽選を受付中（1BOX 6,000円・1人1BOX）。店頭のカウンターで受け取るシリアルコードが必要。購入時にVポイントカードと顔写真付きの公的な身分証が必要で、LivePocketの名前と一致させる。当選者は12/5〜12/7に店頭で購入（郵送なし・シュリンクとミシン目は外して渡し）。応募方法・条件は各店の告知で確認してください",
+    "requirement": "栃木の店。LivePocketで応募する抽選（1BOX 6,000円・1人1BOX）。店頭のカウンターで受け取るシリアルコードが必要。購入時にVポイントカードと顔写真付きの公的な身分証が必要で、LivePocketの名前と一致させる。当選者は12/5〜12/7に店頭で購入（郵送なし・シュリンクとミシン目は外して渡し）。応募方法・条件はお店の告知で確認してください",
     "conditions": [
       "会員登録",
       "本人確認"
@@ -78,26 +78,18 @@ window.LOTTERIES = [
       "box_noperi"
     ],
     "url": "https://livepocket.jp/e/r9smj",
-    "verified": true,
-    "branches": [
-      {
-        "name": "今市店",
-        "end": "2026-11-29T20:00:00+09:00",
-        "how": "LivePocket（店頭でシリアルコード）",
-        "url": "https://livepocket.jp/e/r9smj"
-      }
-    ]
+    "verified": true
   },
   {
-    "id": "tsutaya-stores-20260916",
-    "store": "TSUTAYA 各店（店ごとの抽選）",
+    "id": "tsutaya-stores-20260916-kitanarashino",
+    "store": "TSUTAYA 北習志野駅前店",
     "products": [
       "30th CELEBRATION BOX"
     ],
     "method": "web",
-    "start": "2026-11-24T10:00:00+09:00",
-    "end": "2026-11-29T23:00:00+09:00",
-    "requirement": "佐野店（栃木・11/29 23時締切）でLivePocketの抽選を受付中（1人1BOX・申込に店頭で配るシリアルコードが必要。当落メールは12/1〜12/20、購入は12/26〜12/27に店頭で。シュリンク・テープ・ペリペリは外して販売）。北習志野駅前店（千葉）・神明店（福井）の抽選は締切済み。締切は店ごとに違います。応募方法・条件は各店の告知で確認してください",
+    "start": null,
+    "end": "2026-11-26T23:59:00+09:00",
+    "requirement": "千葉の店。LivePocketで応募する抽選で、申し込みには店頭で配るシリアルコードが必要。BOXはシュリンクとミシン目を開けた状態で販売。応募方法・条件はお店の告知で確認してください",
     "conditions": [
       "会員登録",
       "本人確認"
@@ -107,38 +99,61 @@ window.LOTTERIES = [
       "box_noperi"
     ],
     "url": "https://livepocket.jp/e/merhm",
-    "verified": true,
-    "branches": [
-      {
-        "name": "北習志野駅前店",
-        "end": "2026-11-26T23:59:00+09:00",
-        "how": "LivePocket（店頭でシリアルコード）",
-        "url": "https://livepocket.jp/e/merhm"
-      },
-      {
-        "name": "神明店",
-        "end": "2026-11-27T23:59:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/on7tx"
-      },
-      {
-        "name": "佐野店",
-        "end": "2026-11-29T23:00:00+09:00",
-        "how": "LivePocket（店頭でシリアルコード）",
-        "url": "https://livepocket.jp/e/777p3"
-      }
-    ]
+    "verified": true
   },
   {
-    "id": "tsutaya-stores-20260731",
-    "store": "TSUTAYA 各店（店ごとの抽選）",
+    "id": "tsutaya-stores-20260916-shinmei",
+    "store": "TSUTAYA 神明店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-11-27T23:59:00+09:00",
+    "requirement": "福井の店。LivePocketで応募する購入券の抽選。Vポイントカードとマイナンバーカードが必要。BOXはビニールを破いた状態で販売。応募方法・条件はお店の告知で確認してください",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/on7tx",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-stores-20260916-sano",
+    "store": "TSUTAYA 佐野店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-11-24T10:00:00+09:00",
+    "end": "2026-11-29T23:00:00+09:00",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-27",
+    "requirement": "栃木の店。LivePocketで応募する抽選（1人1BOX）。申し込みには店頭で配るシリアルコードが必要。当落メールは12/1〜12/20、当選者は12/26〜12/27に店頭で購入。シュリンク・テープ・ペリペリは外して販売。応募方法・条件はお店の告知で確認してください",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink",
+      "box_noperi"
+    ],
+    "url": "https://livepocket.jp/e/777p3",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-stores-20260731-kitanarashino",
+    "store": "TSUTAYA 北習志野駅前店",
     "products": [
       "ストームエメラルダ"
     ],
     "method": "web",
-    "start": "2026-11-24T10:00:00+09:00",
-    "end": "2026-11-29T23:59:00+09:00",
-    "requirement": "土佐道路店（高知・11/29 23:59締切）でLivePocketの抽選を受付中（1BOX 6,000円・1人1回・高知県在住の人だけ）。Vカードと、運転免許証かマイナンバーカードでの本人確認が必要。当選発表は11/30、購入は12/5〜12/6に店頭で（発送なし）。北習志野駅前店（千葉）の抽選は締切済み。締切は店ごとに違います。応募方法・条件は各店の告知で確認してください",
+    "start": null,
+    "end": "2026-11-26T23:59:00+09:00",
+    "requirement": "千葉の店。LivePocketで応募する抽選で、申し込みには店頭で配るシリアルコードが必要。BOXはシュリンクを開けた状態で販売。応募方法・条件はお店の告知で確認してください",
     "conditions": [
       "会員登録",
       "本人確認"
@@ -147,25 +162,34 @@ window.LOTTERIES = [
       "box_noshrink"
     ],
     "url": "https://livepocket.jp/e/merhm",
-    "verified": true,
-    "branches": [
-      {
-        "name": "北習志野駅前店",
-        "end": "2026-11-26T23:59:00+09:00",
-        "how": "LivePocket（店頭でシリアルコード）",
-        "url": "https://livepocket.jp/e/merhm"
-      },
-      {
-        "name": "土佐道路店",
-        "end": "2026-11-29T23:59:00+09:00",
-        "how": "LivePocket（高知県在住・Vカード必須）",
-        "url": "https://livepocket.jp/e/7xufw"
-      }
-    ]
+    "verified": true
   },
   {
-    "id": "tsutaya-stores-20261113",
-    "store": "TSUTAYA 各店（店ごとの抽選）",
+    "id": "tsutaya-stores-20260731-tosadoro",
+    "store": "TSUTAYA 土佐道路店",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-11-24T10:00:00+09:00",
+    "end": "2026-11-29T23:59:00+09:00",
+    "result": "2026-11-30",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-06",
+    "requirement": "高知の店。LivePocketで応募する抽選（1BOX 6,000円・1人1回・高知県に住んでいる人だけ）。Vカードと、運転免許証かマイナンバーカードでの本人確認が必要。当選者は12/5〜12/6に店頭で購入（発送なし）。応募方法・条件はお店の告知で確認してください",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/7xufw",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-stores-20261113-irumabushi",
+    "store": "TSUTAYA 入間仏子店",
     "products": [
       "スペシャルデッキセットMEGA"
     ],
@@ -175,7 +199,7 @@ window.LOTTERIES = [
     "result": "2026-12-01",
     "buy_start": "2026-12-04",
     "buy_end": "2026-12-06",
-    "requirement": "入間仏子店（埼玉）でLivePocketの抽選を受付中（5,500円・1家族1個まで）。LivePocketの名前と身分証の名前を一致させる必要あり。当選者は12/4〜12/6に店頭で購入（郵送なし）。応募方法・条件は各店の告知で確認してください",
+    "requirement": "埼玉の店。LivePocketで応募する抽選（5,500円・1家族1個まで）。LivePocketの名前と身分証の名前を同じにする必要あり。当選者は12/4〜12/6に店頭で購入（郵送なし）。応募方法・条件はお店の告知で確認してください",
     "conditions": [
       "会員登録",
       "本人確認"
@@ -184,19 +208,11 @@ window.LOTTERIES = [
       "set"
     ],
     "url": "https://livepocket.jp/e/c4pkq",
-    "verified": true,
-    "branches": [
-      {
-        "name": "入間仏子店",
-        "end": "2026-11-29T21:45:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/c4pkq"
-      }
-    ]
+    "verified": true
   },
   {
-    "id": "tsutaya-stores-20260916-cardset",
-    "store": "TSUTAYA 各店（店ごとの抽選）",
+    "id": "tsutaya-stores-20260916-cardset-shuroa",
+    "store": "TSUTAYA 積文館書店シュロアモール店",
     "products": [
       "30th CELEBRATION カードセット"
     ],
@@ -206,7 +222,7 @@ window.LOTTERIES = [
     "result": "2026-12-02",
     "buy_start": "2026-12-05",
     "buy_end": "2026-12-06",
-    "requirement": "積文館書店シュロアモール店（福岡）でLivePocketの抽選を受付中（9種それぞれ1,200円・各1個まで）。LivePocketの名前は身分証と同じ本名にする必要あり。当選者は12/5〜12/6に店頭で購入（郵送なし）。応募方法・条件は各店の告知で確認してください",
+    "requirement": "福岡の店。LivePocketで応募する抽選（9種それぞれ1,200円・各1個まで）。LivePocketの名前は身分証と同じ本名にする必要あり。当選者は12/5〜12/6に店頭で購入（郵送なし）。応募方法・条件はお店の告知で確認してください",
     "conditions": [
       "会員登録",
       "本人確認"
@@ -215,15 +231,7 @@ window.LOTTERIES = [
       "set"
     ],
     "url": "https://livepocket.jp/e/yq573",
-    "verified": true,
-    "branches": [
-      {
-        "name": "積文館書店シュロアモール店",
-        "end": "2026-11-29T21:45:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/yq573"
-      }
-    ]
+    "verified": true
   },
   {
     "id": "fukudaya-20261125-hadou-seeker",
@@ -2206,17 +2214,18 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "tsutaya-stores-20260919-premiumdeck",
-    "store": "TSUTAYA 各店（店ごとの抽選）",
+    "id": "tsutaya-stores-20260919-premiumdeck-matsudo",
+    "store": "TSUTAYA Trading Card 松戸",
     "products": [
       "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
     ],
     "method": "web",
     "start": "2026-11-27T10:00:00+09:00",
     "end": "2026-11-29T23:59:00+09:00",
+    "result": "2026-12-01",
     "buy_start": "2026-12-04",
     "buy_end": "2026-12-06",
-    "requirement": "TSUTAYA Trading Card 松戸（千葉・テラスモール松戸。11/29 23:59締切・当選発表12/1）と金沢店（石川・11/29 22時締切・当選発表11/30）でLivePocketの抽選を受付中（どちらも1人1回）。松戸は店の公式Xのフォローが必要な場合あり。どちらも購入時に顔写真付きの身分証で本人確認があり、当選者は12/4〜12/6に店頭で購入（発送なし）。応募方法・条件は各店の告知で確認してください",
+    "requirement": "千葉・テラスモール松戸の店。LivePocketで応募する抽選（1人1回）。店の公式Xのフォローが必要な場合あり。購入時に顔写真付きの身分証で本人確認があり、当選者は12/4〜12/6に店頭で購入（発送なし）。応募方法・条件はお店の告知で確認してください",
     "conditions": [
       "会員登録",
       "SNS",
@@ -2226,21 +2235,30 @@ window.LOTTERIES = [
       "set"
     ],
     "url": "https://livepocket.jp/e/zr53_",
-    "verified": true,
-    "branches": [
-      {
-        "name": "TSUTAYA Trading Card 松戸",
-        "end": "2026-11-29T23:59:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/zr53_"
-      },
-      {
-        "name": "金沢店",
-        "end": "2026-11-29T22:00:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/o0-mw"
-      }
-    ]
+    "verified": true
+  },
+  {
+    "id": "tsutaya-stores-20260919-premiumdeck-kanazawa",
+    "store": "TSUTAYA 金沢店",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "web",
+    "start": "2026-11-27T10:00:00+09:00",
+    "end": "2026-11-29T22:00:00+09:00",
+    "result": "2026-11-30",
+    "buy_start": "2026-12-04",
+    "buy_end": "2026-12-06",
+    "requirement": "石川の店。LivePocketで応募する抽選（1人1回）。購入時に顔写真付きの身分証で本人確認があり、当選者は12/4〜12/6に店頭で購入（発送なし）。応募方法・条件はお店の告知で確認してください",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://livepocket.jp/e/o0-mw",
+    "verified": true
   },
   {
     "id": "furuichi-stores-20260916-cardset",
@@ -2319,8 +2337,8 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "tsutaya-stores-20261127-megasymphonia",
-    "store": "TSUTAYA 各店（店ごとの抽選）",
+    "id": "tsutaya-stores-20261127-megasymphonia-iseoka",
+    "store": "TSUTAYA Trading Card 伊勢丘",
     "products": [
       "メガシンフォニア"
     ],
@@ -2330,7 +2348,7 @@ window.LOTTERIES = [
     "result": "2026-12-01",
     "buy_start": "2026-12-04",
     "buy_end": "2026-12-06",
-    "requirement": "TSUTAYA Trading Card 伊勢丘（広島）で抽選を受付中（1箱30パック 5,400円・1人1箱）。店頭でスタッフに声をかけ、その場でQRコードからLivePocketに応募して抽選券を受け取る形。LivePocketは本名で登録が必要で、購入時に顔写真付きの身分証と抽選券が必要。シュリンクとペリペリははがして販売。応募方法・条件は各店の告知で確認してください",
+    "requirement": "広島の店。店頭でスタッフに声をかけ、その場でQRコードからLivePocketに応募して抽選券を受け取る形（1箱30パック 5,400円・1人1箱）。LivePocketは本名で登録が必要で、購入時に顔写真付きの身分証と抽選券が必要。シュリンクとペリペリははがして販売。応募方法・条件はお店の告知で確認してください",
     "conditions": [
       "会員登録",
       "本人確認"
@@ -2340,14 +2358,6 @@ window.LOTTERIES = [
       "box_noperi"
     ],
     "url": "https://livepocket.jp/e/icdne",
-    "verified": true,
-    "branches": [
-      {
-        "name": "TSUTAYA Trading Card 伊勢丘",
-        "end": "2026-11-29T23:00:00+09:00",
-        "how": "店頭でQRから応募（抽選券）",
-        "url": "https://livepocket.jp/e/icdne"
-      }
-    ]
+    "verified": true
   }
 ];
