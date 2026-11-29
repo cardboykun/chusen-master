@@ -99,6 +99,7 @@ window.LOTTERIES = [
       "box_noperi"
     ],
     "url": "https://livepocket.jp/e/merhm",
+    "same_page": true,
     "verified": true
   },
   {
@@ -162,6 +163,7 @@ window.LOTTERIES = [
       "box_noshrink"
     ],
     "url": "https://livepocket.jp/e/merhm",
+    "same_page": true,
     "verified": true
   },
   {
@@ -1955,14 +1957,14 @@ window.LOTTERIES = [
     "method": "invite",
     "start": null,
     "end": null,
-    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はハドウシーカーの商品ページ",
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION BOXの商品ページ",
     "conditions": [
       "会員登録"
     ],
     "forms": [
       "box_shrink"
     ],
-    "url": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
+    "url": "https://www.amazon.co.jp/dp/B0GXCRBL5J",
     "verified": true
   },
   {
@@ -1974,12 +1976,12 @@ window.LOTTERIES = [
     "method": "invite",
     "start": null,
     "end": null,
-    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はハドウシーカーの商品ページ",
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先は30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの商品ページ",
     "conditions": [
       "会員登録"
     ],
     "forms": [],
-    "url": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
+    "url": "https://www.amazon.co.jp/dp/B0GXCM4BCZ",
     "verified": true
   },
   {
@@ -1991,12 +1993,12 @@ window.LOTTERIES = [
     "method": "invite",
     "start": null,
     "end": null,
-    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はハドウシーカーの商品ページ",
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はスタートデッキ100 バトルコレクションの商品ページ",
     "conditions": [
       "会員登録"
     ],
     "forms": [],
-    "url": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
+    "url": "https://www.amazon.co.jp/dp/B0FLD7HMRP",
     "verified": true
   },
   {
@@ -2008,14 +2010,14 @@ window.LOTTERIES = [
     "method": "invite",
     "start": null,
     "end": null,
-    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はハドウシーカーの商品ページ",
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はMEGAドリームexの商品ページ",
     "conditions": [
       "会員登録"
     ],
     "forms": [
       "box_shrink"
     ],
-    "url": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
+    "url": "https://www.amazon.co.jp/dp/B0FLCWJ1VK",
     "verified": true
   },
   {
