@@ -444,6 +444,10 @@ a.badge.market:hover{text-decoration:underline}
 .my-tabs button span{font-family:var(--font-num);opacity:.75}
 .my-item .my-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
 .my-act{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);color:var(--text);font:inherit;font-size:.84rem;font-weight:800;cursor:pointer}
+.my-apply{padding:7px 20px;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:#fff;font-size:.9rem;font-weight:800;text-decoration:none;text-align:center}
+.my-apply:hover{filter:brightness(1.08)}
+.my-apply:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (max-width:600px){.my-apply{flex:1 1 100%;padding:10px 12px}}
 .my-act.is-main{background:var(--navy);border-color:var(--navy);color:#fff}
 .my-act.is-won{background:var(--ok);border-color:var(--ok);color:#fff}
 .my-act.is-lost{background:var(--chip)}

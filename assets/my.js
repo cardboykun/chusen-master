@@ -78,6 +78,11 @@
     const urgent = it.status === "plan" && st === "open" && it.end && new Date(it.end) - now < 24 * 3600000;
     const missed = it.status === "plan" && st === "closed";
     const href = storeUrl(it);
+    // 応募予定で受付が終わっていない抽選は、お店の応募ページへ直接いける大きなボタンを出す（2026-11-29 持ち主の希望）
+    // ことばは抽選一覧のスマホのボタン（style.css の「たたみ式カード」）とそろえる
+    const isAd = /^https:\/\/link\.amazon\//.test(it.url || "");
+    const apply = it.url && it.status === "plan" && st !== "closed"
+      ? `<a class="my-apply" href="${esc(it.url)}" target="_blank" rel="noopener nofollow${isAd ? " sponsored" : ""}" data-apply>${isAd ? "Amazonで見る（広告）→" : st === "upcoming" ? "告知を見る →" : "申し込む →"}</a>` : "";
     const dl = st === "upcoming"
       ? `<span class="label">受付開始</span><span class="date">${it.start ? fmt(it.start) : "日程未定"}</span>`
       : `<span class="label">締切</span><span class="date">${it.end ? fmt(it.end) : "未公表"}</span>${st === "open" && it.end ? `<span class="left">${left(it.end, now)}</span>` : ""}`;
@@ -89,9 +94,9 @@
         ${missed ? `<p class="my-warn">締切を過ぎました。応募した場合は「応募した」を押してください。</p>` : ""}
       </div>
       <div class="deadline">${dl}</div>
-      <div class="my-actions">${actions(it)}</div>
+      <div class="my-actions">${apply}${actions(it)}</div>
       <input class="my-memo" type="text" maxlength="120" value="${esc(it.memo || "")}" placeholder="メモ（例：当選したら11/30までに受け取り）" aria-label="メモ">
-      <div class="card-foot">${it.url ? `<a class="go" href="${esc(it.url)}" target="_blank" rel="noopener nofollow${/^https:\/\/link\.amazon\//.test(it.url) ? " sponsored" : ""}">${/^https:\/\/link\.amazon\//.test(it.url) ? "Amazonの商品ページを見る（広告）→" : "お店のページを見る →"}</a>` : ""}<a class="x-share" href="${intent(shareText(it))}" target="_blank" rel="noopener" data-share="${it.status}">𝕏 でシェア</a></div>
+      <div class="card-foot">${it.url && !apply ? `<a class="go" href="${esc(it.url)}" target="_blank" rel="noopener nofollow${/^https:\/\/link\.amazon\//.test(it.url) ? " sponsored" : ""}">${/^https:\/\/link\.amazon\//.test(it.url) ? "Amazonの商品ページを見る（広告）→" : "お店のページを見る →"}</a>` : ""}<a class="x-share" href="${intent(shareText(it))}" target="_blank" rel="noopener" data-share="${it.status}">𝕏 でシェア</a></div>
     </li>`;
   }
 
@@ -138,6 +143,7 @@
     const id = li.dataset.id;
     const share = e.target.closest("a[data-share]");
     if (share) { track("share", { method: "x", content_type: "my_" + share.dataset.share }); return; }
+    if (e.target.closest("a[data-apply]")) { track("my_list", { action: "apply_click" }); return; }
     const to = e.target.closest("button[data-to]");
     if (to) {
       const d = myLoad(), it = d.items[id];
