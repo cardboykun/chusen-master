@@ -2065,7 +2065,7 @@ window.LOTTERIES = [
       "set"
     ],
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
-    "url": "https://livepocket.jp/e/3e_xj",
+    "url": "https://livepocket.jp/e/89sfp",
     "verified": true
   },
   {
@@ -2090,7 +2090,7 @@ window.LOTTERIES = [
       "set"
     ],
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
-    "url": "https://livepocket.jp/e/3e_xj",
+    "url": "https://livepocket.jp/e/s2_au",
     "verified": true
   },
   {
@@ -2115,7 +2115,7 @@ window.LOTTERIES = [
       "set"
     ],
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
-    "url": "https://livepocket.jp/e/3e_xj",
+    "url": "https://livepocket.jp/e/799qg",
     "verified": true
   },
   {
@@ -2188,7 +2188,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
-    "url": "https://livepocket.jp/e/gfal2",
+    "url": "https://livepocket.jp/e/ebj96",
     "verified": true
   },
   {
