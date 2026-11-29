@@ -11,10 +11,32 @@
 window.SITE_UPDATED = "2026-11-29T09:40:00+09:00";
 window.LOTTERIES = [
   {
-    "id": "yellowsubmarine-20261129",
+    "id": "yellowsubmarine-20261129-munikis-zero",
     "store": "イエローサブマリン（店頭）",
     "products": [
-      "ムニキスゼロ",
+      "ムニキスゼロ"
+    ],
+    "method": "store",
+    "start": "2026-11-29T10:00:00+09:00",
+    "end": "2026-12-02T20:00:00+09:00",
+    "result": "2026-12-05",
+    "buy_start": "2026-12-06",
+    "buy_end": "2026-12-08",
+    "requirement": "12月入荷分の購入権の抽選。各店に掲示された案内から応募する",
+    "conditions": [
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "note": "購入は12/8（火）の閉店まで。応募の条件は各店の掲示で確認してください",
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "yellowsubmarine-20261129-hadou-seeker",
+    "store": "イエローサブマリン（店頭）",
+    "products": [
       "ハドウシーカー"
     ],
     "method": "store",
@@ -23,7 +45,7 @@ window.LOTTERIES = [
     "result": "2026-12-05",
     "buy_start": "2026-12-06",
     "buy_end": "2026-12-08",
-    "requirement": "12月入荷分の購入権の抽選。各店に掲示された案内から応募する。ハドウシーカーは応募期間中に発行された300円以上のレシートが必要で、過去に当選した人は応募できない",
+    "requirement": "12月入荷分の購入権の抽選。各店に掲示された案内から応募する。応募期間中に発行された300円以上のレシートが必要で、過去に当選した人は応募できない",
     "conditions": [
       "その他"
     ],
@@ -204,10 +226,31 @@ window.LOTTERIES = [
     ]
   },
   {
-    "id": "fukudaya-20261125",
+    "id": "fukudaya-20261125-hadou-seeker",
     "store": "福田屋百貨店（宇都宮店・インターパーク店）",
     "products": [
-      "ハドウシーカー",
+      "ハドウシーカー"
+    ],
+    "method": "app",
+    "start": "2026-11-25T19:00:00+09:00",
+    "end": "2026-12-01T15:00:00+09:00",
+    "result": "2026-12-11T13:00:00+09:00",
+    "result_how": "当選者だけにLINEのメッセージで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-18",
+    "requirement": "福田屋百貨店のLINE公式アカウントを友だち登録して応募する抽選。ハドウシーカー1BOX（6,600円）かスペシャルデッキセットMEGA（5,500円）のどちらか1点だけ（1アカウント1点・店舗をまたいだ重複応募は不可）。当選者は12/12〜12/18に宇都宮店かインターパーク店の2階玩具売場で、身分証を持って受け取り・支払い（郵送なし）",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [],
+    "url": "https://www.fukudaya.net/event/6925",
+    "verified": true
+  },
+  {
+    "id": "fukudaya-20261125-special-deck-mega",
+    "store": "福田屋百貨店（宇都宮店・インターパーク店）",
+    "products": [
       "スペシャルデッキセットMEGA"
     ],
     "method": "app",
@@ -229,39 +272,183 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "furuichi-himi-20261127",
+    "id": "furuichi-himi-20261127-30th-box",
     "store": "ふるいちトップブックス氷見店（オープン記念）",
     "products": [
-      "30th CELEBRATION BOX",
-      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
-      "MEGAドリームex"
+      "30th CELEBRATION BOX"
     ],
     "method": "store",
     "start": "2026-11-27T09:00:00+09:00",
-    "end": "2026-11-29T23:59:00+09:00",
-    "requirement": "11/27オープンの記念抽選。30th CELEBRATION BOXは11/27 9時〜21時に店頭で抽選券を配り、11/28 13時ごろ発表・11/28に販売（1人1回）。エーフィ・ブラッキーとMEGAドリームexは11/27〜11/29に店頭に出るQRコードからLivePocketで応募し、12/1までに発表・12/4〜12/6に販売。ふるいちアプリ（本会員）と身分証が必要で、本人だけが購入できる。デッキ以外はシュリンクを開け、箱は回収して販売。受付時間は店頭の案内で確認してください",
+    "end": "2026-11-27T21:00:00+09:00",
+    "requirement": "11/27オープンの記念抽選。11/27 9時〜21時に店頭で抽選券を配り、11/28 13時ごろ発表・11/28に販売（1人1回）。ふるいちアプリ（本会員）と身分証が必要で、本人だけが購入できる。シュリンクを開け、箱は回収して販売",
     "conditions": [
       "会員登録",
       "アプリ",
       "本人確認"
     ],
     "forms": [
-      "box_noshrink",
+      "box_noshrink"
+    ],
+    "url": "https://www.furu1.net/news/news_campaign/news_opensale_himi",
+    "verified": true,
+    "result": "2026-11-28T13:00:00+09:00",
+    "buy_start": "2026-11-28",
+    "buy_end": "2026-11-28"
+  },
+  {
+    "id": "furuichi-himi-20261127-30th-premium-deck",
+    "store": "ふるいちトップブックス氷見店（オープン記念）",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "store",
+    "start": "2026-11-27T09:00:00+09:00",
+    "end": "2026-11-29T23:59:00+09:00",
+    "requirement": "11/27オープンの記念抽選。11/27〜11/29に店頭に出るQRコードからLivePocketで応募し、12/1までに発表・12/4〜12/6に販売。ふるいちアプリ（本会員）と身分証が必要で、本人だけが購入できる。受付時間は店頭の案内で確認してください",
+    "conditions": [
+      "会員登録",
+      "アプリ",
+      "本人確認"
+    ],
+    "forms": [
       "set"
     ],
     "url": "https://www.furu1.net/news/news_campaign/news_opensale_himi",
+    "verified": true,
+    "result": "2026-12-01",
+    "buy_start": "2026-12-04",
+    "buy_end": "2026-12-06"
+  },
+  {
+    "id": "furuichi-himi-20261127-mega-dream-ex",
+    "store": "ふるいちトップブックス氷見店（オープン記念）",
+    "products": [
+      "MEGAドリームex"
+    ],
+    "method": "store",
+    "start": "2026-11-27T09:00:00+09:00",
+    "end": "2026-11-29T23:59:00+09:00",
+    "requirement": "11/27オープンの記念抽選。11/27〜11/29に店頭に出るQRコードからLivePocketで応募し、12/1までに発表・12/4〜12/6に販売。ふるいちアプリ（本会員）と身分証が必要で、本人だけが購入できる。シュリンクを開け、箱は回収して販売。受付時間は店頭の案内で確認してください",
+    "conditions": [
+      "会員登録",
+      "アプリ",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://www.furu1.net/news/news_campaign/news_opensale_himi",
+    "verified": true,
+    "result": "2026-12-01",
+    "buy_start": "2026-12-04",
+    "buy_end": "2026-12-06"
+  },
+  {
+    "id": "hobbysearch-20261127-30th-box",
+    "store": "ホビーサーチ",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-11-27T17:00:00+09:00",
+    "end": null,
+    "requirement": "ホビーサーチ通販の抽選販売。各商品のページから11/27 17時に応募開始（締切は未掲載）。参加条件ありと案内されているので、各商品ページで確認を。購入は1世帯1点まで（スペシャルデッキセットMEGAは11点まで）",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.1999.co.jp/11371442",
     "verified": true
   },
   {
-    "id": "hobbysearch-20261127",
+    "id": "hobbysearch-20261127-30th-premium-deck",
     "store": "ホビーサーチ",
     "products": [
-      "30th CELEBRATION BOX",
-      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
-      "スペシャルデッキセットMEGA",
-      "ストームエメラルダ",
-      "アビスアイ",
-      "メガブレイブ",
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "web",
+    "start": "2026-11-27T17:00:00+09:00",
+    "end": null,
+    "requirement": "ホビーサーチ通販の抽選販売。各商品のページから11/27 17時に応募開始（締切は未掲載）。参加条件ありと案内されているので、各商品ページで確認を。購入は1世帯1点まで（スペシャルデッキセットMEGAは11点まで）",
+    "conditions": null,
+    "forms": [
+      "set"
+    ],
+    "url": "https://www.1999.co.jp/11371442",
+    "verified": true
+  },
+  {
+    "id": "hobbysearch-20261127-special-deck-mega",
+    "store": "ホビーサーチ",
+    "products": [
+      "スペシャルデッキセットMEGA"
+    ],
+    "method": "web",
+    "start": "2026-11-27T17:00:00+09:00",
+    "end": null,
+    "requirement": "ホビーサーチ通販の抽選販売。各商品のページから11/27 17時に応募開始（締切は未掲載）。参加条件ありと案内されているので、各商品ページで確認を。購入は1世帯1点まで（スペシャルデッキセットMEGAは11点まで）",
+    "conditions": null,
+    "forms": [
+      "set"
+    ],
+    "url": "https://www.1999.co.jp/11371442",
+    "verified": true
+  },
+  {
+    "id": "hobbysearch-20261127-storm-emeralda",
+    "store": "ホビーサーチ",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-11-27T17:00:00+09:00",
+    "end": null,
+    "requirement": "ホビーサーチ通販の抽選販売。各商品のページから11/27 17時に応募開始（締切は未掲載）。参加条件ありと案内されているので、各商品ページで確認を。購入は1世帯1点まで（スペシャルデッキセットMEGAは11点まで）",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.1999.co.jp/11371442",
+    "verified": true
+  },
+  {
+    "id": "hobbysearch-20261127-abyss-eye",
+    "store": "ホビーサーチ",
+    "products": [
+      "アビスアイ"
+    ],
+    "method": "web",
+    "start": "2026-11-27T17:00:00+09:00",
+    "end": null,
+    "requirement": "ホビーサーチ通販の抽選販売。各商品のページから11/27 17時に応募開始（締切は未掲載）。参加条件ありと案内されているので、各商品ページで確認を。購入は1世帯1点まで（スペシャルデッキセットMEGAは11点まで）",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.1999.co.jp/11371442",
+    "verified": true
+  },
+  {
+    "id": "hobbysearch-20261127-mega-brave",
+    "store": "ホビーサーチ",
+    "products": [
+      "メガブレイブ"
+    ],
+    "method": "web",
+    "start": "2026-11-27T17:00:00+09:00",
+    "end": null,
+    "requirement": "ホビーサーチ通販の抽選販売。各商品のページから11/27 17時に応募開始（締切は未掲載）。参加条件ありと案内されているので、各商品ページで確認を。購入は1世帯1点まで（スペシャルデッキセットMEGAは11点まで）",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.1999.co.jp/11371442",
+    "verified": true
+  },
+  {
+    "id": "hobbysearch-20261127-mega-symphonia",
+    "store": "ホビーサーチ",
+    "products": [
       "メガシンフォニア"
     ],
     "method": "web",
@@ -270,8 +457,7 @@ window.LOTTERIES = [
     "requirement": "ホビーサーチ通販の抽選販売。各商品のページから11/27 17時に応募開始（締切は未掲載）。参加条件ありと案内されているので、各商品ページで確認を。購入は1世帯1点まで（スペシャルデッキセットMEGAは11点まで）",
     "conditions": null,
     "forms": [
-      "box_shrink",
-      "set"
+      "box_shrink"
     ],
     "url": "https://www.1999.co.jp/11371442",
     "verified": true
@@ -382,10 +568,26 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "itoyokado-20261127",
+    "id": "itoyokado-20261127-ninja-spinner",
     "store": "イトーヨーカドー・アリオ（一部店舗・店頭QR）",
     "products": [
-      "ニンジャスピナー",
+      "ニンジャスピナー"
+    ],
+    "method": "store",
+    "start": "2026-11-27T10:00:00+09:00",
+    "end": "2026-11-29T23:59:00+09:00",
+    "requirement": "一部の店舗で行う抽選。店頭に貼られたQRコードを読み込み、LivePocketから応募する（結果もLivePocketで確認）。販売は12/18〜12/20の予定。対象店舗・受付時間・購入できる数は各店の掲示で確認してください",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "itoyokado-20261127-munikis-zero",
+    "store": "イトーヨーカドー・アリオ（一部店舗・店頭QR）",
+    "products": [
       "ムニキスゼロ"
     ],
     "method": "store",
@@ -650,14 +852,109 @@ window.LOTTERIES = [
     "result_how": "店頭で発表"
   },
   {
-    "id": "biccamera-namba-20261127",
+    "id": "biccamera-namba-20261127-30th-box",
     "store": "ビックカメラ なんば店",
     "products": [
-      "30th CELEBRATION BOX",
-      "MEGAドリームex",
-      "ニンジャスピナー",
-      "ストームエメラルダ",
-      "メガブレイブ",
+      "30th CELEBRATION BOX"
+    ],
+    "method": "store",
+    "start": "2026-11-27T00:00:00+09:00",
+    "end": "2026-11-29T23:59:00+09:00",
+    "result": "2026-12-04",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-06",
+    "requirement": "なんば店の店頭で受け付ける抽選（11/27〜11/29）。受付時間・応募の条件・購入できる数はお店の案内で確認してください",
+    "conditions": null,
+    "forms": [
+      "pack"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "biccamera-namba-20261127-mega-dream-ex",
+    "store": "ビックカメラ なんば店",
+    "products": [
+      "MEGAドリームex"
+    ],
+    "method": "store",
+    "start": "2026-11-27T00:00:00+09:00",
+    "end": "2026-11-29T23:59:00+09:00",
+    "result": "2026-12-04",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-06",
+    "requirement": "なんば店の店頭で受け付ける抽選（11/27〜11/29）。受付時間・応募の条件・購入できる数はお店の案内で確認してください",
+    "conditions": null,
+    "forms": [
+      "pack"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "biccamera-namba-20261127-ninja-spinner",
+    "store": "ビックカメラ なんば店",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "store",
+    "start": "2026-11-27T00:00:00+09:00",
+    "end": "2026-11-29T23:59:00+09:00",
+    "result": "2026-12-04",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-06",
+    "requirement": "なんば店の店頭で受け付ける抽選（11/27〜11/29）。受付時間・応募の条件・購入できる数はお店の案内で確認してください",
+    "conditions": null,
+    "forms": [
+      "pack"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "biccamera-namba-20261127-storm-emeralda",
+    "store": "ビックカメラ なんば店",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "store",
+    "start": "2026-11-27T00:00:00+09:00",
+    "end": "2026-11-29T23:59:00+09:00",
+    "result": "2026-12-04",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-06",
+    "requirement": "なんば店の店頭で受け付ける抽選（11/27〜11/29）。受付時間・応募の条件・購入できる数はお店の案内で確認してください",
+    "conditions": null,
+    "forms": [
+      "pack"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "biccamera-namba-20261127-mega-brave",
+    "store": "ビックカメラ なんば店",
+    "products": [
+      "メガブレイブ"
+    ],
+    "method": "store",
+    "start": "2026-11-27T00:00:00+09:00",
+    "end": "2026-11-29T23:59:00+09:00",
+    "result": "2026-12-04",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-06",
+    "requirement": "なんば店の店頭で受け付ける抽選（11/27〜11/29）。受付時間・応募の条件・購入できる数はお店の案内で確認してください",
+    "conditions": null,
+    "forms": [
+      "pack"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "biccamera-namba-20261127-mega-symphonia",
+    "store": "ビックカメラ なんば店",
+    "products": [
       "メガシンフォニア"
     ],
     "method": "store",
@@ -666,7 +963,7 @@ window.LOTTERIES = [
     "result": "2026-12-04",
     "buy_start": "2026-12-05",
     "buy_end": "2026-12-06",
-    "requirement": "なんば店の店頭で受け付ける抽選（11/27〜11/29）。対象は30th CELEBRATION・MEGAドリームex・ニンジャスピナー・ストームエメラルダ・メガブレイブ・メガシンフォニア。受付時間・応募の条件・購入できる数はお店の案内で確認してください",
+    "requirement": "なんば店の店頭で受け付ける抽選（11/27〜11/29）。受付時間・応募の条件・購入できる数はお店の案内で確認してください",
     "conditions": null,
     "forms": [
       "pack"
@@ -752,12 +1049,75 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "kiddyland-fujimi-20261121",
+    "id": "kiddyland-fujimi-20261121-storm-emeralda",
     "store": "キデイランド ららぽーと富士見店",
     "products": [
-      "ストームエメラルダ",
-      "30th CELEBRATION BOX",
-      "スペシャルデッキセットMEGA",
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-11-21T10:00:00+09:00",
+    "end": "2026-11-23T23:59:00+09:00",
+    "result": "2026-11-27T18:00:00+09:00",
+    "result_how": "LivePocketからメールで連絡",
+    "requirement": "LivePocket（無料の会員登録）で商品ごとに1人1回応募。当選発表は11月27日18時ごろメールで、購入は11月28日〜30日に店頭レジで。受け取り時に本人確認書類が必要で、代理購入は不可。ストームエメラルダと30thは1BOX限定でシュリンクを外して販売。スペシャルデッキセットMEGA、スターターセットex（イーブイ／ゾロア＆ゾロアーク／ニャオハ＆マスカーニャ）は各1点まで",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/p/hpmzs",
+    "verified": true
+  },
+  {
+    "id": "kiddyland-fujimi-20261121-30th-box",
+    "store": "キデイランド ららぽーと富士見店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-11-21T10:00:00+09:00",
+    "end": "2026-11-23T23:59:00+09:00",
+    "result": "2026-11-27T18:00:00+09:00",
+    "result_how": "LivePocketからメールで連絡",
+    "requirement": "LivePocket（無料の会員登録）で商品ごとに1人1回応募。当選発表は11月27日18時ごろメールで、購入は11月28日〜30日に店頭レジで。受け取り時に本人確認書類が必要で、代理購入は不可。ストームエメラルダと30thは1BOX限定でシュリンクを外して販売。スペシャルデッキセットMEGA、スターターセットex（イーブイ／ゾロア＆ゾロアーク／ニャオハ＆マスカーニャ）は各1点まで",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/p/hpmzs",
+    "verified": true
+  },
+  {
+    "id": "kiddyland-fujimi-20261121-special-deck-mega",
+    "store": "キデイランド ららぽーと富士見店",
+    "products": [
+      "スペシャルデッキセットMEGA"
+    ],
+    "method": "web",
+    "start": "2026-11-21T10:00:00+09:00",
+    "end": "2026-11-23T23:59:00+09:00",
+    "result": "2026-11-27T18:00:00+09:00",
+    "result_how": "LivePocketからメールで連絡",
+    "requirement": "LivePocket（無料の会員登録）で商品ごとに1人1回応募。当選発表は11月27日18時ごろメールで、購入は11月28日〜30日に店頭レジで。受け取り時に本人確認書類が必要で、代理購入は不可。ストームエメラルダと30thは1BOX限定でシュリンクを外して販売。スペシャルデッキセットMEGA、スターターセットex（イーブイ／ゾロア＆ゾロアーク／ニャオハ＆マスカーニャ）は各1点まで",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://livepocket.jp/p/hpmzs",
+    "verified": true
+  },
+  {
+    "id": "kiddyland-fujimi-20261121-starter-set-ex",
+    "store": "キデイランド ららぽーと富士見店",
+    "products": [
       "スターターセットex"
     ],
     "method": "web",
@@ -771,35 +1131,79 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [
-      "box_noshrink",
       "set"
     ],
     "url": "https://livepocket.jp/p/hpmzs",
     "verified": true
   },
   {
-    "id": "pokecen-online-20261201",
+    "id": "pokecen-online-20261201-30th-box",
     "store": "ポケモンセンターオンライン",
     "products": [
-      "30th CELEBRATION BOX",
-      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
-      "30th CELEBRATION FUTURISTIC BOX"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-01T14:00:00+09:00",
     "end": "2026-12-07T16:59:00+09:00",
     "result": "2026-12-16T15:00:00+09:00",
     "result_how": "マイページの抽選履歴一覧かメールで確認",
-    "buy_text": "30th BOXは12/16 15時〜12/21 16:59、プレミアムデッキセットは12/16 17時〜12/21 16:59、FUTURISTIC BOXは12/17 15時〜12/22 16:59",
-    "requirement": "ポケモンセンターオンラインの会員が応募できる30周年記念商品の抽選。プレイヤーズクラブで本人認証（マイナンバーカード）を済ませた人の枠と、未認証の人の枠（クレジットカード払いのみ）から1つを選ぶ。1つの抽選につき1人1回。当選発表は30th BOXが12月16日15時以降、プレミアムデッキセットが12月16日17時以降、FUTURISTIC BOXが12月17日15時以降",
+    "buy_text": "12/16 15時〜12/21 16:59",
+    "requirement": "ポケモンセンターオンラインの会員が応募できる30周年記念商品の抽選。プレイヤーズクラブで本人認証（マイナンバーカード）を済ませた人の枠と、未認証の人の枠（クレジットカード払いのみ）から1つを選ぶ。1つの抽選につき1人1回",
     "note": "本人認証済み枠は、ポケモンセンターオンラインとプレイヤーズクラブの登録メールアドレスがそろっている必要あり。応募期間中はキャンセルできる",
     "conditions": [
       "会員登録",
       "本人確認"
     ],
     "forms": [
-      "box_shrink",
+      "box_shrink"
+    ],
+    "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+    "verified": true
+  },
+  {
+    "id": "pokecen-online-20261201-30th-premium-deck",
+    "store": "ポケモンセンターオンライン",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "web",
+    "start": "2026-12-01T14:00:00+09:00",
+    "end": "2026-12-07T16:59:00+09:00",
+    "result": "2026-12-16T17:00:00+09:00",
+    "result_how": "マイページの抽選履歴一覧かメールで確認",
+    "buy_text": "12/16 17時〜12/21 16:59",
+    "requirement": "ポケモンセンターオンラインの会員が応募できる30周年記念商品の抽選。プレイヤーズクラブで本人認証（マイナンバーカード）を済ませた人の枠と、未認証の人の枠（クレジットカード払いのみ）から1つを選ぶ。1つの抽選につき1人1回",
+    "note": "本人認証済み枠は、ポケモンセンターオンラインとプレイヤーズクラブの登録メールアドレスがそろっている必要あり。応募期間中はキャンセルできる",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
       "set"
+    ],
+    "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+    "verified": true
+  },
+  {
+    "id": "pokecen-online-20261201-30th-futuristic",
+    "store": "ポケモンセンターオンライン",
+    "products": [
+      "30th CELEBRATION FUTURISTIC BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-01T14:00:00+09:00",
+    "end": "2026-12-07T16:59:00+09:00",
+    "result": "2026-12-17T15:00:00+09:00",
+    "result_how": "マイページの抽選履歴一覧かメールで確認",
+    "buy_text": "12/17 15時〜12/22 16:59",
+    "requirement": "ポケモンセンターオンラインの会員が応募できる30周年記念商品の抽選。プレイヤーズクラブで本人認証（マイナンバーカード）を済ませた人の枠と、未認証の人の枠（クレジットカード払いのみ）から1つを選ぶ。1つの抽選につき1人1回",
+    "note": "本人認証済み枠は、ポケモンセンターオンラインとプレイヤーズクラブの登録メールアドレスがそろっている必要あり。応募期間中はキャンセルできる",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
     ],
     "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
     "verified": true
@@ -824,23 +1228,42 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "geo-20261130",
+    "id": "geo-20261130-hadou-seeker",
     "store": "ゲオ",
     "products": [
-      "ハドウシーカー",
-      "30th CELEBRATION カードセット"
+      "ハドウシーカー"
     ],
     "method": "web",
     "start": "2026-11-30T11:00:00+09:00",
     "end": "2026-12-03T17:59:00+09:00",
-    "requirement": "ゲオ抽選販売専用サイトからGEO IDでログインして応募。レンタル機能付きPontaカードとゲオアプリの連携が必要で、購入時に本人確認書類の提示あり。1人1点1回まで。ハドウシーカーはBOX回収・パックのみのお渡し、30th カードセットは9種まとめての販売",
+    "requirement": "ゲオ抽選販売専用サイトからGEO IDでログインして応募。レンタル機能付きPontaカードとゲオアプリの連携が必要で、購入時に本人確認書類の提示あり。1人1点1回まで。BOXは回収され、パックだけのお渡し",
     "conditions": [
       "会員登録",
       "アプリ",
       "本人確認"
     ],
     "forms": [
-      "pack",
+      "pack"
+    ],
+    "url": "https://geo-online.co.jp/news/792",
+    "verified": true
+  },
+  {
+    "id": "geo-20261130-30th-cardset",
+    "store": "ゲオ",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "web",
+    "start": "2026-11-30T11:00:00+09:00",
+    "end": "2026-12-03T17:59:00+09:00",
+    "requirement": "ゲオ抽選販売専用サイトからGEO IDでログインして応募。レンタル機能付きPontaカードとゲオアプリの連携が必要で、購入時に本人確認書類の提示あり。1人1点1回まで。カードセットは9種まとめての販売",
+    "conditions": [
+      "会員登録",
+      "アプリ",
+      "本人確認"
+    ],
+    "forms": [
       "set"
     ],
     "url": "https://geo-online.co.jp/news/792",
@@ -1064,10 +1487,28 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "trecaplaza55-20261123",
+    "id": "trecaplaza55-20261123-30th-cardset",
     "store": "トレカプラザ55通販",
     "products": [
-      "30th CELEBRATION カードセット",
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "web",
+    "start": "2026-11-23T20:00:00+09:00",
+    "end": "2026-11-30T23:59:00+09:00",
+    "requirement": "再入荷・キャンセル分の抽選。通販店の会員登録（会員番号の入力）が必要・1人1回・カードセット9種とスターターセットex3種から選んで応募・当選者だけ12/1〜12/2にメール連絡・12/4 23:59までに支払い",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfMYEQnQHZIXlZXRSR5pLb7glqN5fz9uBp-pVcEjKiMC4VfHg/viewform",
+    "verified": true
+  },
+  {
+    "id": "trecaplaza55-20261123-starter-set-ex",
+    "store": "トレカプラザ55通販",
+    "products": [
       "スターターセットex"
     ],
     "method": "web",
@@ -1145,14 +1586,109 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "shimamura-20261117",
+    "id": "shimamura-20261117-hadou-seeker",
     "store": "しまむら（しまむらパーク）",
     "products": [
-      "ハドウシーカー",
-      "30th CELEBRATION BOX",
-      "30th CELEBRATION カードセット",
-      "ストームエメラルダ",
-      "スターターセットex",
+      "ハドウシーカー"
+    ],
+    "method": "app",
+    "start": "2026-11-17T13:00:00+09:00",
+    "end": "2026-11-22T23:00:00+09:00",
+    "requirement": "しまむらパークアプリから応募",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.shop-shimamura.com/disp/itemlist/?pre_rsv_icon=1",
+    "verified": true
+  },
+  {
+    "id": "shimamura-20261117-30th-box",
+    "store": "しまむら（しまむらパーク）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "app",
+    "start": "2026-11-17T13:00:00+09:00",
+    "end": "2026-11-22T23:00:00+09:00",
+    "requirement": "しまむらパークアプリから応募",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.shop-shimamura.com/disp/itemlist/?pre_rsv_icon=1",
+    "verified": true
+  },
+  {
+    "id": "shimamura-20261117-30th-cardset",
+    "store": "しまむら（しまむらパーク）",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "app",
+    "start": "2026-11-17T13:00:00+09:00",
+    "end": "2026-11-22T23:00:00+09:00",
+    "requirement": "しまむらパークアプリから応募",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://www.shop-shimamura.com/disp/itemlist/?pre_rsv_icon=1",
+    "verified": true
+  },
+  {
+    "id": "shimamura-20261117-storm-emeralda",
+    "store": "しまむら（しまむらパーク）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "app",
+    "start": "2026-11-17T13:00:00+09:00",
+    "end": "2026-11-22T23:00:00+09:00",
+    "requirement": "しまむらパークアプリから応募",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.shop-shimamura.com/disp/itemlist/?pre_rsv_icon=1",
+    "verified": true
+  },
+  {
+    "id": "shimamura-20261117-starter-set-ex",
+    "store": "しまむら（しまむらパーク）",
+    "products": [
+      "スターターセットex"
+    ],
+    "method": "app",
+    "start": "2026-11-17T13:00:00+09:00",
+    "end": "2026-11-22T23:00:00+09:00",
+    "requirement": "しまむらパークアプリから応募",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://www.shop-shimamura.com/disp/itemlist/?pre_rsv_icon=1",
+    "verified": true
+  },
+  {
+    "id": "shimamura-20261117-special-deck-mega",
+    "store": "しまむら（しまむらパーク）",
+    "products": [
       "スペシャルデッキセットMEGA"
     ],
     "method": "app",
@@ -1164,7 +1700,6 @@ window.LOTTERIES = [
       "アプリ"
     ],
     "forms": [
-      "box_shrink",
       "set"
     ],
     "url": "https://www.shop-shimamura.com/disp/itemlist/?pre_rsv_icon=1",
@@ -1229,11 +1764,49 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "pokecen-online-4th",
+    "id": "pokecen-online-4th-30th-box",
     "store": "ポケモンセンターオンライン（第4回追加抽選）",
     "products": [
-      "30th CELEBRATION BOX",
-      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": null,
+    "end": null,
+    "requirement": "12月頃に実施予定。日程は未発表",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.pokemoncenter-online.com/news/?id=20260929",
+    "verified": true,
+    "tentative": true
+  },
+  {
+    "id": "pokecen-online-4th-30th-premium-deck",
+    "store": "ポケモンセンターオンライン（第4回追加抽選）",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "web",
+    "start": null,
+    "end": null,
+    "requirement": "12月頃に実施予定。日程は未発表",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [],
+    "url": "https://www.pokemoncenter-online.com/news/?id=20260929",
+    "verified": true,
+    "tentative": true
+  },
+  {
+    "id": "pokecen-online-4th-30th-futuristic",
+    "store": "ポケモンセンターオンライン（第4回追加抽選）",
+    "products": [
       "30th CELEBRATION FUTURISTIC BOX"
     ],
     "method": "web",
@@ -1408,13 +1981,81 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "amazon-invite",
+    "id": "amazon-invite-hadou-seeker",
     "store": "Amazon（招待リクエスト）",
     "products": [
-      "ハドウシーカー",
-      "30th CELEBRATION BOX",
-      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
-      "スタートデッキ100 バトルコレクション",
+      "ハドウシーカー"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はハドウシーカーの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-box",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はハドウシーカーの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-30th-premium-deck",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はハドウシーカーの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-start-deck-100",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
+      "スタートデッキ100 バトルコレクション"
+    ],
+    "method": "invite",
+    "start": null,
+    "end": null,
+    "requirement": "各商品ページの「招待をリクエストする」から申し込み。選ばれた人に招待メールが届く（リクエストは12か月有効・締切なし）。リンク先はハドウシーカーの商品ページ",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
+    "verified": true
+  },
+  {
+    "id": "amazon-invite-mega-dream-ex",
+    "store": "Amazon（招待リクエスト）",
+    "products": [
       "MEGAドリームex"
     ],
     "method": "invite",
@@ -1456,12 +2097,84 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "kiddyland-fujimi-20261128",
+    "id": "kiddyland-fujimi-20261128-build-miraidon",
     "store": "キデイランド ららぽーと富士見店",
     "products": [
-      "スターターデッキ＆ビルドセット 未来のミライドンex",
-      "スターターデッキ＆ビルドセット 古代のコライドンex",
-      "30th CELEBRATION カードセット",
+      "スターターデッキ＆ビルドセット 未来のミライドンex"
+    ],
+    "method": "web",
+    "start": "2026-11-28T10:00:00+09:00",
+    "end": "2026-11-30T23:59:00+09:00",
+    "result": "2026-12-04T18:00:00+09:00",
+    "result_how": "LivePocketからメールで連絡",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-07",
+    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選するとデッキ＆ビルドセットは各1点、30th カードセットは9種を各1点、ストームエメラルダは1BOX（30パック）まで購入できる。受け取りは12/5〜12/7に店頭レジで、本人確認書類と当選のQRコードが必要。代理・同伴者の購入は不可。BOXはシュリンクを外して渡される",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "set"
+    ],
+    "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
+    "url": "https://livepocket.jp/e/3e_xj",
+    "verified": true
+  },
+  {
+    "id": "kiddyland-fujimi-20261128-build-koraidon",
+    "store": "キデイランド ららぽーと富士見店",
+    "products": [
+      "スターターデッキ＆ビルドセット 古代のコライドンex"
+    ],
+    "method": "web",
+    "start": "2026-11-28T10:00:00+09:00",
+    "end": "2026-11-30T23:59:00+09:00",
+    "result": "2026-12-04T18:00:00+09:00",
+    "result_how": "LivePocketからメールで連絡",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-07",
+    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選するとデッキ＆ビルドセットは各1点、30th カードセットは9種を各1点、ストームエメラルダは1BOX（30パック）まで購入できる。受け取りは12/5〜12/7に店頭レジで、本人確認書類と当選のQRコードが必要。代理・同伴者の購入は不可。BOXはシュリンクを外して渡される",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "set"
+    ],
+    "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
+    "url": "https://livepocket.jp/e/3e_xj",
+    "verified": true
+  },
+  {
+    "id": "kiddyland-fujimi-20261128-30th-cardset",
+    "store": "キデイランド ららぽーと富士見店",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "web",
+    "start": "2026-11-28T10:00:00+09:00",
+    "end": "2026-11-30T23:59:00+09:00",
+    "result": "2026-12-04T18:00:00+09:00",
+    "result_how": "LivePocketからメールで連絡",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-07",
+    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選するとデッキ＆ビルドセットは各1点、30th カードセットは9種を各1点、ストームエメラルダは1BOX（30パック）まで購入できる。受け取りは12/5〜12/7に店頭レジで、本人確認書類と当選のQRコードが必要。代理・同伴者の購入は不可。BOXはシュリンクを外して渡される",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "set"
+    ],
+    "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
+    "url": "https://livepocket.jp/e/3e_xj",
+    "verified": true
+  },
+  {
+    "id": "kiddyland-fujimi-20261128-storm-emeralda",
+    "store": "キデイランド ららぽーと富士見店",
+    "products": [
       "ストームエメラルダ"
     ],
     "method": "web",
@@ -1477,7 +2190,6 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [
-      "set",
       "box_noshrink"
     ],
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
@@ -1485,10 +2197,33 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "kiddyland-urawamisono-20261127",
+    "id": "kiddyland-urawamisono-20261127-hadou-seeker",
     "store": "キデイランド 浦和美園店",
     "products": [
-      "ハドウシーカー",
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-11-27T10:00:00+09:00",
+    "end": "2026-11-29T23:59:00+09:00",
+    "result": "2026-12-03T18:00:00+09:00",
+    "result_how": "LivePocketからメールで連絡",
+    "buy_start": "2026-12-04",
+    "buy_end": "2026-12-06",
+    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選すると1BOX（30パック）を購入でき、受け取りは12/4〜12/6に店頭レジで。本人確認書類が必要で、代理・同伴者の購入は不可。BOXはシュリンクを外して渡される",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/gfal2",
+    "verified": true
+  },
+  {
+    "id": "kiddyland-urawamisono-20261127-storm-emeralda",
+    "store": "キデイランド 浦和美園店",
+    "products": [
       "ストームエメラルダ"
     ],
     "method": "web",
