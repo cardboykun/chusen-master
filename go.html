@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="google-adsense-account" content="ca-pub-4423151056302895">
+<title>お店の投稿へ移動します｜抽選マスターくん</title>
+<script>
+// お店の X の投稿へそのまま移動する（?x=アカウント名/投稿の番号）。行き先は X の投稿だけ
+(function () {
+  var m = /^([A-Za-z0-9_]{1,15})\/(\d{5,25})$/.exec(new URLSearchParams(location.search).get("x") || "");
+  window.GO = m ? "https://x.com/" + m[1] + "/status/" + m[2] : null;
+  if (window.GO) location.replace(window.GO);
+})();
+</script>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1b2260;color:#fff;font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic UI",sans-serif;text-align:center}
+main{padding:24px}
+a{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px;background:#fff;color:#1b2260;font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<p id="msg">お店の投稿へ移動します。</p>
+<a id="link" href="lotteries.html">抽選一覧を見る</a>
+</main>
+<script>
+(function () {
+  var a = document.getElementById("link");
+  if (window.GO) { a.href = window.GO; a.textContent = "移動しないときはこちら"; }
+  else document.getElementById("msg").textContent = "リンクが正しくないようです。";
+})();
+</script>
+</body>
+</html>
