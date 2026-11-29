@@ -8,8 +8,32 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-28T12:40:00+09:00";
+window.SITE_UPDATED = "2026-11-29T09:40:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "yellowsubmarine-20261129",
+    "store": "イエローサブマリン（店頭）",
+    "products": [
+      "ムニキスゼロ",
+      "ハドウシーカー"
+    ],
+    "method": "store",
+    "start": "2026-11-29T10:00:00+09:00",
+    "end": "2026-12-02T20:00:00+09:00",
+    "result": "2026-12-05",
+    "buy_start": "2026-12-06",
+    "buy_end": "2026-12-08",
+    "requirement": "12月入荷分の購入権の抽選。各店に掲示された案内から応募する。ハドウシーカーは応募期間中に発行された300円以上のレシートが必要で、過去に当選した人は応募できない",
+    "conditions": [
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "note": "購入は12/8（火）の閉店まで。応募の条件は各店の掲示で確認してください",
+    "url": null,
+    "verified": false
+  },
   {
     "id": "tsutaya-stores-20261127",
     "store": "TSUTAYA 各店（店ごとの抽選）",
