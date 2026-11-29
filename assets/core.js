@@ -136,8 +136,9 @@
   const PRODUCTS = window.PRODUCTS || [];
   const productOf = (name) => PRODUCTS.find((p) => p.keys.includes(name));
   const lotteriesFor = (p, data = window.LOTTERIES || []) => data.filter((l) => l.products.some((n) => p.keys.includes(n)));
-  const productHref = (p) => p.article ? `${BASE}articles/${p.article}.html`
-    : p.slug && PAGES.products.includes(p.slug) ? `${BASE}products/${p.slug}.html`
+  // 商品ページがある商品（記事が無い、または記事が抽選の一覧を出さない＝build_pages.lottery_article）は商品ページを先に
+  const productHref = (p) => p.slug && PAGES.products.includes(p.slug) ? `${BASE}products/${p.slug}.html`
+    : p.article ? `${BASE}articles/${p.article}.html`
     : `${BASE}lotteries.html?product=${encodeURIComponent(p.keys[0])}`;
 
   // 商品ウォッチ：ウォッチした商品と「前回見た抽選」をこのブラウザの中だけに記録する（サーバーには送らない）
