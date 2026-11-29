@@ -3,11 +3,13 @@
    CSSだけで表現する。ポケモンのキャラクター・ロゴ・マーク・公式画像は一切使わない。 */
 
 :root{
-  --bg:#f3f4fa; --surface:#fff; --surface-2:#f7f8fd; --text:#151a2d; --muted:#5b6380; --line:#e2e5f0;
-  --navy:#0a0f24; --navy-2:#151c44;
-  --accent:#f0394a; --accent-soft:#ffe9eb;
+  --bg:#f6f5f0; --surface:#fff; --surface-2:#faf9f5; --text:#14213d; --muted:#5b6380; --line:#e3e1d8;
+  --navy:#14213d; --navy-2:#1f2f56;
+  /* 2026-11-30 持ち主が「紺と黄色」を選択。--accent＝リンクなどの文字の色、--cta＝押してほしいボタン、--gold＝目印（締切の残り・NEW・線）、--hot＝急ぎ（24時間以内）だけの赤 */
+  --accent:#2346a0; --accent-soft:#e9eefb;
+  --cta:#14213d; --on-cta:#fff; --gold:#ffc93c; --on-gold:#14213d; --hot:#d7263d;
   --ok:#11905a; --ok-soft:#e2f6ec; --warn:#a96a00; --warn-soft:#fff2d6; --chip:#eef0f7;
-  --holo:linear-gradient(115deg,#6ee7f9 0%,#a78bfa 22%,#f472b6 44%,#fcd34d 66%,#6ee7f9 88%);
+  --holo:linear-gradient(var(--gold),var(--gold)); /* 前は虹色のグラデーション。いまは黄色1色（名前はそのまま） */
   --radius:16px;
   --shadow:0 1px 2px rgba(16,24,64,.06),0 8px 24px -12px rgba(16,24,64,.18);
   --font-head:"M PLUS Rounded 1c",system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;
@@ -15,8 +17,8 @@
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --bg:#0a0e1d; --surface:#131a30; --surface-2:#18203a; --text:#e9ecf7; --muted:#9aa3c0; --line:#263052;
-    --accent:#ff5c6b; --accent-soft:#3a1a22; --ok:#4fd393; --ok-soft:#12301f; --warn:#f2b84b; --warn-soft:#382a10; --chip:#1d2643;
+    --bg:#0c1324; --surface:#161f38; --surface-2:#1b2644; --text:#eceff8; --muted:#9aa5c2; --line:#2a3658;
+    --accent:#ffc93c; --accent-soft:#2e2910; --cta:#ffc93c; --on-cta:#14213d; --hot:#ff6b7a; --ok:#4fd393; --ok-soft:#12301f; --warn:#f2b84b; --warn-soft:#382a10; --chip:#1d2643;
     --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -14px rgba(0,0,0,.7);
   }
 }
@@ -29,11 +31,11 @@ h1,h2,h3{font-family:var(--font-head);letter-spacing:.01em}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 
 /* ---------- Header ---------- */
-.site-header{position:sticky;top:0;z-index:20;background:rgba(10,15,36,.92);backdrop-filter:saturate(1.4) blur(10px);color:#fff}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(20,33,61,.96);backdrop-filter:saturate(1.4) blur(10px);color:#fff}
 .site-header::after{content:"";display:block;height:3px;background:var(--holo);background-size:200% 100%;animation:holo 8s linear infinite}
 .head-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;flex-wrap:wrap}
 .logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--font-head);font-weight:800;font-size:1.2rem;color:#fff}
-.logo-mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;font-size:1.05rem;transform:rotate(-6deg);box-shadow:0 0 0 2px rgba(255,255,255,.9),0 0 0 4px transparent;position:relative}
+.logo-mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--gold);color:var(--on-gold);font-size:1.05rem;transform:rotate(-6deg);box-shadow:0 0 0 2px rgba(255,255,255,.9),0 0 0 4px transparent;position:relative}
 .logo-mark::after{content:"";position:absolute;inset:-4px;border-radius:13px;padding:2px;background:var(--holo);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
 .header-nav{display:flex;gap:4px;flex-wrap:wrap}
 .header-nav a{text-decoration:none;color:rgba(255,255,255,.78);font-weight:700;font-size:.9rem;padding:6px 12px;border-radius:999px}
@@ -43,8 +45,6 @@ h1,h2,h3{font-family:var(--font-head);letter-spacing:.01em}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;overflow:hidden;color:#fff;background:
-  radial-gradient(600px 300px at 85% 10%,rgba(167,139,250,.35),transparent 60%),
-  radial-gradient(500px 280px at 10% 90%,rgba(110,231,249,.25),transparent 60%),
   linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);padding:44px 0 36px}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.55) 1px,transparent 1.5px);background-size:46px 46px;opacity:.18;mask-image:linear-gradient(180deg,#000,transparent)}
 .hero .wrap{position:relative}
@@ -80,8 +80,8 @@ h1,h2,h3{font-family:var(--font-head);letter-spacing:.01em}
 .today{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
 .today .section-head{margin-bottom:8px}
 .today .section-head h2::before{display:none}
-.pulse{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(240,57,74,.6);animation:pulse 1.8s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(240,57,74,0)}100%{box-shadow:0 0 0 0 rgba(240,57,74,0)}}
+.pulse{width:10px;height:10px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 0 rgba(215,38,61,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(215,38,61,0)}100%{box-shadow:0 0 0 0 rgba(215,38,61,0)}}
 /* 今日締切：店ごとに1行。押すと商品ごとのボタンが開く。6店目からは「ほか○店舗」の中（2026-11-29 持ち主の希望） */
 .today-list,.today-more{display:grid;gap:6px}
 .tl-store{border-radius:10px;background:var(--surface-2)}
@@ -92,7 +92,7 @@ h1,h2,h3{font-family:var(--font-head);letter-spacing:.01em}
 .tl-name::before{content:"▸";display:inline-block;margin-right:6px;color:var(--muted);transition:transform .15s}
 .tl-store[open] .tl-name::before{transform:rotate(90deg)}
 .tl-time,.tl-n{color:var(--muted);font-size:.85rem;font-variant-numeric:tabular-nums}
-.tl-store>summary b{margin-left:auto;color:var(--accent);font-size:.85rem}
+.tl-store>summary b{margin-left:auto;color:var(--hot);font-size:.85rem}
 .tl-prods{list-style:none;margin:0;padding:2px 12px 10px;display:flex;flex-wrap:wrap;gap:6px}
 .tl-prods a{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.85rem;font-weight:700;line-height:1.35;text-decoration:none;color:var(--text)}
 .tl-prods a:hover{border-color:var(--accent);color:var(--accent)}
@@ -157,8 +157,8 @@ h1,h2,h3{font-family:var(--font-head);letter-spacing:.01em}
 .card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px 14px 22px;display:grid;grid-template-columns:1fr auto;gap:6px 14px;box-shadow:var(--shadow);overflow:hidden}
 .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--line)}
 .card:has(.badge.open)::before{background:var(--holo)}
-.card.is-urgent{border-color:var(--accent)}
-.card.is-urgent::before{background:var(--accent)}
+.card.is-urgent{border-color:var(--hot)}
+.card.is-urgent::before{background:var(--hot)}
 /* X の速報のリンクで来た人が見に来た抽選（assets/product.js が付ける） */
 .card.is-target{scroll-margin-top:140px;border:2px solid #f59e0b;box-shadow:0 0 0 4px rgba(245,158,11,.18),var(--shadow)}
 .card.is-target .card-top::before{content:"👀 速報の抽選はこちら";order:-1;font-size:.78rem;font-weight:700;color:#92400e;background:#fef3c7;border-radius:999px;padding:2px 10px}
@@ -186,7 +186,7 @@ h1,h2,h3{font-family:var(--font-head);letter-spacing:.01em}
 .badge.cond-none{background:var(--ok-soft);color:var(--ok);font-weight:800}
 .badge.form{background:var(--accent-soft);color:var(--accent)}
 .badge.result{background:none;color:var(--accent);border:1px solid var(--accent);font-weight:700}
-.badge.market{background:linear-gradient(90deg,rgba(56,189,248,.14),rgba(244,114,182,.14));color:var(--text);font-weight:700;text-decoration:none;font-family:var(--font-num)}
+.badge.market{background:var(--warn-soft);color:var(--text);font-weight:700;text-decoration:none;font-family:var(--font-num)}
 a.badge.market:hover{text-decoration:underline}
 .badge.unverified{background:none;color:var(--warn);border:1px dashed var(--warn);font-weight:800}
 .card .result-how{margin:4px 0 0;color:var(--accent);font-size:.8rem;font-weight:700}
@@ -194,7 +194,8 @@ a.badge.market:hover{text-decoration:underline}
 .deadline{text-align:right;white-space:nowrap}
 .deadline .label{display:block;font-size:.72rem;color:var(--muted);font-weight:700}
 .deadline .date{font-family:var(--font-num);font-weight:800;font-size:1.15rem;font-variant-numeric:tabular-nums}
-.deadline .left{display:inline-block;margin-top:4px;font-size:.78rem;font-weight:800;color:#fff;background:var(--accent);border-radius:999px;padding:1px 10px}
+.deadline .left{display:inline-block;margin-top:4px;font-size:.78rem;font-weight:800;color:var(--on-gold);background:var(--gold);border-radius:999px;padding:1px 10px}
+.card.is-urgent .deadline .left{color:#fff;background:var(--hot)}
 .card .go{grid-column:1/-1;justify-self:start;margin-top:6px;font-size:.9rem;font-weight:800;color:var(--accent);text-decoration:none}
 .card .go:hover{text-decoration:underline}
 .card.is-closed{opacity:.6}
@@ -272,8 +273,8 @@ a.badge.market:hover{text-decoration:underline}
 .popular-list a:hover{transform:translateY(-2px)}
 .popular-list a:hover strong{text-decoration:underline}
 .popular-list .rank{flex:none;display:grid;place-items:center;width:2.2em;height:2.2em;border-radius:50%;font-family:var(--font-num);font-weight:900;font-size:1rem;color:#fff;background:var(--muted)}
-.popular-list li:nth-child(1) .rank{background:var(--holo);color:#1e1b4b;font-size:1.15rem;box-shadow:0 4px 12px -4px var(--accent)}
-.popular-list li:nth-child(2) .rank,.popular-list li:nth-child(3) .rank{background:var(--accent)}
+.popular-list li:nth-child(1) .rank{background:var(--gold);color:var(--on-gold);font-size:1.15rem}
+.popular-list li:nth-child(2) .rank,.popular-list li:nth-child(3) .rank{background:var(--cta);color:var(--on-cta)}
 .popular-list .body{display:grid;gap:3px;min-width:0}
 .popular-list .tag{justify-self:start;font-size:.72rem;font-weight:800;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:0 8px}
 .popular-list strong{font-family:var(--font-head);font-size:.98rem;line-height:1.5}
@@ -316,7 +317,7 @@ a.badge.market:hover{text-decoration:underline}
 .photo-pair .photo{margin:0}
 .steps{counter-reset:none;padding-left:1.4em}
 .timeline td:first-child{white-space:nowrap}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;border-radius:10px;padding:9px 18px;box-shadow:0 6px 16px -8px var(--accent)}
+.btn{display:inline-block;background:var(--cta);color:var(--on-cta);text-decoration:none;font-weight:800;border-radius:10px;padding:9px 18px}
 .btn:hover{filter:brightness(1.07)}
 .sources{font-size:.85rem}
 .note{font-size:.8rem;color:var(--muted)}
@@ -413,7 +414,7 @@ a.badge.market:hover{text-decoration:underline}
 .watch-btn{margin-left:auto;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:inherit;font-weight:800;font-size:.82rem;cursor:pointer}
 .watch-btn[aria-pressed="true"]{background:#fff7dd;border-color:#e8a400;color:#8a5a00}
 .watch-box{margin-top:28px}
-.badge.new{background:var(--accent);color:#fff;font-weight:800}
+.badge.new{background:var(--gold);color:var(--on-gold);font-weight:800}
 .today-x{margin:10px 0 0;font-size:.84rem;color:var(--muted)}
 .today-x a{font-weight:800}
 
@@ -439,21 +440,21 @@ a.badge.market:hover{text-decoration:underline}
 .my-num span{font-size:.78rem;color:var(--muted);font-weight:700}
 .my-num.is-won{border-color:transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,var(--holo) border-box;border:2px solid transparent}
 .my-stats-foot{grid-column:1/-1;margin:0;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;font-size:.85rem;color:var(--muted)}
-.my-stats-foot strong{color:var(--accent)}
+.my-stats-foot strong{color:var(--hot)}
 .my-tabs{margin-bottom:12px;max-width:100%;overflow-x:auto}
 .my-tabs button span{font-family:var(--font-num);opacity:.75}
 .my-item .my-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
 .my-act{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);color:var(--text);font:inherit;font-size:.84rem;font-weight:800;cursor:pointer}
-.my-apply{padding:7px 20px;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:#fff;font-size:.9rem;font-weight:800;text-decoration:none;text-align:center}
+.my-apply{padding:7px 20px;border-radius:999px;border:1px solid var(--cta);background:var(--cta);color:var(--on-cta);font-size:.9rem;font-weight:800;text-decoration:none;text-align:center}
 .my-apply:hover{filter:brightness(1.08)}
 .my-apply:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (max-width:600px){.my-apply{flex:1 1 100%;padding:10px 12px}}
-.my-act.is-main{background:var(--navy);border-color:var(--navy);color:#fff}
+.my-act.is-main{background:var(--cta);border-color:var(--cta);color:var(--on-cta)}
 .my-act.is-won{background:var(--ok);border-color:var(--ok);color:#fff}
 .my-act.is-lost{background:var(--chip)}
 .my-act.is-remove{margin-left:auto;background:none;border-color:transparent;color:var(--muted);font-weight:700;text-decoration:underline}
 .my-memo{grid-column:1/-1;width:100%;box-sizing:border-box;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--text);font:inherit;font-size:.85rem}
-.my-warn{margin:4px 0 0;color:var(--accent);font-size:.82rem;font-weight:700}
+.my-warn{margin:4px 0 0;color:var(--hot);font-size:.82rem;font-weight:700}
 .badge.my-st{color:#fff;background:var(--navy)}
 .badge.my-st.is-applied{background:#6d28d9}
 .badge.my-st.is-won{background:var(--ok)}
@@ -472,7 +473,7 @@ a.badge.market:hover{text-decoration:underline}
 .my-home{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;padding:12px 16px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);font-size:.9rem}
 .my-home[hidden]{display:none}
 .my-home strong{font-family:var(--font-head)}
-.my-home .is-hot{color:var(--accent);font-weight:800}
+.my-home .is-hot{color:var(--hot);font-weight:800}
 .my-home a{font-weight:800;color:var(--accent);text-decoration:none;white-space:nowrap}
 @media (max-width:600px){
   .my-stats{grid-template-columns:repeat(2,1fr)}
@@ -517,15 +518,15 @@ a.badge.market:hover{text-decoration:underline}
 .faq summary{font-weight:800;cursor:pointer}
 .faq details p{margin:8px 0 0;font-size:.92rem}
 /* 記事のタイトル下の「開封期待値」への案内（2026-11-25） */
-.ev-cta{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:12px 14px;border-radius:var(--radius);text-decoration:none;color:inherit;background:linear-gradient(120deg,rgba(255,214,102,.22),rgba(140,200,255,.20),rgba(220,160,255,.22));border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .2s}
+.ev-cta{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:12px 14px;border-radius:var(--radius);text-decoration:none;color:inherit;background:var(--warn-soft);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .2s}
 .ev-cta:hover{transform:translateY(-2px)}
-.ev-cta-icon{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#ffd35a,#ff9f43);color:#fff;font-weight:900;font-size:1.1rem}
+.ev-cta-icon{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--on-gold);font-weight:900;font-size:1.1rem}
 .ev-cta-text{flex:1;display:grid;gap:2px;min-width:0}
 .ev-cta-text strong{font-family:var(--font-head);font-size:.98rem}
 .ev-cta-text span{color:var(--muted);font-size:.8rem}
 .ev-cta-go{flex:none;font-weight:800;font-size:.85rem;white-space:nowrap}
 @media (max-width:520px){.ev-cta{flex-wrap:wrap}.ev-cta-go{width:100%;text-align:right}}
-.hero-ev{max-width:560px;margin:16px 0 0;background:linear-gradient(120deg,rgba(255,214,102,.18),rgba(140,200,255,.14),rgba(220,160,255,.18));border-color:rgba(255,255,255,.25);box-shadow:none;color:#fff}
+.hero-ev{max-width:560px;margin:16px 0 0;background:rgba(255,201,60,.14);border-color:rgba(255,255,255,.25);box-shadow:none;color:#fff}
 .hero-ev .ev-cta-text span{color:rgba(255,255,255,.72)}
 .hero-ev .ev-cta-go{color:#ffd35a}
 
@@ -548,7 +549,7 @@ a.badge.market:hover{text-decoration:underline}
   /* たたんだままでも応募先へ行けるボタン（2026-11-29 持ち主の希望）。受付終了のカードには出さない。文字は CSS で短くしている（HTML のリンクの文は長いまま） */
   .list:not(.my-list)>.card.is-closed:not(.is-open):not(.is-target) .card-foot{display:none}
   .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot{margin-top:6px;padding-top:0}
-  .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot .go{flex:1 1 0;min-width:0;display:block;text-align:center;padding:9px 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:0;line-height:1.2;text-decoration:none}
+  .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot .go{flex:1 1 0;min-width:0;display:block;text-align:center;padding:9px 12px;border-radius:999px;background:var(--cta);color:var(--on-cta);font-size:0;line-height:1.2;text-decoration:none}
   .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot .go::after{content:"申し込む →";font-size:.92rem;font-weight:800}
   .list:not(.my-list)>.card:not(.is-open):not(.is-target):has(.badge.upcoming) .card-foot .go::after{content:"告知を見る →"}
   .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot .go[rel~="sponsored"]::after{content:"Amazonで見る（広告）→"}
