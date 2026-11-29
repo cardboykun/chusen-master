@@ -8,8 +8,27 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-29T12:30:00+09:00";
+window.SITE_UPDATED = "2026-11-29T17:40:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "tcg193-20261129",
+    "store": "TCGショップ193",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-03T23:59:00+09:00",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-07",
+    "requirement": "カードセット9種をまとめて買える抽選。12/3 23:59まで受付で、当選すると12/5〜12/7に購入できる。応募できる店舗・応募のしかた・条件は、お店の公式Xの案内で確認してください",
+    "conditions": null,
+    "forms": [
+      "set"
+    ],
+    "url": null,
+    "verified": false
+  },
   {
     "id": "cardbox-tsu-20261129",
     "store": "カードボックス 津店",
