@@ -11,6 +11,70 @@
 window.SITE_UPDATED = "2026-11-29T12:30:00+09:00";
 window.LOTTERIES = [
   {
+    "id": "cardbox-tsu-20261129",
+    "store": "カードボックス 津店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "store",
+    "start": null,
+    "end": "2026-11-29T22:00:00+09:00",
+    "requirement": "三重・津市のカードショップの抽選。11/29 22時まで受付。応募方法・条件はお店の案内で確認してください",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "pokemoncardlounge-20261129",
+    "store": "ポケモンカードラウンジ",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-11-29T23:59:00+09:00",
+    "requirement": "東京のポケモンカードラウンジの抽選。11/29まで受付。応募方法・条件はお店の案内で確認してください",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "kirin-otaroad-20261129",
+    "store": "KIRIN オタロード店",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-11-29T23:58:00+09:00",
+    "requirement": "大阪・日本橋オタロードのカードショップの抽選。11/29 23時58分まで受付。応募方法・条件はお店の案内で確認してください",
+    "conditions": null,
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "ryubundo-okayama-20261129",
+    "store": "隆文堂書店",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-11-29T23:59:00+09:00",
+    "requirement": "岡山の書店の抽選。11/29まで受付。応募方法・条件はお店のXの案内で確認してください",
+    "conditions": null,
+    "forms": [],
+    "url": "https://x.com/RyubunOkayama/status/2126175926132277439",
+    "verified": false
+  },
+  {
     "id": "pitin-nishikasai-20261129",
     "store": "ピットイン 西葛西店",
     "products": [
