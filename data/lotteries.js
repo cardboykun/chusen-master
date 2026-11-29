@@ -11,6 +11,26 @@
 window.SITE_UPDATED = "2026-11-29T12:30:00+09:00";
 window.LOTTERIES = [
   {
+    "id": "pitin-nishikasai-20261129",
+    "store": "ピットイン 西葛西店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": "2026-11-29T15:40:00+09:00",
+    "end": "2026-12-02T22:00:00+09:00",
+    "result_how": "当選者だけにXのDMで連絡",
+    "buy_start": "2026-12-03",
+    "buy_end": "2026-12-04",
+    "requirement": "東京・江戸川区西葛西のおもちゃ・カードのお店。お店のX（@ToyPitin）をフォローして、抽選の案内の投稿をリポストすると応募になる。当選すると1BOX買える。くわしい条件はお店の投稿で確認してください",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "url": "https://x.com/ToyPitin/status/2126929357822431612",
+    "verified": true
+  },
+  {
     "id": "yellowsubmarine-20261129-munikis-zero",
     "store": "イエローサブマリン（店頭）",
     "products": [
