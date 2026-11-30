@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-30T20:03:00+09:00";
+window.SITE_UPDATED = "2026-11-30T20:53:00+09:00";
 window.LOTTERIES = [
   {
     "id": "aeontohoku-20261204-munikis-zero",
@@ -944,6 +944,46 @@ window.LOTTERIES = [
     "start": "2026-11-27T10:00:00+09:00",
     "end": "2026-11-29T23:59:00+09:00",
     "requirement": "一部の店舗で行う抽選。店頭に貼られたQRコードを読み込み、LivePocketから応募する（結果もLivePocketで確認）。販売は12/18〜12/20の予定。対象店舗・受付時間・購入できる数は各店の掲示で確認してください",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "itoyokado-20261204-30th-box",
+    "store": "イトーヨーカドー・アリオ（一部店舗・店頭QR）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "store",
+    "start": "2026-12-04T00:00:00+09:00",
+    "end": "2026-12-06T23:59:00+09:00",
+    "requirement": "店頭に掲示されたQRコードを読み込み、LivePocketから応募する抽選。対象店舗と実際の受付時間は各店の掲示で確認してください",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-27",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "itoyokado-20261204-hadou-seeker",
+    "store": "イトーヨーカドー・アリオ（一部店舗・店頭QR）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "store",
+    "start": "2026-12-04T00:00:00+09:00",
+    "end": "2026-12-06T23:59:00+09:00",
+    "requirement": "店頭に掲示されたQRコードを読み込み、LivePocketから応募する抽選。対象店舗と実際の受付時間は各店の掲示で確認してください",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-27",
     "conditions": [
       "会員登録"
     ],
