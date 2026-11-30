@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-30T13:20:00+09:00";
+window.SITE_UPDATED = "2026-11-30T15:19:00+09:00";
 window.LOTTERIES = [
   {
     "id": "aeontohoku-20261204-munikis-zero",
@@ -1298,6 +1298,32 @@ window.LOTTERIES = [
     "buy_end": "2026-12-06",
     "requirement": "なんば店の店頭で受け付ける抽選（11/27〜11/29）。受付時間・応募の条件・購入できる数はお店の案内で確認してください",
     "conditions": null,
+    "forms": [
+      "pack"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "biccamera-akiba-20261201",
+    "store": "ビックカメラ AKIBA",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "store",
+    "start": "2026-12-01T13:00:00+09:00",
+    "end": "2026-12-02T19:00:00+09:00",
+    "result": "2026-12-04",
+    "result_how": "7Fおもちゃコーナーとビックカメラ AKIBAのXで発表",
+    "buy_start": "2026-12-05",
+    "buy_end": "2026-12-06",
+    "requirement": "AKIBA店7Fおもちゃコーナーのレジで受付（12/1・12/2の各日13時〜19時）。ビックカメラSuicaカード（本カード）の会員が対象で、マイナンバーカードの現物が必要。11/1〜11/30にビックカメラ各店で同じ商品を買った人は対象外。1人20パックまで（外箱は回収）。応募時のレシートが抽選の控えになります。受付は早めに終了する場合があります",
+    "note": "1人1回まで。代理での受付・購入は不可",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
     "forms": [
       "pack"
     ],
