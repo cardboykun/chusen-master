@@ -8,8 +8,132 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-30T12:40:00+09:00";
+window.SITE_UPDATED = "2026-11-30T13:20:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "aeontohoku-20261204-munikis-zero",
+    "store": "イオン東北オンライン（先着販売）",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "web",
+    "start": "2026-12-04T10:00:00+09:00",
+    "end": null,
+    "buy_start": "2026-12-20",
+    "buy_end": "2027-01-09",
+    "requirement": "イオン東北オンラインのBOX先着販売（抽選ではありません。なくなり次第終了）。イオンカード（またはコスモ・ザ・カード・オーパス）の会員だけが買え、支払いもそのカードのクレジット払いだけ。iAEONアプリのID登録が必要で、1IDにつき1点まで。受け取りは選んだお店の店頭だけ（配送なし）で、注文した本人が受け取ります。シュリンクは外して渡されます",
+    "note": "受取期間は12/20(日)〜1/9(土)。受け取れるお店は販売ページの対象店舗一覧で確認してください",
+    "conditions": [
+      "会員登録",
+      "アプリ",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://ec.aeontohoku.net/marugoto/pokemon_box/eventtop?eid=0311",
+    "verified": true,
+    "same_page": true
+  },
+  {
+    "id": "aeontohoku-20261204-hadou-seeker",
+    "store": "イオン東北オンライン（先着販売）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-04T10:00:00+09:00",
+    "end": null,
+    "buy_start": "2026-12-20",
+    "buy_end": "2027-01-09",
+    "requirement": "イオン東北オンラインのBOX先着販売（抽選ではありません。なくなり次第終了）。イオンカード（またはコスモ・ザ・カード・オーパス）の会員だけが買え、支払いもそのカードのクレジット払いだけ。iAEONアプリのID登録が必要で、1IDにつき1点まで。受け取りは選んだお店の店頭だけ（配送なし）で、注文した本人が受け取ります。シュリンクは外して渡されます",
+    "note": "受取期間は12/20(日)〜1/9(土)。受け取れるお店は販売ページの対象店舗一覧で確認してください",
+    "conditions": [
+      "会員登録",
+      "アプリ",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://ec.aeontohoku.net/marugoto/pokemon_box/eventtop?eid=0311",
+    "verified": true,
+    "same_page": true
+  },
+  {
+    "id": "aeontohoku-20261204-ninja-spinner",
+    "store": "イオン東北オンライン（先着販売）",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": "2026-12-04T10:00:00+09:00",
+    "end": null,
+    "buy_start": "2026-12-20",
+    "buy_end": "2027-01-09",
+    "requirement": "イオン東北オンラインのBOX先着販売（抽選ではありません。なくなり次第終了）。イオンカード（またはコスモ・ザ・カード・オーパス）の会員だけが買え、支払いもそのカードのクレジット払いだけ。iAEONアプリのID登録が必要で、1IDにつき1点まで。受け取りは選んだお店の店頭だけ（配送なし）で、注文した本人が受け取ります。シュリンクは外して渡されます",
+    "note": "受取期間は12/20(日)〜1/9(土)。受け取れるお店は販売ページの対象店舗一覧で確認してください",
+    "conditions": [
+      "会員登録",
+      "アプリ",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://ec.aeontohoku.net/marugoto/pokemon_box/eventtop?eid=0311",
+    "verified": true,
+    "same_page": true
+  },
+  {
+    "id": "aeontohoku-20261204-storm-emeralda",
+    "store": "イオン東北オンライン（先着販売）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-12-04T10:00:00+09:00",
+    "end": null,
+    "buy_start": "2026-12-20",
+    "buy_end": "2027-01-09",
+    "requirement": "イオン東北オンラインのBOX先着販売（抽選ではありません。なくなり次第終了）。イオンカード（またはコスモ・ザ・カード・オーパス）の会員だけが買え、支払いもそのカードのクレジット払いだけ。iAEONアプリのID登録が必要で、1IDにつき1点まで。受け取りは選んだお店の店頭だけ（配送なし）で、注文した本人が受け取ります。シュリンクは外して渡されます",
+    "note": "受取期間は12/20(日)〜1/9(土)。受け取れるお店は販売ページの対象店舗一覧で確認してください",
+    "conditions": [
+      "会員登録",
+      "アプリ",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://ec.aeontohoku.net/marugoto/pokemon_box/eventtop?eid=0311",
+    "verified": true,
+    "same_page": true
+  },
+  {
+    "id": "furuichi-zama-20261130",
+    "store": "ふるいち座間店（神奈川）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-11-30T10:00:00+09:00",
+    "end": "2026-11-30T21:01:00+09:00",
+    "result": "2026-12-01",
+    "buy_start": "2026-12-04",
+    "buy_end": "2026-12-08",
+    "requirement": "ふるいちイオンモール座間店がLivePocketで受け付ける1BOX（6,000円）の抽選で、1人1回。当選した本人だけが店頭で買えます。購入のときは当選の二次元バーコードと、現住所の入った顔写真付きの決められた本人確認書類が必要で、お店のポイントアプリにも登録します。BOXはシュリンクを外して渡されます",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "アプリ"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/rukl9",
+    "verified": true
+  },
   {
     "id": "gameplaza-genki-20261128",
     "store": "ゲームプラザ元気",
