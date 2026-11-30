@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-30T23:08:00+09:00";
+window.SITE_UPDATED = "2026-12-01T00:21:00+09:00";
 window.LOTTERIES = [
   {
     "id": "aeontohoku-20261204-munikis-zero",
@@ -1240,6 +1240,44 @@ window.LOTTERIES = [
     "url": null,
     "verified": false,
     "result_how": "店頭で発表"
+  },
+  {
+    "id": "joshin-app-20261201-hadou-seeker",
+    "store": "Joshin（店頭・アプリの購入券）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "store",
+    "start": null,
+    "end": null,
+    "requirement": "抽選ではなく、ジョーシンアプリに出る購入券を使う先着販売（ジョーシンカード会員限定）。アプリのトップページ中ほどのバナーから確認。1BOXまで・本人1回限り。シュリンクを外しての販売。購入券があっても品切れの場合あり",
+    "conditions": [
+      "アプリ",
+      "会員登録"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "joshin-app-20261201-start-deck-100",
+    "store": "Joshin（店頭・アプリの購入券）",
+    "products": [
+      "スタートデッキ100 バトルコレクション"
+    ],
+    "method": "store",
+    "start": null,
+    "end": null,
+    "requirement": "抽選ではなく、ジョーシンアプリに出る購入券を使う先着販売（ジョーシンカード会員限定）。アプリのトップページ中ほどのバナーから確認。1人1個まで・本人1回限り。購入券があっても品切れの場合あり",
+    "conditions": [
+      "アプリ",
+      "会員登録"
+    ],
+    "forms": [],
+    "url": null,
+    "verified": false
   },
   {
     "id": "biccamera-namba-20261127-30th-box",
