@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-11-30T20:53:00+09:00";
+window.SITE_UPDATED = "2026-11-30T23:08:00+09:00";
 window.LOTTERIES = [
   {
     "id": "aeontohoku-20261204-munikis-zero",
@@ -2920,5 +2920,97 @@ window.LOTTERIES = [
         "url": "https://shoplottery.e-starbox.com/lottery/entry?code=DdSb7uhrcp"
       }
     ]
+  },
+  {
+    "id": "yamada-20261130-munikis-zero",
+    "store": "ヤマダデンキ（ヤマダデジタル会員アプリ）",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "app",
+    "start": "2026-11-30T23:00:00+09:00",
+    "end": "2026-12-02T23:59:00+09:00",
+    "result": "2026-12-16T12:00:00+09:00",
+    "result_how": "アプリのマイページ「抽選販売申込履歴」で確認（メールは届きません）",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-25",
+    "requirement": "ヤマダデジタル会員アプリから応募（おもちゃを扱う指定店舗だけ）。再販分のBOX抽選で、対象4種からいずれか1種を1人1BOXまで。受け取りは申込時に選んだ店舗",
+    "conditions": [
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "yamada-20261130-ninja-spinner",
+    "store": "ヤマダデンキ（ヤマダデジタル会員アプリ）",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "app",
+    "start": "2026-11-30T23:00:00+09:00",
+    "end": "2026-12-02T23:59:00+09:00",
+    "result": "2026-12-16T12:00:00+09:00",
+    "result_how": "アプリのマイページ「抽選販売申込履歴」で確認（メールは届きません）",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-25",
+    "requirement": "ヤマダデジタル会員アプリから応募（おもちゃを扱う指定店舗だけ）。再販分のBOX抽選で、対象4種からいずれか1種を1人1BOXまで。受け取りは申込時に選んだ店舗",
+    "conditions": [
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "yamada-20261130-storm-emeralda",
+    "store": "ヤマダデンキ（ヤマダデジタル会員アプリ）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "app",
+    "start": "2026-11-30T23:00:00+09:00",
+    "end": "2026-12-02T23:59:00+09:00",
+    "result": "2026-12-16T12:00:00+09:00",
+    "result_how": "アプリのマイページ「抽選販売申込履歴」で確認（メールは届きません）",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-25",
+    "requirement": "ヤマダデジタル会員アプリから応募（おもちゃを扱う指定店舗だけ）。再販分のBOX抽選で、対象4種からいずれか1種を1人1BOXまで。受け取りは申込時に選んだ店舗",
+    "conditions": [
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "yamada-20261130-hadou-seeker",
+    "store": "ヤマダデンキ（ヤマダデジタル会員アプリ）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "app",
+    "start": "2026-11-30T23:00:00+09:00",
+    "end": "2026-12-02T23:59:00+09:00",
+    "result": "2026-12-16T12:00:00+09:00",
+    "result_how": "アプリのマイページ「抽選販売申込履歴」で確認（メールは届きません）",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-25",
+    "requirement": "ヤマダデジタル会員アプリから応募（おもちゃを扱う指定店舗だけ）。再販分のBOX抽選で、対象4種からいずれか1種を1人1BOXまで。受け取りは申込時に選んだ店舗",
+    "conditions": [
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": null,
+    "verified": false
   }
 ];
