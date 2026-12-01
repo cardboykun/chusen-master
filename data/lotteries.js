@@ -8,8 +8,32 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-01T12:02:00+09:00";
+window.SITE_UPDATED = "2026-12-01T12:04:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "hobbystation-storm-emeralda-20261201",
+    "store": "ホビーステーション 各店",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-12-01T12:00:00+09:00",
+    "end": "2026-12-03T23:59:00+09:00",
+    "result": "2026-12-10",
+    "requirement": "LivePocketで応募する再販の抽選（1BOX 6,000円、1人2BOXまで）。対象28店舗から1店舗だけ選んで応募し、当選したら店頭で購入（郵送なし）。本人確認はマイナンバーカードのみで、LivePocketの氏名と一致が必要。シュリンクは外して販売",
+    "note": "応募は1人1回・1店舗のみ",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/e9sf9",
+    "verified": true,
+    "buy_start": "2026-12-14",
+    "buy_end": "2026-12-20"
+  },
   {
     "id": "hobbystation-ninja-spinner-20261201",
     "store": "ホビーステーション 各店",
