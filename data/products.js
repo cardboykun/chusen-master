@@ -9,7 +9,7 @@ window.PRODUCTS = [
   { slug: "30th-celebration", name: "30th CELEBRATION", kind: "拡張パック", release: "2026-09-16", price: "1パック360円",
     keys: ["30th CELEBRATION BOX", "30th CELEBRATION カードセット", "30th CELEBRATION カードセット フシギダネ・ヒトカゲ・ゼニガメ", "30th CELEBRATION カードセット チコリータ・ヒノアラシ・ワニノコ", "30th CELEBRATION カードセット キモリ・アチャモ・ミズゴロウ", "30th CELEBRATION カードセット ナエトル・ヒコザル・ポッチャマ", "30th CELEBRATION カードセット ツタージャ・ポカブ・ミジュマル", "30th CELEBRATION カードセット ハリマロン・フォッコ・ケロマツ", "30th CELEBRATION カードセット モクロー・ニャビー・アシマリ", "30th CELEBRATION カードセット サルノリ・ヒバニー・メッソン", "30th CELEBRATION カードセット ニャオハ・ホゲータ・クワッス"], article: "30th-celebration-lottery", colors: ["#7c2d12", "#f59e0b"] },
   { slug: "30th-premium-deck-espeon-umbreon", name: "プレミアムデッキセット エーフィ・ブラッキー", kind: "30th デッキ", release: "2026-09-16", price: "6,200円",
-    keys: ["30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"], article: null, colors: ["#312e81", "#c026d3"] },
+    keys: ["30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"], article: "30th-premium-deck-lottery", colors: ["#312e81", "#c026d3"] },
   { slug: "30th-futuristic-box", name: "FUTURISTIC BOX", kind: "30th 記念BOX", release: "2026-09-16", price: "27,500円",
     keys: ["30th CELEBRATION FUTURISTIC BOX"], article: null, colors: ["#0f172a", "#22d3ee"] },
   { slug: "special-deck-set-mega", name: "スペシャルデッキセットMEGA", kind: "デッキセット", release: "2026-11-13", price: "5,500円",
