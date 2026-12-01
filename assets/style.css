@@ -515,6 +515,11 @@ a.badge.market:hover{text-decoration:underline}
  .shr-bar a,.shr-bar button{flex:1 1 auto;padding:0 10px}.shr-bar .shr-x{flex:none}}
 @media print{.shr-fab,.shr-bar{display:none}}
 .aff-amazon .btn{background:#e47911}
+.aff-desc{font-size:.88rem;line-height:1.6}
+.aff-a8-link{line-height:0}
+.aff-a8-link a{display:inline-block;line-height:1.5;font-size:.88rem;font-weight:700;color:#fff;background:var(--cta);border-radius:8px;padding:8px 14px;text-decoration:none}
+.aff-a8-link a:hover{opacity:.9}
+.aff-a8-link img{position:absolute;width:1px;height:1px}
 .faq details{margin:0 0 8px;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
 .faq summary{font-weight:800;cursor:pointer}
 .faq details p{margin:8px 0 0;font-size:.92rem}
