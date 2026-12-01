@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-01T10:21:00+09:00";
+window.SITE_UPDATED = "2026-12-01T10:24:00+09:00";
 window.LOTTERIES = [
   {
     "id": "aeontohoku-20261204-munikis-zero",
@@ -1681,6 +1681,23 @@ window.LOTTERIES = [
     "store": "ポケモンセンターオンライン（先着販売）",
     "products": [
       "30th CELEBRATION カードセット チコリータ・ヒノアラシ・ワニノコ"
+    ],
+    "method": "web",
+    "start": null,
+    "end": null,
+    "requirement": "ポケモンセンターオンラインでの先着販売（抽選ではありません）。12月1日の午前に販売中。在庫がなくなっている場合があります",
+    "conditions": null,
+    "forms": [
+      "set"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "pokecen-online-20261201-30th-cardset-hoenn",
+    "store": "ポケモンセンターオンライン（先着販売）",
+    "products": [
+      "30th CELEBRATION カードセット キモリ・アチャモ・ミズゴロウ"
     ],
     "method": "web",
     "start": null,
