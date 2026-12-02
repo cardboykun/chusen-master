@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-02T09:55:00+09:00";
+window.SITE_UPDATED = "2026-12-02T10:08:00+09:00";
 window.LOTTERIES = [
   {
     "id": "tsutaya-fuchu-ekimae-20261201",
@@ -3026,6 +3026,33 @@ window.LOTTERIES = [
     ],
     "forms": [
       "box_shrink"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "biccamera-hiroshimaekimae-20261203-mega-brave",
+    "store": "ビックカメラ 広島駅前店",
+    "products": [
+      "メガブレイブ"
+    ],
+    "method": "store",
+    "start": "2026-12-03T00:00:00+09:00",
+    "end": "2026-12-05T23:59:00+09:00",
+    "result": "2026-12-12",
+    "result_how": "3Fトイズコーナーの掲示、または広島駅前店の公式Xで発表",
+    "buy_start": "2026-12-13",
+    "buy_end": "2026-12-15",
+    "requirement": "広島駅前店3Fトイズコーナーで受け付ける抽選。マイナンバーカード（実物）の提示と、12/1までに発行したポイント機能付きカードまたは公式アプリ、2024/12/1〜2026/12/1の購入履歴が必要。1人1BOXまで",
+    "note": "1人1回まで。1BOX（30パック入り）",
+    "conditions": [
+      "会員登録",
+      "アプリ",
+      "購入実績",
+      "本人確認"
+    ],
+    "forms": [
+      "pack"
     ],
     "url": null,
     "verified": false
