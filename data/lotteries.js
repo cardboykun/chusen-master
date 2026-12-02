@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-02T10:50:00+09:00";
+window.SITE_UPDATED = "2026-12-02T18:58:00+09:00";
 window.LOTTERIES = [
   {
     "id": "geo-20261202-30th-pack",
@@ -1898,6 +1898,26 @@ window.LOTTERIES = [
       "box_shrink"
     ],
     "url": "https://docs.google.com/forms/d/e/1FAIpQLScmxaZTyfeXhYnHVW4L9ZuqAgTeLoycN0Nk2XSHDn_tXDrwPA/viewform",
+    "verified": true
+  },
+  {
+    "id": "nojima-20261202",
+    "store": "ノジマオンライン（シークレット販売会）",
+    "products": [
+      "ポケモンカード各種"
+    ],
+    "method": "invite",
+    "start": "2026-12-02T00:00:00+09:00",
+    "end": null,
+    "requirement": "12月度のエントリー受付。ノジマオンライン会員ID（0から始まる16桁）でフォームから申込み。購入履歴（目安：税込5,000円以上）などから選ばれた人に購入案内がメールで届く（招待制）。以前エントリーした人も再エントリーが必要。締切は予告なく終了",
+    "conditions": [
+      "会員登録",
+      "購入実績"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdqsLR3xuv6demyE-y8AGk_dg_pAq3hFPkhFPe0u-iLL20MmQ/viewform",
     "verified": true
   },
   {
