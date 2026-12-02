@@ -8,8 +8,65 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-03T01:24:00+09:00";
+window.SITE_UPDATED = "2026-12-03T01:35:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "cherumo-akiba-20261202-30th-box",
+    "store": "秋葉原チェルモ",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-18T23:59:00+09:00",
+    "buy_start": "2026-12-20",
+    "buy_end": "2026-12-23",
+    "requirement": "東京・秋葉原のお店の抽選。当選した場合は店頭か郵送で受け取り。応募方法と条件はお店の告知で確認してください",
+    "conditions": null,
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "cherumo-akiba-20261202-30th-premium-deck",
+    "store": "秋葉原チェルモ",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-18T23:59:00+09:00",
+    "buy_start": "2026-12-20",
+    "buy_end": "2026-12-23",
+    "requirement": "東京・秋葉原のお店の抽選。当選した場合は店頭か郵送で受け取り。応募方法と条件はお店の告知で確認してください",
+    "conditions": null,
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "bookoff-nanbaebisubashi-20261202",
+    "store": "ブックオフ なんば戎橋店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-09T23:59:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選者だけに X の DM で連絡",
+    "buy_start": "2026-12-11",
+    "buy_end": "2026-12-14",
+    "requirement": "ブックオフ公式アプリを入れ、お店の公式 X をフォローして抽選の投稿をリポストすると応募。購入は店頭のみ（配送なし）で1BOX。購入時に X のアカウントID・当選の DM・会員登録済みのアプリの画面を提示（スクリーンショットや印刷は不可）",
+    "conditions": [
+      "アプリ",
+      "会員登録",
+      "SNS"
+    ],
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
   {
     "id": "geo-20261202-30th-pack",
     "store": "ゲオ 各店",
