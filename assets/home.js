@@ -160,7 +160,8 @@
       const li = amzTrack.firstElementChild;
       if (!li) return;
       const step = li.getBoundingClientRect().width + 10;
-      if (pos) pos.textContent = Math.min(amzTrack.children.length, Math.round(amzTrack.scrollLeft / step) + 1);
+      const n = amzTrack.children.length, atEnd = amzTrack.scrollLeft + amzTrack.clientWidth >= amzTrack.scrollWidth - 4;
+      if (pos) pos.textContent = atEnd ? n : Math.min(n, Math.round(amzTrack.scrollLeft / step) + 1);
       if (amzTrack.scrollLeft > 8) { sec.classList.add("is-swiped"); amzTrack.classList.remove("amz-peek"); }
     }, { passive: true });
   }

@@ -590,7 +590,7 @@ a.badge.market:hover{text-decoration:underline}
 .amz-more[open] .when-open{display:inline}
 .amz-note{margin:12px 0 0;font-size:.78rem;color:var(--muted);line-height:1.7}
 /* パソコン：最初の6件だけ。「ほか○件を見る」を開くと残り（.amz-extra）も出す */
-.amz-invite:not(:has(.amz-more[open])) .amz-extra{display:none}
+@media (min-width:601px){.amz-invite:not(:has(.amz-more[open])) .amz-extra{display:none}}
 .amz-hint{display:none}
 /* スマホ（2026-12-02 持ち主の希望）：全部を横スワイプで切りかえる。「ほか○件」は出さない。
    はじめて画面に入ったとき、カードが少し左へ動いて戻る（スワイプできる合図。home.js が .amz-peek を付ける）＋指のアニメーション */
