@@ -8,8 +8,23 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-02T10:08:00+09:00";
+window.SITE_UPDATED = "2026-12-02T10:50:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "geo-20261202-30th-pack",
+    "store": "ゲオ 各店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "store",
+    "start": "2026-12-02T10:44:00+09:00",
+    "end": null,
+    "requirement": "ゲオの一部店舗で拡張パックの先着販売（抽選ではありません）。店舗によって販売の有無が違い、なくなり次第終了",
+    "conditions": null,
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
   {
     "id": "tsutaya-fuchu-ekimae-20261201",
     "store": "TSUTAYA 府中駅前店",
