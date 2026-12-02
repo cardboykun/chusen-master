@@ -566,3 +566,26 @@ a.badge.market:hover{text-decoration:underline}
   .list:not(.my-list)>.card .card-foot{margin-top:4px}
   .list:not(.my-list){gap:8px}
 }
+/* トップの「Amazonの招待リクエスト」（2026-12-02 持ち主の希望。build_pages.amazon_html）。
+   Amazon の決まりで商品画像は使わず、商品の色の小さな箱（自作の図形）と文字だけ。価格は書かない */
+.amz-invite .section-head h2{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.amz-count{font-size:.85rem;font-weight:800;color:var(--accent)}
+.amz-pr{font-size:.7rem;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px}
+.amz-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.amz-card{display:flex;flex-direction:column;gap:8px;height:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--text);text-decoration:none;box-shadow:var(--shadow)}
+.amz-card:hover{border-color:var(--accent)}
+.amz-card *{min-width:0;overflow-wrap:anywhere}
+.amz-box{position:relative;display:block;height:56px;border-radius:8px;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.amz-box::after{content:"";position:absolute;inset:10px 14px;border:2px solid rgba(255,255,255,.55);border-radius:4px}
+.amz-name{font-size:.88rem;line-height:1.4;flex:1}
+.amz-kind{align-self:flex-start;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.amz-btn{display:block;text-align:center;padding:8px 6px;border-radius:999px;background:var(--gold);color:var(--on-gold);font-weight:800;font-size:.85rem}
+.amz-card:hover .amz-btn{filter:brightness(.95)}
+.amz-more{margin-top:12px}
+.amz-more>summary{display:table;margin:0 auto 12px;list-style:none;cursor:pointer;padding:7px 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.85rem;font-weight:800}
+.amz-more>summary::-webkit-details-marker{display:none}
+.amz-more>summary:hover{border-color:var(--accent);color:var(--accent)}
+.amz-more .when-open,.amz-more[open] .when-closed{display:none}
+.amz-more[open] .when-open{display:inline}
+.amz-note{margin:12px 0 0;font-size:.78rem;color:var(--muted);line-height:1.7}
+@media (max-width:600px){.amz-grid{grid-template-columns:repeat(2,1fr);gap:10px}.amz-box{height:44px}}
