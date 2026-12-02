@@ -145,6 +145,26 @@
 
   const up = (window.PAGES && window.PAGES.built) || window.SITE_UPDATED; // サイトを作り直した時刻
   if (up) { const el = $("#updated"); el.textContent = `${dayKey(new Date(up)).replace(/-/g, "/")} ${fmt(up).split(" ")[1]}`; el.dateTime = up; }
+  // Amazon の招待リクエスト（スマホは横スワイプ。2026-12-02 持ち主の希望）：画面に入ったら1回だけカードを少し動かしてスワイプの合図、
+  // スワイプしたら「何件目／全部」を更新して指のアニメーションを止める
+  const amzTrack = document.getElementById("amz-track");
+  if (amzTrack) {
+    const sec = amzTrack.closest(".amz-invite"), pos = document.getElementById("amz-pos");
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((es) => {
+        if (es.some((e) => e.isIntersecting)) { amzTrack.classList.add("amz-peek"); io.disconnect(); }
+      }, { threshold: 0.6 });
+      io.observe(amzTrack);
+    }
+    amzTrack.addEventListener("scroll", () => {
+      const li = amzTrack.firstElementChild;
+      if (!li) return;
+      const step = li.getBoundingClientRect().width + 10;
+      if (pos) pos.textContent = Math.min(amzTrack.children.length, Math.round(amzTrack.scrollLeft / step) + 1);
+      if (amzTrack.scrollLeft > 8) { sec.classList.add("is-swiped"); amzTrack.classList.remove("amz-peek"); }
+    }, { passive: true });
+  }
+
   render();
   setInterval(render, 60000);
 })();

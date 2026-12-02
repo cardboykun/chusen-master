@@ -588,4 +588,26 @@ a.badge.market:hover{text-decoration:underline}
 .amz-more .when-open,.amz-more[open] .when-closed{display:none}
 .amz-more[open] .when-open{display:inline}
 .amz-note{margin:12px 0 0;font-size:.78rem;color:var(--muted);line-height:1.7}
-@media (max-width:600px){.amz-grid{grid-template-columns:repeat(2,1fr);gap:10px}.amz-box{height:44px}}
+/* パソコン：最初の6件だけ。「ほか○件を見る」を開くと残り（.amz-extra）も出す */
+.amz-invite:not(:has(.amz-more[open])) .amz-extra{display:none}
+.amz-hint{display:none}
+/* スマホ（2026-12-02 持ち主の希望）：全部を横スワイプで切りかえる。「ほか○件」は出さない。
+   はじめて画面に入ったとき、カードが少し左へ動いて戻る（スワイプできる合図。home.js が .amz-peek を付ける）＋指のアニメーション */
+@media (max-width:600px){
+  .amz-grid{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;
+    margin:0 -16px;padding:4px 16px 12px;scroll-padding:0 16px;scrollbar-width:none}
+  .amz-grid::-webkit-scrollbar{display:none}
+  .amz-grid>li{flex:0 0 44%;scroll-snap-align:start}
+  .amz-invite .amz-extra{display:block}
+  .amz-more{display:none}
+  .amz-box{height:44px}
+  .amz-hint{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.8rem;font-weight:700;color:var(--muted)}
+  .amz-hand{display:inline-block;animation:amz-hand 1.6s ease-in-out infinite}
+  .amz-pos{margin-left:auto;font-family:var(--font-num);font-variant-numeric:tabular-nums}
+  .amz-pos b{color:var(--accent)}
+  .amz-invite.is-swiped .amz-hand{animation:none;opacity:.5}
+  .amz-grid.amz-peek>li{animation:amz-peek 1.4s ease-in-out .3s 2}
+}
+@keyframes amz-hand{0%,100%{transform:translateX(6px) rotate(-10deg)}50%{transform:translateX(-8px) rotate(-10deg)}}
+@keyframes amz-peek{0%,100%{transform:none}45%{transform:translateX(-56px)}}
+@media (prefers-reduced-motion:reduce){.amz-hand,.amz-grid.amz-peek>li{animation:none!important}}
