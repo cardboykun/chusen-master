@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-02T18:58:00+09:00";
+window.SITE_UPDATED = "2026-12-03T01:24:00+09:00";
 window.LOTTERIES = [
   {
     "id": "geo-20261202-30th-pack",
@@ -936,6 +936,23 @@ window.LOTTERIES = [
     "buy_start": "2026-12-05",
     "buy_end": "2026-12-07",
     "note": "会員アカウントは1人1つまで。当選したら、買うときに身分証で本人確認があります"
+  },
+  {
+    "id": "dorasuta-20261202",
+    "store": "ドラゴンスター通販",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-04T23:59:00+09:00",
+    "requirement": "ドラゴンスター通販の抽選に応募",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": null,
+    "verified": false
   },
   {
     "id": "dorasuta-20261130-30th-cardset",
