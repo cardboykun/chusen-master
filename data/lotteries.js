@@ -1008,8 +1008,11 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
-    "url": null,
-    "verified": false
+    "url": "https://dorasuta.membercard.jp/lottery",
+    "verified": false,
+    "result": "2026-12-06",
+    "buy_start": "2026-12-06",
+    "buy_end": "2026-12-12"
   },
   {
     "id": "dorasuta-20261130-30th-cardset",
