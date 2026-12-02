@@ -570,6 +570,7 @@ a.badge.market:hover{text-decoration:underline}
    Amazon の決まりで商品画像は使わず、商品の色の小さな箱（自作の図形）と文字だけ。価格は書かない */
 .amz-invite .section-head h2{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 .amz-count{font-size:.85rem;font-weight:800;color:var(--accent)}
+.amz-guide{font-size:.8rem;font-weight:700;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .amz-pr{font-size:.7rem;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px}
 .amz-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .amz-card{display:flex;flex-direction:column;gap:8px;height:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--text);text-decoration:none;box-shadow:var(--shadow)}
