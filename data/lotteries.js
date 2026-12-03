@@ -8,8 +8,53 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-03T23:10:00+09:00";
+window.SITE_UPDATED = "2026-12-04T02:15:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "tsutaya-hiratsuka-20261204-terastal-fes-ex",
+    "store": "TSUTAYA Trading Card 平塚",
+    "products": [
+      "テラスタルフェスex"
+    ],
+    "method": "store",
+    "start": null,
+    "end": "2026-12-14T23:59:00+09:00",
+    "requirement": "神奈川・平塚のお店の抽選販売。応募の手順や条件はお店の公式X（@TTChiratsuka）の告知で確認",
+    "conditions": null,
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "tsutaya-hiratsuka-20261204-hakunetsu-arcana",
+    "store": "TSUTAYA Trading Card 平塚",
+    "products": [
+      "白熱のアルカナ"
+    ],
+    "method": "store",
+    "start": null,
+    "end": "2026-12-14T23:59:00+09:00",
+    "requirement": "神奈川・平塚のお店の抽選販売。応募の手順や条件はお店の公式X（@TTChiratsuka）の告知で確認",
+    "conditions": null,
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "tsutaya-hiratsuka-20261204-mega-dream-ex",
+    "store": "TSUTAYA Trading Card 平塚",
+    "products": [
+      "MEGAドリームex"
+    ],
+    "method": "store",
+    "start": null,
+    "end": "2026-12-14T23:59:00+09:00",
+    "requirement": "神奈川・平塚のお店の抽選販売。応募の手順や条件はお店の公式X（@TTChiratsuka）の告知で確認",
+    "conditions": null,
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
   {
     "id": "bookoff-14gochibamakuhari-20261203",
     "store": "BOOKOFF SUPER BAZAAR 14号千葉幕張店",

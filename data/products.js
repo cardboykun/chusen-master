@@ -37,5 +37,11 @@ window.PRODUCTS = [
   { slug: "ninja-spinner", name: "ニンジャスピナー", kind: "拡張パック", release: null, price: null,
     keys: ["ニンジャスピナー"], article: null, colors: ["#172554", "#f43f5e"] },
   { slug: "deck-build-box-stellar-miracle", name: "デッキビルドBOX ステラミラクル", kind: "デッキ", release: null, price: null,
-    keys: ["デッキビルドBOX ステラミラクル"], article: null, colors: ["#1e3a8a", "#2dd4bf"] }
+    keys: ["デッキビルドBOX ステラミラクル"], article: null, colors: ["#1e3a8a", "#2dd4bf"] },
+  { slug: "mega-dream-ex", name: "MEGAドリームex", kind: "ハイクラスパック", release: null, price: null,
+    keys: ["MEGAドリームex"], article: null, colors: ["#111827", "#ec4899"] },
+  { slug: "terastal-fes-ex", name: "テラスタルフェスex", kind: "ハイクラスパック", release: null, price: null,
+    keys: ["テラスタルフェスex"], article: null, colors: ["#155e75", "#f9a8d4"] },
+  { slug: "hakunetsu-arcana", name: "白熱のアルカナ", kind: "強化拡張パック", release: null, price: null,
+    keys: ["白熱のアルカナ"], article: null, colors: ["#1e3a8a", "#f87171"] }
 ];
