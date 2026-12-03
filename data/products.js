@@ -35,5 +35,7 @@ window.PRODUCTS = [
   { slug: "munikis-zero", name: "ムニキスゼロ", kind: "拡張パック", release: null, price: null,
     keys: ["ムニキスゼロ"], article: null, colors: ["#3b0764", "#a3e635"] },
   { slug: "ninja-spinner", name: "ニンジャスピナー", kind: "拡張パック", release: null, price: null,
-    keys: ["ニンジャスピナー"], article: null, colors: ["#172554", "#f43f5e"] }
+    keys: ["ニンジャスピナー"], article: null, colors: ["#172554", "#f43f5e"] },
+  { slug: "deck-build-box-stellar-miracle", name: "デッキビルドBOX ステラミラクル", kind: "デッキ", release: null, price: null,
+    keys: ["デッキビルドBOX ステラミラクル"], article: null, colors: ["#1e3a8a", "#2dd4bf"] }
 ];

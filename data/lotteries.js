@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-03T01:35:00+09:00";
+window.SITE_UPDATED = "2026-12-03T14:05:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cherumo-akiba-20261202-30th-box",
@@ -3168,5 +3168,27 @@ window.LOTTERIES = [
     ],
     "url": null,
     "verified": false
+  },
+  {
+    "id": "gangi-20261203",
+    "store": "ガンギ HOBBY SHOP（通販）",
+    "products": [
+      "デッキビルドBOX ステラミラクル"
+    ],
+    "method": "web",
+    "start": "2026-12-03T00:00:00+09:00",
+    "end": "2026-12-09T23:59:00+09:00",
+    "result_how": "締切後、当選者だけにメールで連絡",
+    "requirement": "ガンギ HOBBY SHOPの会員限定。公式X（@MS_GANGI）のフォローと対象ポストのリポストをして、ページ内のエントリーフォームから応募。1人1BOXまで（4,200円＋送料）",
+    "note": "当選メールの専用ページから期日内に注文しないとキャンセル",
+    "conditions": [
+      "会員登録",
+      "SNS"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.gangi.co.jp/blog/drawsale-726",
+    "verified": true
   }
 ];
