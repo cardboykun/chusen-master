@@ -75,3 +75,39 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount);
   else mount();
 })();
+
+/* 白ベースのデザインの動き（2026-12-03）：下にある区切り・カードがスクロールでふわっと出る。ヘッダーに影 */
+(function(){
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var root=document.documentElement;
+  var head=document.querySelector('.site-header');
+  function onScroll(){if(head)head.classList.toggle('is-scrolled',scrollY>8)}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  if(!('IntersectionObserver' in window))return;
+  root.classList.add('cm-motion');
+  var io=new IntersectionObserver(function(es){
+    var n=0;
+    es.forEach(function(e){if(!e.isIntersecting)return;
+      e.target.style.setProperty('--d',Math.min(n++,6)*0.06+'s');
+      var t=e.target;t.classList.add('is-in');io.unobserve(t);
+      t.addEventListener('animationend',function(){t.classList.remove('cm-reveal','is-in');t.style.removeProperty('--d')},{once:true})});
+  },{rootMargin:'0px 0px -8% 0px'});
+  var SEL='main .section-head,.list>.card,.product-grid>li,.quick-card,.article-list>li,.popular-list>li,.x-cta,.faq details';
+  function watch(scope){
+    var els=[].slice.call((scope||document).querySelectorAll(SEL));
+    if(scope&&scope.matches&&scope.matches(SEL))els.push(scope);
+    els.forEach(function(el){
+      if(el.dataset.cmr)return;el.dataset.cmr=1;
+      if(el.getBoundingClientRect().top<innerHeight)return; /* 最初から見えているものは隠さない */
+      el.classList.add('cm-reveal');io.observe(el)});
+  }
+  function start(){watch();
+    /* 絞り込みなどで後から入るカードも拾う */
+    var pend=[],raf=0;
+    new MutationObserver(function(ms){
+      ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1)pend.push(n)})});
+      if(!raf)raf=requestAnimationFrame(function(){raf=0;var p=pend;pend=[];p.forEach(function(n){if(n.isConnected)watch(n)})});
+    }).observe(document.querySelector('main')||document.body,{childList:true,subtree:true});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();

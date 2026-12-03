@@ -1,6 +1,6 @@
 /* 抽選マスターくん — スタイル
-   デザインの方針：ホログラム（キラ加工）風のグラデーションと、パック・カードの形を
-   CSSだけで表現する。ポケモンのキャラクター・ロゴ・マーク・公式画像は一切使わない。 */
+   デザインの方針：パック・カードの形をCSSだけで表現する。ポケモンのキャラクター・ロゴ・マーク・公式画像は一切使わない。
+   2026-12-03 から白ベース（ファイルの最後の「白ベースのデザイン」が上の指定を上書きする。ダークモードは端末の設定にあわせる）。 */
 
 :root{
   --bg:#f7f6f4; --surface:#fff; --surface-2:#fbfaf8; --text:#232329; --muted:#66646e; --line:#e5e1dc;
@@ -621,3 +621,244 @@ a.badge.market:hover{text-decoration:underline}
 @keyframes amz-hand{0%,100%{transform:translateX(6px) rotate(-10deg)}50%{transform:translateX(-8px) rotate(-10deg)}}
 @keyframes amz-peek{0%,100%{transform:none}45%{transform:translateX(-56px)}}
 @media (prefers-reduced-motion:reduce){.amz-hand,.amz-grid.amz-peek>li{animation:none!important}}
+
+/* =====================================================================
+   白ベースのデザイン（2026-12-03 持ち主の希望で本番に入れた）
+   上の指定を上書きする。クラス名・HTML は変えない。
+   ブランド色（赤・黒・黄）は「目印」にだけ使い、面は白とごく薄い灰色。
+   ===================================================================== */
+:root{
+  color-scheme:light;
+  --bg:#f6f6f8; --surface:#ffffff; --surface-2:#f9f9fa; --text:#232329; --muted:#5f5e68; --line:#e2e2e6; --line-2:#c9c9d0;
+  --navy:#232329; --navy-2:#34343d; --brand:#d42a31; --brand-2:#e8343b;
+  --accent:#b81f27; --accent-soft:#fdeeee;
+  --cta:#d42a31; --on-cta:#fff; --gold:#ffcf3f; --on-gold:#232329; --gold-soft:#fff7d9; --hot:#d42a31;
+  --ok:#0e7d4f; --ok-soft:#e5f5ec; --warn:#8f5a00; --warn-soft:#fff4dc; --chip:#f1f1f4;
+  --holo:linear-gradient(var(--brand),var(--brand));
+  --radius:14px;
+  --shadow:0 1px 2px rgba(20,20,30,.05),0 4px 14px -6px rgba(20,20,30,.10);
+  --shadow-lift:0 2px 4px rgba(20,20,30,.06),0 14px 30px -12px rgba(20,20,30,.22);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  /* 白で決め打ちしていた色（暗い画面で切りかえるため変数にした） */
+  --head-bg:rgba(255,255,255,.88); --red-line:#f1cdcf; --gold-line:#f0d78a; --gold-ink:#6b4a00;
+  --go-hover:#fbdcdd; --upcoming-bar:#d9a300; --on-text:#fff; --sel-bg:var(--navy); --cal-has-line:#f1b9bc;
+  --fab-shadow:0 8px 22px -8px rgba(20,20,30,.35);
+}
+/* ダークモード：見る人の端末の設定にあわせる（2026-12-03 持ち主の希望）。
+   白ベースと同じ組み立てで、面を暗い灰色、目印の赤・黄を明るめにする */
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --bg:#121216; --surface:#1c1c22; --surface-2:#23232a; --text:#f2f0ee; --muted:#aeabb4; --line:#33333b; --line-2:#4a4a55;
+    --accent:#ff7a7f; --accent-soft:#3a1a1c; --cta:#e0333a; --on-cta:#fff; --hot:#ff6b70;
+    --gold-soft:#2f2711; --ok:#4fd393; --ok-soft:#12301f; --warn:#f2b84b; --warn-soft:#382a10; --chip:#2a2a31;
+    --shadow:0 1px 2px rgba(0,0,0,.45),0 6px 18px -8px rgba(0,0,0,.6);
+    --shadow-lift:0 2px 4px rgba(0,0,0,.5),0 16px 32px -12px rgba(0,0,0,.75);
+    --head-bg:rgba(24,24,30,.88); --red-line:#5a2427; --gold-line:#5c4a18; --gold-ink:#f2c94c;
+    --go-hover:#4a2023; --upcoming-bar:#e0b23a; --on-text:#121216; --sel-bg:var(--brand); --cal-has-line:#7a2e32;
+    --fab-shadow:0 8px 22px -8px rgba(0,0,0,.8);
+  }
+}
+body{background:var(--bg);letter-spacing:.01em}
+.prose{line-height:1.85}
+::selection{background:var(--gold);color:var(--on-gold)}
+:focus-visible{outline:3px solid rgba(212,42,49,.45);outline-offset:2px}
+
+/* ---------- ヘッダー：白・すりガラス・下に細い線 ---------- */
+.site-header{background:var(--head-bg);backdrop-filter:saturate(1.6) blur(12px);-webkit-backdrop-filter:saturate(1.6) blur(12px);color:var(--text);border-bottom:1px solid var(--line);transition:box-shadow .25s var(--ease)}
+.site-header::before{content:"";display:block;height:3px;background:var(--brand)}
+.site-header::after{display:none}
+.site-header.is-scrolled{box-shadow:0 6px 20px -12px rgba(20,20,30,.25)}
+.logo{color:var(--text)}
+.logo-mark{background:var(--brand);color:#fff;box-shadow:0 4px 10px -4px rgba(212,42,49,.6);transform:rotate(-6deg);transition:transform .35s var(--ease)}
+.logo:hover .logo-mark{transform:rotate(6deg) scale(1.06)}
+.logo-mark::after{display:none}
+.header-nav a{color:var(--muted);transition:color .15s,background .15s}
+.header-nav a:hover{color:var(--text);background:var(--surface-2)}
+.header-nav a[aria-current="page"]{color:var(--text);background:none;box-shadow:inset 0 -2px 0 var(--brand);border-radius:0}
+
+/* ---------- ヒーロー：白地に赤い差し色。数字は白いカード ---------- */
+.hero{color:var(--text);background:var(--surface);border-bottom:1px solid var(--line);padding:40px 0 32px}
+.hero::before{display:none}
+.hero-kicker{color:var(--brand)}
+.hero-kicker span{color:var(--muted);-webkit-text-fill-color:var(--muted)}
+.hero h1{color:var(--text)}
+.hero-lead{color:var(--muted)}
+.stats a{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);color:var(--text);transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s}
+.stats a:hover{background:var(--surface);transform:translateY(-3px);box-shadow:var(--shadow-lift);border-color:var(--line-2)}
+.stats b{color:var(--text)}
+.stats span{color:var(--muted)}
+.stats .is-hot a{background:var(--brand);border:1px solid var(--brand);color:#fff;box-shadow:0 10px 22px -10px rgba(212,42,49,.7)}
+.stats .is-hot b,.stats .is-hot span{color:#fff}
+.hero-author{background:var(--surface);border:1px solid var(--line);color:var(--muted)}
+.hero-author:hover{background:var(--surface-2)}
+.hero-author img{border-color:var(--surface);box-shadow:0 0 0 1px var(--line)}
+.hero-author b{color:var(--text)}
+.hero .updated{color:var(--muted)}
+.hero-ev{background:var(--gold-soft);border:1px solid var(--gold-line);color:var(--text);box-shadow:none}
+.hero-ev .ev-cta-text span{color:var(--muted)}
+.hero-ev .ev-cta-go{color:var(--accent)}
+
+/* ---------- 見出し ---------- */
+.section-head h2::before{width:5px;background:var(--brand)}
+.prose h2{border:0;border-image:none;padding:0 0 8px;position:relative}
+.prose h2::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:linear-gradient(90deg,var(--brand) 0 56px,var(--line) 56px)}
+
+/* ---------- 今日締切：薄い赤の帯＋白い行 ---------- */
+.today{border:1px solid var(--red-line);border-top:4px solid var(--brand);background:var(--surface);box-shadow:var(--shadow)}
+.today-list,.today-more{gap:0}
+.tl-store{background:var(--surface);border-radius:0;border-bottom:1px solid var(--line)}
+.tl-store>summary{min-height:48px;border-radius:8px;display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:0 10px}
+.tl-store>summary .tl-name{grid-column:1/4}
+.tl-store>summary .tl-time{grid-row:2;grid-column:1;padding-left:20px}
+.tl-store>summary .tl-n{grid-row:2;grid-column:2}
+.tl-store>summary b{grid-column:4;grid-row:1/3;white-space:nowrap}
+.tl-store>summary:hover{background:var(--surface-2)}
+.tl-store>summary b{background:var(--accent-soft);border-radius:999px;padding:1px 10px}
+.tl-prods a{transition:border-color .15s,color .15s,transform .15s}
+.tl-prods a:active{transform:scale(.97)}
+.tl-store[open] .tl-prods{animation:cm-drop .28s var(--ease)}
+.today-more>summary{margin-top:10px}
+.today-more>summary:hover,.amz-more>summary:hover{background:var(--accent-soft)}
+
+/* ---------- 抽選カード ---------- */
+.card{border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .22s var(--ease),box-shadow .22s var(--ease),border-color .22s}
+.card::before{width:4px;background:var(--line-2)}
+.card:has(.badge.open)::before{background:var(--ok)}
+.card:has(.badge.upcoming)::before{background:var(--upcoming-bar)}
+.card.is-urgent{border-color:var(--line)}
+.card.is-urgent:has(.badge)::before,.card.is-urgent::before{background:var(--hot)}
+@media (hover:hover){.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift);border-color:var(--line-2)}}
+.list:not(.my-list)>.card .deadline{border-bottom:1px solid var(--line)}
+.deadline .date{color:var(--text)}
+.deadline .left{background:var(--gold-soft);color:var(--gold-ink);border:1px solid var(--gold-line)}
+.card.is-urgent .deadline .left{background:var(--hot);color:#fff;border-color:var(--hot)}
+.badge{border-radius:6px;padding:1px 8px}
+.card .go{display:inline-flex;align-items:center;gap:4px;padding:7px 14px;border-radius:999px;background:var(--accent-soft);transition:background .15s,transform .15s}
+.card .go:hover{text-decoration:none;background:var(--go-hover)}
+.card .go:active{transform:scale(.97)}
+.card.is-closed{opacity:.55}
+.my-btn{border:1px solid var(--line-2);background:var(--surface);transition:background .15s,border-color .15s,transform .15s}
+.my-btn:hover{border-color:var(--text)}
+.my-btn:active{transform:scale(.95)}
+.branches{background:var(--surface-2)}
+
+/* ---------- 商品タイル：パックの色はそのまま。白地に浮かせる ---------- */
+.ptile{box-shadow:0 10px 22px -14px var(--c1),0 2px 6px rgba(20,20,30,.08)}
+.ptile::after{opacity:0}
+.ptile:hover::after{opacity:0}
+.ptile:hover{transform:translateY(-5px)}
+/* キラッと光る帯（ホバー・タップしたとき） */
+.pt-meta,.pt-next,.pt-name{text-shadow:0 1px 2px rgba(0,0,0,.35)}
+@media (hover:hover){.ptile::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s var(--ease)}
+.ptile:hover::before{transform:translateX(120%)}}
+.watch{background:rgba(255,255,255,.9);color:var(--muted);border-color:transparent;box-shadow:0 2px 8px rgba(0,0,0,.2);transition:transform .2s}
+.watch:hover{transform:scale(1.1)}
+.watch[aria-pressed="true"]{color:#e8a400}
+
+/* ---------- 入り口のカード ---------- */
+.quick-card{transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s}
+.quick-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift);border-color:var(--line-2)}
+.qc-icon{background:var(--accent-soft);color:var(--brand)}
+.article-list a,.popular-list a,.ev-cta{transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s}
+.article-list a:hover,.popular-list a:hover,.ev-cta:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift);border-color:var(--line-2)}
+.amz-card{transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s}
+.amz-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift);border-color:var(--line-2)}
+.ev-cta{background:var(--gold-soft);border-color:var(--gold-line)}
+
+/* ---------- 絞り込み・ボタン ---------- */
+.filters{box-shadow:var(--shadow)}
+.seg{background:var(--surface-2)}
+.seg button{transition:background .15s,color .15s}
+.seg button[aria-pressed="true"],.genre-chips button[aria-pressed="true"],.tag-filter button[aria-pressed="true"]{background:var(--text);border-color:var(--text);color:var(--on-text)}
+#q:focus,.selects select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(212,42,49,.15);background:var(--surface)}
+.btn,.my-apply,.amz-btn{transition:transform .15s,filter .15s,box-shadow .15s}
+.btn:hover,.my-apply:hover{box-shadow:0 8px 18px -8px rgba(212,42,49,.6)}
+.btn:active,.my-apply:active{transform:scale(.97)}
+
+/* ---------- 記事 ---------- */
+.prose{border:1px solid var(--line);box-shadow:var(--shadow);padding:14px 26px 22px}
+.summary,.toc{background:var(--surface-2);border-color:var(--line)}
+.summary{border-left:4px solid var(--brand)}
+.point{background:var(--gold-soft);border-left-color:var(--gold)}
+.jump{color:var(--text);background:var(--surface);border:1px solid var(--red-line);box-shadow:var(--shadow)}
+.jump-label{color:var(--accent)}
+.jump-count{background:var(--ok-soft);color:var(--ok)}
+.product-lottery{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.product-lottery::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--brand)}
+.cal-grid .day.has{background:var(--surface);border:2px solid var(--cal-has-line)}
+
+/* ---------- フッター：黒のまま（ページの終わりが分かる）。上の線だけ赤 ---------- */
+.site-footer::before{background:var(--brand)}
+.notice{border-left-color:var(--line-2)}
+
+/* ---------- 共有ボタン・お知らせ：白い面に影 ---------- */
+.shr-fab{background:var(--surface);color:var(--text);border:1px solid var(--line);box-shadow:var(--fab-shadow)}
+.shr-fab.on{background:var(--surface-2)}
+.shr-fab svg{fill:var(--text);stroke:var(--text)}
+
+/* =====================================================================
+   動き（assets/share.js の後ろにつないだ小さなスクリプトが .cm-reveal / .is-in を付ける）
+   ===================================================================== */
+@keyframes cm-drop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@keyframes cm-urgent{0%,100%{box-shadow:0 0 0 0 rgba(212,42,49,.45)}50%{box-shadow:0 0 0 5px rgba(212,42,49,0)}}
+@keyframes cm-rise{from{transform:translateY(12px)}to{transform:none}}
+.cm-motion .cm-reveal:not(.is-in){opacity:0;transform:translateY(16px)}
+.cm-motion .cm-reveal.is-in{animation:cm-in .55s var(--ease) var(--d,0s) backwards}
+@keyframes cm-in{from{opacity:0;transform:translateY(16px)}}
+@media print{.cm-reveal{opacity:1!important;transform:none!important}}
+/* ヒーローは開いたときに順番に出てくる */
+.hero .hero-kicker,.hero h1,.hero-lead,.hero .stats li,.hero-ev,.hero-author{animation:cm-rise .6s var(--ease) backwards}
+.hero h1{animation-delay:.06s}
+.hero-lead{animation-delay:.12s}
+.hero .stats li:nth-child(1){animation-delay:.18s}
+.hero .stats li:nth-child(2){animation-delay:.24s}
+.hero .stats li:nth-child(3){animation-delay:.30s}
+.hero-ev{animation-delay:.36s}
+.hero-author{animation-delay:.42s}
+@media (prefers-reduced-motion: reduce){
+  .cm-motion .cm-reveal{opacity:1;transform:none}
+  .ptile::before{display:none}
+}
+
+/* ---------- スマホ ---------- */
+@media (max-width:600px){
+  .hero{padding:18px 0 16px}
+  .hero h1{font-size:1.6rem;margin-bottom:6px}
+  .hero-lead{font-size:.88rem;line-height:1.65;margin-bottom:14px}
+  .hero-author{margin-top:10px}
+  .hero .updated{margin-top:8px}
+  .stats a{padding:8px 12px}
+  .stats b{font-size:1.7rem}
+  /* 期待値の箱は1行に */
+  .ev-cta{flex-wrap:nowrap;padding:10px 12px}
+  .ev-cta-text span{display:none}
+  .ev-cta-go{width:auto}
+  .ev-cta-icon{width:32px;height:32px;font-size:.95rem}
+  /* ヘッダー：ロゴ＋メニュー1行（横スクロール） */
+  .head-inner{gap:2px;min-height:0}
+  .logo{font-size:1.05rem}
+  .logo-mark{width:28px;height:28px;font-size:.9rem;border-radius:8px}
+  .header-nav{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none;margin:0 -16px;padding:0 10px;width:calc(100% + 32px)}
+  .header-nav::-webkit-scrollbar{display:none}
+  .header-nav a,.header-nav a:is(*){flex:none;padding:9px 6px;font-size:.8rem}
+  .prose{padding:8px 16px 16px}
+  .card .go{padding:6px 12px}
+  .list:not(.my-list)>.card .deadline{border-bottom:none}
+  .shr-bar{background:var(--surface);border:1px solid var(--line)}
+}
+.shr-bar{background:var(--surface);border:1px solid var(--line);box-shadow:0 14px 34px -12px rgba(20,20,30,.35)}
+.shr-bar a,.shr-bar button{background:var(--surface-2);color:var(--text)}
+.shr-bar a:hover,.shr-bar button:hover{background:var(--chip)}
+.toast{background:var(--navy);border:1px solid var(--line-2)}
+
+/* 今日締切の行：押せると分かるように▸を大きく・濃く */
+.tl-store .tl-name::before{color:var(--brand);font-size:1.05em}
+
+/* カレンダー：選んだ日は黒い地に白い文字（.day.has の白い地に負けないよう後ろに書く） */
+.cal-grid .day.has{transition:transform .15s var(--ease),box-shadow .15s}
+@media (hover:hover){.cal-grid .day.has:hover{transform:translateY(-2px);box-shadow:var(--shadow)}}
+.cal-grid .day.sel,.cal-grid .day.has.sel{background:var(--sel-bg);color:#fff;border:2px solid var(--sel-bg)}
+.cal-grid .day.sel .n{color:#fff}
+@media (prefers-color-scheme: light){.cal-grid .day.sel .n{color:var(--gold)}}
+.cal-grid .day.today:not(.sel){outline:2px solid var(--brand);outline-offset:-1px}
