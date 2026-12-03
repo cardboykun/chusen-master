@@ -8,8 +8,29 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-03T17:06:00+09:00";
+window.SITE_UPDATED = "2026-12-03T23:10:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "bookoff-14gochibamakuhari-20261203",
+    "store": "BOOKOFF SUPER BAZAAR 14号千葉幕張店",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "x",
+    "start": "2026-12-03T00:00:00+09:00",
+    "end": "2026-12-06T23:59:00+09:00",
+    "result_how": "当選者だけに X の DM で連絡",
+    "buy_end": "2026-12-13T21:00:00+09:00",
+    "requirement": "お店の公式 X をフォローして抽選の投稿をリポストすると応募。BOOKOFFアプリ会員で、来店できる人が対象。購入時はレジで当選の DM を提示。購入期限を過ぎると当選は無効",
+    "conditions": [
+      "アプリ",
+      "会員登録",
+      "SNS"
+    ],
+    "forms": [],
+    "url": null,
+    "verified": false
+  },
   {
     "id": "cherumo-akiba-20261202-30th-box",
     "store": "秋葉原チェルモ",
