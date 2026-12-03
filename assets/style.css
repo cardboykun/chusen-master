@@ -430,6 +430,15 @@ a.badge.market:hover{text-decoration:underline}
 .toast{position:fixed;left:50%;bottom:18px;z-index:50;transform:translate(-50%,140%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:12px;background:var(--navy);color:#fff;font-size:.9rem;font-weight:700;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);transition:transform .25s ease;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .toast.show{transform:translate(-50%,0)}
 .toast a,.toast button{color:#7dd3fc;background:none;border:0;font:inherit;font-weight:800;padding:0;cursor:pointer;text-decoration:underline}
+/* マイ抽選に追加したときの「マイ抽選を見る」（2026-12-03。押してほしいので黄色いボタンにする） */
+.toast .toast-cta{display:inline-block;padding:7px 14px;border-radius:999px;background:var(--gold);color:var(--on-gold);text-decoration:none}
+.toast .toast-remove{color:#fff;opacity:.8}
+@media (max-width:600px){.toast{width:calc(100% - 32px);bottom:70px;justify-content:center;text-align:center}}
+/* ヘッダーの「マイ抽選」の件数 */
+.my-nav-count{display:inline-block;min-width:1.4em;margin-left:4px;padding:0 5px;border-radius:999px;background:var(--gold);color:var(--on-gold);font-size:.72rem;font-weight:800;line-height:1.4;text-align:center;vertical-align:1px}
+.my-nav-count.pop{animation:my-pop .5s ease}
+@keyframes my-pop{0%{transform:scale(1)}40%{transform:scale(1.5)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.my-nav-count.pop{animation:none}}
 .my-intro{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;box-shadow:var(--shadow)}
 .my-intro h2{margin:0 0 6px;font-size:1.1rem}
 .my-intro ol{margin:0 0 12px;padding-left:1.3em}

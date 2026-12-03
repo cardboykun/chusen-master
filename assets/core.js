@@ -206,36 +206,64 @@
       b.setAttribute("aria-pressed", it ? "true" : "false");
       b.textContent = it ? `✓ マイ抽選（${MY_STATUS[it.status]}）` : "＋ マイ抽選に追加";
     });
+    syncMyNav();
+  }
+  // ヘッダーの「マイ抽選」に入っている件数を出す（2026-12-03 持ち主の希望。追加したあと、どこで見られるか分かるように）
+  function syncMyNav(pop) {
+    const n = Object.keys(myLoad().items).length;
+    document.querySelectorAll('.header-nav a[href$="my.html"]').forEach((a) => {
+      let c = a.querySelector(".my-nav-count");
+      if (!n) { if (c) c.remove(); return; }
+      if (!c) { c = document.createElement("span"); c.className = "my-nav-count"; a.appendChild(c); }
+      c.textContent = n;
+      c.setAttribute("aria-label", `${n}件`);
+      if (pop) { c.classList.remove("pop"); void c.offsetWidth; c.classList.add("pop"); }
+    });
   }
   let toastTimer;
-  function toast(html) {
+  function toast(html, ms = 5000) {
     let el = document.getElementById("cm-toast");
     if (!el) { el = document.createElement("div"); el.id = "cm-toast"; el.className = "toast"; el.setAttribute("role", "status"); document.body.appendChild(el); }
     el.innerHTML = html; el.hidden = false; el.classList.add("show");
-    clearTimeout(toastTimer); toastTimer = setTimeout(() => { el.classList.remove("show"); }, 5000);
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => { el.classList.remove("show"); }, ms);
     return el;
   }
+  const myLink = `<a class="toast-cta" href="${BASE}my.html" data-my-open>マイ抽選を見る →</a>`;
+  function removeWithUndo(id) {
+    const old = myRemove(id);
+    syncMyButtons();
+    const t = toast(`マイ抽選から外しました <button type="button" class="toast-undo">元に戻す</button>`);
+    t.querySelector(".toast-undo").onclick = () => { const d = myLoad(); d.items[id] = old; mySave(d); syncMyButtons(); t.classList.remove("show"); document.dispatchEvent(new CustomEvent("cm:my-change")); };
+    track("my_list", { action: "remove" });
+    document.dispatchEvent(new CustomEvent("cm:my-change"));
+  }
   document.addEventListener("click", (e) => {
+    if (e.target.closest("a[data-my-open]")) { track("my_list", { action: "toast_open" }); return; }
     const b = e.target.closest("button[data-my]");
     if (!b) return;
     const id = b.dataset.my, it = myLoad().items[id];
     if (it) {
-      if (it.status !== "plan" && !confirm(`マイ抽選から外しますか？（${MY_STATUS[it.status]}の記録も消えます）`)) return;
-      const old = myRemove(id);
-      syncMyButtons();
-      const t = toast(`マイ抽選から外しました <button type="button" class="toast-undo">元に戻す</button>`);
-      t.querySelector(".toast-undo").onclick = () => { const d = myLoad(); d.items[id] = old; mySave(d); syncMyButtons(); t.classList.remove("show"); };
-      track("my_list", { action: "remove" });
-    } else {
-      const l = (window.LOTTERIES || []).find((x) => x.id === id);
-      if (!l) return;
-      myAdd(l);
-      syncMyButtons();
-      toast(`マイ抽選に追加しました <a href="${BASE}my.html">マイ抽選を見る →</a>`);
-      track("my_list", { action: "add" });
+      // 入っている抽選のボタンを押しても、すぐには外さない（2026-12-03。押しまちがい・押し直しで消えていたため）。
+      // 「マイ抽選を見る」と「外す」を出して選んでもらう
+      const t = toast(`この抽選はマイ抽選に入っています（${MY_STATUS[it.status]}）${myLink}<button type="button" class="toast-remove">外す</button>`, 8000);
+      t.querySelector(".toast-remove").onclick = () => {
+        if (it.status !== "plan" && !confirm(`マイ抽選から外しますか？（${MY_STATUS[it.status]}の記録も消えます）`)) return;
+        removeWithUndo(id);
+      };
+      track("my_list", { action: "tap_added" });
+      return;
     }
+    const l = (window.LOTTERIES || []).find((x) => x.id === id);
+    if (!l) return;
+    myAdd(l);
+    syncMyButtons();
+    syncMyNav(true);
+    const n = Object.keys(myLoad().items).length;
+    toast(`✓ 「応募予定」に入れました（マイ抽選 ${n}件）${myLink}`, 8000);
+    track("my_list", { action: "add" });
     document.dispatchEvent(new CustomEvent("cm:my-change"));
   });
+  window.addEventListener("storage", (e) => { if (e.key === "cm-my-v1") syncMyButtons(); });
   // ビルド時に書き込まれたカード（記事・店舗ページなど）のボタンも、このブラウザの記録に合わせる
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => syncMyButtons());
   else syncMyButtons();
