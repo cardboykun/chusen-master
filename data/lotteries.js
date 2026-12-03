@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-03T14:05:00+09:00";
+window.SITE_UPDATED = "2026-12-03T17:06:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cherumo-akiba-20261202-30th-box",
@@ -3190,5 +3190,28 @@ window.LOTTERIES = [
     ],
     "url": "https://www.gangi.co.jp/blog/drawsale-726",
     "verified": true
+  },
+  {
+    "id": "dmmmyca-20261203",
+    "store": "DMMマイカ",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-09T23:59:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選者にのみプッシュ通知とメールで連絡",
+    "buy_text": "当選通知後に抽選ページから手続き",
+    "requirement": "DMMマイカの会員登録が必要。12/3から受付。新品未開封BOXを定価で販売",
+    "note": "購入は1人1BOXまで",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://myca.dmm.com/campaign/30thbox-dec03",
+    "verified": false
   }
 ];
