@@ -862,3 +862,11 @@ body{background:var(--bg);letter-spacing:.01em}
 .cal-grid .day.sel .n{color:#fff}
 @media (prefers-color-scheme: light){.cal-grid .day.sel .n{color:var(--gold)}}
 .cal-grid .day.today:not(.sel){outline:2px solid var(--brand);outline-offset:-1px}
+
+/* ヘッダーのロゴ（2026-12-03 持ち主の希望）：★の文字を隠して、持ち主が渡した金色の稲妻の画像を丸く出す。
+   ページの HTML は★のままで、ここだけで置きかえている（images/app/logo-96.png は tools/make_app_icons.py で作る） */
+.logo-mark{background:#000 url(../images/app/logo-96.png) center/cover no-repeat;color:transparent;font-size:0;border-radius:50%;
+ transform:none;box-shadow:0 0 0 2px rgba(255,207,63,.55),0 4px 10px -4px rgba(0,0,0,.5)}
+.logo:hover .logo-mark{transform:rotate(12deg) scale(1.06)}
+.logo-mark::after{display:none}
+@media (max-width:600px){.logo-mark{border-radius:50%}}
