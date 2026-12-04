@@ -880,3 +880,20 @@ body{background:var(--bg);letter-spacing:.01em}
 .product-grid>li>.ptile{flex:1}
 .ptile .pt-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
 .ptile .pt-meta{min-height:3em}
+
+/* カード一覧の小さな Amazon 招待リクエストの欄（2026-12-04。縦幅をとらない1行の横スクロール） */
+.amz-mini{margin:0 0 14px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.amz-mini[hidden]{display:none}
+.amz-mini-h{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:0 0 8px;font-size:.88rem}
+.amz-mini-h .amz-guide{margin-left:auto}
+.amz-mini-row{list-style:none;margin:0;padding:0 0 4px;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.amz-mini-row>li{flex:0 0 auto;scroll-snap-align:start}
+.amz-mini-row a{display:flex;align-items:center;gap:8px;width:190px;height:52px;padding:6px 10px 6px 6px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--text);text-decoration:none}
+.amz-mini-row a:hover{border-color:var(--accent)}
+.amz-mini-row .amz-box{flex:0 0 34px;height:38px;border-radius:6px}
+.amz-mini-row .amz-box::after{inset:6px 7px;border-width:1.5px}
+.amz-mini-t{display:flex;flex-direction:column;min-width:0}
+.amz-mini-t b{font-size:.8rem;line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.amz-mini-t small{font-size:.72rem;font-weight:800;color:var(--accent)}
+.amz-mini-note{margin:4px 0 0;font-size:.7rem;color:var(--muted);line-height:1.5}
+@media (max-width:600px){.amz-mini-row a{width:160px}}
