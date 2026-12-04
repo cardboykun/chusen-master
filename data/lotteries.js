@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-04T02:15:00+09:00";
+window.SITE_UPDATED = "2026-12-04T10:19:00+09:00";
 window.LOTTERIES = [
   {
     "id": "tsutaya-hiratsuka-20261204-terastal-fes-ex",
@@ -2672,6 +2672,56 @@ window.LOTTERIES = [
       "box_noshrink"
     ],
     "url": "https://livepocket.jp/e/ebj96",
+    "verified": true
+  },
+  {
+    "id": "kiddyland-urawamisono-20261204-30th-cardset",
+    "store": "キデイランド 浦和美園店",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "web",
+    "start": "2026-12-04T10:00:00+09:00",
+    "end": "2026-12-06T23:59:00+09:00",
+    "result": "2026-12-10T18:00:00+09:00",
+    "result_how": "LivePocketからメールで連絡",
+    "buy_start": "2026-12-11",
+    "buy_end": "2026-12-13",
+    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で1人1回応募。当選すると9種を各1点まで購入できる。受け取りは12/11〜12/13に店頭レジで、顔写真付きの本人確認書類と当選のQRコードが必要。代理の来店は不可",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "set"
+    ],
+    "note": "応募ページは商品ごとに分かれています",
+    "url": "https://livepocket.jp/e/5ac26",
+    "verified": true
+  },
+  {
+    "id": "kiddyland-urawamisono-20261204-hadou-seeker",
+    "store": "キデイランド 浦和美園店",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-04T10:00:00+09:00",
+    "end": "2026-12-06T23:59:00+09:00",
+    "result": "2026-12-10T18:00:00+09:00",
+    "result_how": "LivePocketからメールで連絡",
+    "buy_start": "2026-12-11",
+    "buy_end": "2026-12-13",
+    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で1人1回応募。当選すると1BOX（30パック）を購入でき、受け取りは12/11〜12/13に店頭レジで。顔写真付きの本人確認書類と当選のQRコードが必要。代理の来店は不可。BOXはシュリンクを外して渡される",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "note": "応募ページは商品ごとに分かれています",
+    "url": "https://livepocket.jp/e/c6g_k",
     "verified": true
   },
   {
