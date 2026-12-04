@@ -14,6 +14,11 @@
     return [...PRODUCTS, ...extra];
   }
 
+  // 商品画像（images/products/<slug>.jpg がある商品だけ。2026-12-04 持ち主の希望で図形を画像に。build_pages.tile_photo と**両方そろえる**）
+  const PHOTOS = new Set((window.PAGES && window.PAGES.photos) || []);
+  const photoHtml = (p) => p.slug && PHOTOS.has(p.slug)
+    ? `<img class="pt-photo" src="images/products/${esc(p.slug)}.jpg" alt="" width="400" height="400" loading="lazy" decoding="async">` : "";
+
   function tile(p, now) {
     const ls = lotteriesFor(p, DATA);
     const open = ls.filter((l) => statusOf(l, now) === "open");
@@ -26,9 +31,9 @@
     const next = soonest ? `<span class="pt-next">最短締切 ${fmt(soonest.end)}（${left(soonest.end, now)}）</span>` : "";
     return {
       active: open.length + upcoming.length,
-      html: `<li><a class="ptile" href="${href}" style="--c1:${p.colors[0]};--c2:${p.colors[1]}">
+      html: `<li><a class="ptile${photoHtml(p) ? " has-photo" : ""}" href="${href}" style="--c1:${p.colors[0]};--c2:${p.colors[1]}">
         <span class="pt-crimp" aria-hidden="true"></span>
-        <span class="pt-kind">${esc(p.kind)}</span>
+        <span class="pt-kind">${esc(p.kind)}</span>${photoHtml(p)}
         <strong class="pt-name">${esc(p.name)}</strong>
         <span class="pt-meta">${p.release ? `${fmtDate(p.release)}発売` : ""}${p.price ? `<br>${esc(p.price)}` : ""}</span>
         <span class="pt-foot">${count}${next}</span>

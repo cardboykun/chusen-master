@@ -870,3 +870,8 @@ body{background:var(--bg);letter-spacing:.01em}
 .logo:hover .logo-mark{transform:rotate(12deg) scale(1.06)}
 .logo-mark::after{display:none}
 @media (max-width:600px){.logo-mark{border-radius:50%}}
+
+/* ---------- 商品タイルの商品画像（2026-12-04 持ち主の希望で図形を画像に。build_pages.tile_photo・home.js の photoHtml） ---------- */
+.ptile.has-photo{aspect-ratio:auto;padding-top:22px}
+.pt-photo{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;margin:10px 0 0;border-radius:8px;background:#fff;padding:6px;flex:none;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.ptile.has-photo .pt-name{font-size:1.02rem;margin:10px 0 4px}
