@@ -476,21 +476,6 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "geo-20261202-30th-pack",
-    "store": "ゲオ（店頭・先着販売）",
-    "products": [
-      "30th CELEBRATION"
-    ],
-    "method": "store",
-    "start": "2026-12-02T10:44:00+09:00",
-    "end": null,
-    "requirement": "ゲオの一部店舗で拡張パックの先着販売（抽選ではありません）。店舗によって販売の有無が違い、なくなり次第終了",
-    "conditions": null,
-    "forms": [],
-    "url": null,
-    "verified": false
-  },
-  {
     "id": "tsutaya-fuchu-ekimae-20261201",
     "store": "TSUTAYA 府中駅前店",
     "products": [
@@ -556,106 +541,6 @@ window.LOTTERIES = [
     "verified": true,
     "buy_start": "2026-12-14",
     "buy_end": "2026-12-20"
-  },
-  {
-    "id": "aeontohoku-20261204-munikis-zero",
-    "store": "イオン東北オンライン（先着販売）",
-    "products": [
-      "ムニキスゼロ"
-    ],
-    "method": "web",
-    "start": "2026-12-04T10:00:00+09:00",
-    "end": null,
-    "buy_start": "2026-12-20",
-    "buy_end": "2027-01-09",
-    "requirement": "イオン東北オンラインのBOX先着販売（抽選ではありません。なくなり次第終了）。イオンカード（またはコスモ・ザ・カード・オーパス）の会員だけが買え、支払いもそのカードのクレジット払いだけ。iAEONアプリのID登録が必要で、1IDにつき1点まで。受け取りは選んだお店の店頭だけ（配送なし）で、注文した本人が受け取ります。シュリンクは外して渡されます",
-    "note": "受取期間は12/20(日)〜1/9(土)。受け取れるお店は販売ページの対象店舗一覧で確認してください",
-    "conditions": [
-      "会員登録",
-      "アプリ",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://ec.aeontohoku.net/marugoto/pokemon_box/eventtop?eid=0311",
-    "verified": true,
-    "same_page": true
-  },
-  {
-    "id": "aeontohoku-20261204-hadou-seeker",
-    "store": "イオン東北オンライン（先着販売）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": "2026-12-04T10:00:00+09:00",
-    "end": null,
-    "buy_start": "2026-12-20",
-    "buy_end": "2027-01-09",
-    "requirement": "イオン東北オンラインのBOX先着販売（抽選ではありません。なくなり次第終了）。イオンカード（またはコスモ・ザ・カード・オーパス）の会員だけが買え、支払いもそのカードのクレジット払いだけ。iAEONアプリのID登録が必要で、1IDにつき1点まで。受け取りは選んだお店の店頭だけ（配送なし）で、注文した本人が受け取ります。シュリンクは外して渡されます",
-    "note": "受取期間は12/20(日)〜1/9(土)。受け取れるお店は販売ページの対象店舗一覧で確認してください",
-    "conditions": [
-      "会員登録",
-      "アプリ",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://ec.aeontohoku.net/marugoto/pokemon_box/eventtop?eid=0311",
-    "verified": true,
-    "same_page": true
-  },
-  {
-    "id": "aeontohoku-20261204-ninja-spinner",
-    "store": "イオン東北オンライン（先着販売）",
-    "products": [
-      "ニンジャスピナー"
-    ],
-    "method": "web",
-    "start": "2026-12-04T10:00:00+09:00",
-    "end": null,
-    "buy_start": "2026-12-20",
-    "buy_end": "2027-01-09",
-    "requirement": "イオン東北オンラインのBOX先着販売（抽選ではありません。なくなり次第終了）。イオンカード（またはコスモ・ザ・カード・オーパス）の会員だけが買え、支払いもそのカードのクレジット払いだけ。iAEONアプリのID登録が必要で、1IDにつき1点まで。受け取りは選んだお店の店頭だけ（配送なし）で、注文した本人が受け取ります。シュリンクは外して渡されます",
-    "note": "受取期間は12/20(日)〜1/9(土)。受け取れるお店は販売ページの対象店舗一覧で確認してください",
-    "conditions": [
-      "会員登録",
-      "アプリ",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://ec.aeontohoku.net/marugoto/pokemon_box/eventtop?eid=0311",
-    "verified": true,
-    "same_page": true
-  },
-  {
-    "id": "aeontohoku-20261204-storm-emeralda",
-    "store": "イオン東北オンライン（先着販売）",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "web",
-    "start": "2026-12-04T10:00:00+09:00",
-    "end": null,
-    "buy_start": "2026-12-20",
-    "buy_end": "2027-01-09",
-    "requirement": "イオン東北オンラインのBOX先着販売（抽選ではありません。なくなり次第終了）。イオンカード（またはコスモ・ザ・カード・オーパス）の会員だけが買え、支払いもそのカードのクレジット払いだけ。iAEONアプリのID登録が必要で、1IDにつき1点まで。受け取りは選んだお店の店頭だけ（配送なし）で、注文した本人が受け取ります。シュリンクは外して渡されます",
-    "note": "受取期間は12/20(日)〜1/9(土)。受け取れるお店は販売ページの対象店舗一覧で確認してください",
-    "conditions": [
-      "会員登録",
-      "アプリ",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://ec.aeontohoku.net/marugoto/pokemon_box/eventtop?eid=0311",
-    "verified": true,
-    "same_page": true
   },
   {
     "id": "furuichi-zama-20261130",
