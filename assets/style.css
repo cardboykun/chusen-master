@@ -875,3 +875,8 @@ body{background:var(--bg);letter-spacing:.01em}
 .ptile.has-photo{aspect-ratio:auto;padding-top:22px}
 .pt-photo{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;margin:10px 0 0;border-radius:8px;background:#fff;padding:6px;flex:none;box-shadow:0 4px 12px rgba(0,0,0,.25)}
 .ptile.has-photo .pt-name{font-size:1.02rem;margin:10px 0 4px}
+/* 商品タイルの高さをそろえる（2026-12-04 持ち主の希望。最短締切の行を消し、商品名は2行ぶんの高さで、同じ段のタイルは同じ高さ） */
+.product-grid>li{display:flex}
+.product-grid>li>.ptile{flex:1}
+.ptile .pt-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.ptile .pt-meta{min-height:3em}

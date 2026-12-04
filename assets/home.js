@@ -36,7 +36,7 @@
         <span class="pt-kind">${esc(p.kind)}</span>${photoHtml(p)}
         <strong class="pt-name">${esc(p.name)}</strong>
         <span class="pt-meta">${p.release ? `${fmtDate(p.release)}発売` : ""}${p.price ? `<br>${esc(p.price)}` : ""}</span>
-        <span class="pt-foot">${count}${next}</span>
+        <span class="pt-foot">${count}</span>
         <span class="pt-crimp is-bottom" aria-hidden="true"></span>
       </a><button type="button" class="watch" data-watch="${esc(productKey(p))}" aria-pressed="false" aria-label="${esc(p.name)}をウォッチ" title="ウォッチ">☆</button></li>`,
     };
