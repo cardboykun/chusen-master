@@ -58,6 +58,22 @@
 .cl-item h3{font-size:1rem;margin:0 0 4px}
 .cl-item p{margin:0;font-size:.82rem;color:var(--muted)}
 .cl-item b{font-family:var(--font-num);color:var(--accent)}
+.cl-search{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin:0 0 16px}
+.cl-search label{display:block;font-weight:800;font-size:.95rem;margin:0 0 6px}
+.cl-search input{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--text)}
+.cl-hit{font-size:.82rem;color:var(--muted);margin:8px 0 0}
+.cl-results{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.cl-results a{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;background:var(--surface-2);border-radius:10px;padding:6px 10px}
+.cl-results img{width:44px;height:auto;border-radius:4px;flex:none}
+.cl-r-noimg{width:44px;flex:none;text-align:center;font-family:var(--font-num);font-weight:800;font-size:.75rem;color:var(--muted)}
+.cl-results div{flex:1;min-width:0}
+.cl-results b{display:block;font-size:.95rem}
+.cl-results small{display:block;font-size:.75rem;color:var(--muted)}
+.cl-results em{font-style:normal;font-family:var(--font-num);font-weight:800;color:var(--accent);white-space:nowrap}
+.cl-list[hidden]{display:none}
+.cl-card,.cl-names li{scroll-margin-top:90px}
+.cl-card:target{outline:3px solid var(--gold);outline-offset:2px}
+.cl-names li:target{background:var(--gold);border-radius:6px;padding-left:6px}
 </style>
 </head>
 <body>
@@ -75,9 +91,43 @@
     <h1 class="page-title">収録カード一覧（画像と相場）</h1>
     <p class="page-lead">拡張パックごとの収録カードの一覧です。AR・SR・SAR・MUR などの当たりカードは、画像と毎日更新の相場（販売価格・買取価格の目安）つきで見られます。</p>
   </div>
-  <ul class="cl-list"><li class="cl-item"><a href="cards-m07.html"><img src="images/cards/m07/114.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>ハドウシーカー</h3><p>全113種・M07</p><p>いちばん高いカード：メガルカリオZex（MUR） <b>58,910円</b></p></div></a></li><li class="cl-item"><a href="cards-m06a.html"><img src="images/cards/m06a/142.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>30th CELEBRATION</h3><p>全176種・M06A</p><p>いちばん高いカード：ルギア（30周年仕様（復刻）） <b>21,840円</b></p></div></a></li><li class="cl-item"><a href="cards-m06.html"><img src="images/cards/m06/113.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>ストームエメラルダ</h3><p>全113種・M06</p><p>いちばん高いカード：メガレックウザex（MUR） <b>69,940円</b></p></div></a></li><li class="cl-item"><a href="cards-m05.html"><img src="images/cards/m05/118.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>アビスアイ</h3><p>全118種・M05</p><p>いちばん高いカード：メガダークライex（MUR） <b>29,290円</b></p></div></a></li><li class="cl-item"><a href="cards-m04.html"><img src="images/cards/m04/120.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>ニンジャスピナー</h3><p>全120種・M04</p><p>いちばん高いカード：メガゲッコウガex（MUR） <b>39,270円</b></p></div></a></li><li class="cl-item"><a href="cards-m03.html"><img src="images/cards/m03/117.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>ムニキスゼロ</h3><p>全117種・M03</p><p>いちばん高いカード：メガジガルデex（MUR） <b>19,770円</b></p></div></a></li><li class="cl-item"><a href="cards-m02.html"><img src="images/cards/m02/116.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>インフェルノX</h3><p>全116種・M02</p><p>いちばん高いカード：メガリザードンXex（MUR） <b>128,950円</b></p></div></a></li><li class="cl-item"><a href="cards-m01l.html"><img src="images/cards/m01l/092.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>メガブレイブ</h3><p>全92種・M01L</p><p>いちばん高いカード：メガルカリオex（MUR） <b>40,730円</b></p></div></a></li><li class="cl-item"><a href="cards-m01s.html"><img src="images/cards/m01s/092.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>メガシンフォニア</h3><p>全92種・M01S</p><p>いちばん高いカード：メガサーナイトex（MUR） <b>35,580円</b></p></div></a></li></ul>
+  <div class="cl-search" role="search">
+    <label for="cl-q">カードを探す</label>
+    <input id="cl-q" type="search" placeholder="例：ルカリオ、ぴかちゅう、SAR、ハドウシーカー" autocomplete="off" enterkeyhint="search">
+    <p class="cl-hit" id="cl-hit" aria-live="polite">9弾・1,057種のカードから、名前（ひらがなでも）・レアリティ・弾の名前で探せます</p>
+    <ul class="cl-results" id="cl-results"></ul>
+  </div>
+  <ul class="cl-list" id="cl-sets"><li class="cl-item"><a href="cards-m07.html"><img src="images/cards/m07/114.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>ハドウシーカー</h3><p>全113種・M07</p><p>いちばん高いカード：メガルカリオZex（MUR） <b>58,910円</b></p></div></a></li><li class="cl-item"><a href="cards-m06a.html"><img src="images/cards/m06a/142.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>30th CELEBRATION</h3><p>全176種・M06A</p><p>いちばん高いカード：ルギア（30周年仕様（復刻）） <b>21,840円</b></p></div></a></li><li class="cl-item"><a href="cards-m06.html"><img src="images/cards/m06/113.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>ストームエメラルダ</h3><p>全113種・M06</p><p>いちばん高いカード：メガレックウザex（MUR） <b>69,940円</b></p></div></a></li><li class="cl-item"><a href="cards-m05.html"><img src="images/cards/m05/118.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>アビスアイ</h3><p>全118種・M05</p><p>いちばん高いカード：メガダークライex（MUR） <b>29,290円</b></p></div></a></li><li class="cl-item"><a href="cards-m04.html"><img src="images/cards/m04/120.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>ニンジャスピナー</h3><p>全120種・M04</p><p>いちばん高いカード：メガゲッコウガex（MUR） <b>39,270円</b></p></div></a></li><li class="cl-item"><a href="cards-m03.html"><img src="images/cards/m03/117.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>ムニキスゼロ</h3><p>全117種・M03</p><p>いちばん高いカード：メガジガルデex（MUR） <b>19,770円</b></p></div></a></li><li class="cl-item"><a href="cards-m02.html"><img src="images/cards/m02/116.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>インフェルノX</h3><p>全116種・M02</p><p>いちばん高いカード：メガリザードンXex（MUR） <b>128,950円</b></p></div></a></li><li class="cl-item"><a href="cards-m01l.html"><img src="images/cards/m01l/092.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>メガブレイブ</h3><p>全92種・M01L</p><p>いちばん高いカード：メガルカリオex（MUR） <b>40,730円</b></p></div></a></li><li class="cl-item"><a href="cards-m01s.html"><img src="images/cards/m01s/092.jpg" alt="" width="300" height="419" loading="lazy"><div><h3>メガシンフォニア</h3><p>全92種・M01S</p><p>いちばん高いカード：メガサーナイトex（MUR） <b>35,580円</b></p></div></a></li></ul>
   <p style="margin-top:20px"><a href="ev.html">BOXの開封期待値を見る →</a>　<a href="prices.html">BOX・シングルの相場を見る →</a></p>
   <aside class="notice"><p>価格は毎日自動で集計した目安です。</p><p>カードの画像・名前の著作権は、株式会社ポケモン・任天堂・株式会社クリーチャーズ・株式会社ゲームフリークにあります。このページは非公式のファンサイトで、公式とは関係ありません。©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.</p></aside>
+<script src="data/cards.js?v=6c79168d" defer></script>
+<script>
+(function(){
+var q=document.getElementById("cl-q"),out=document.getElementById("cl-results"),hit=document.getElementById("cl-hit"),sets=document.getElementById("cl-sets"),base=hit.textContent;
+// ひらがな・カタカナ、全角・半角、大文字・小文字、空白・記号のちがいを気にせず探す
+function norm(s){return (s||"").normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-96)}).replace(/[\s・･&＆()（）「」ー\-]/g,"")}
+var idx=null;
+function build(){var D=window.CARDS;if(!D)return null;return D.cards.map(function(c){return{c:c,k:norm(c[0]+" "+c[3]+" "+D.sets[c[1]]+" "+c[1]+" "+c[2])}})}
+function esc(s){return String(s).replace(/[&<>"]/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]})}
+function run(){
+  var v=q.value.trim();
+  if(!v){out.innerHTML="";hit.textContent=base;sets.hidden=false;return}
+  if(!idx)idx=build();if(!idx){hit.textContent="読みこみ中です";return}
+  var ws=v.split(/\s+/).map(norm).filter(Boolean);
+  var r=idx.filter(function(x){return ws.every(function(w){return x.k.indexOf(w)>=0})});
+  r.sort(function(a,b){return (b.c[4]||0)-(a.c[4]||0)});
+  sets.hidden=true;
+  hit.textContent=r.length?r.length+"件見つかりました"+(r.length>80?"（相場の高い順に80件まで表示）":""):"見つかりませんでした。ほかの言葉で探してみてください";
+  var S=window.CARDS.sets;
+  out.innerHTML=r.slice(0,80).map(function(x){var c=x.c;
+    return '<li><a href="cards-'+c[1]+'.html#c-'+c[6]+'">'+(c[5]?'<img src="'+c[5]+'" alt="" width="300" height="419" loading="lazy">':'<span class="cl-r-noimg">'+esc(c[3])+'</span>')
+      +'<div><b>'+esc(c[0])+'</b><small>'+esc(S[c[1]])+'・'+esc(c[2])+' '+esc(c[3])+'</small></div>'
+      +(c[4]?'<em>'+c[4].toLocaleString("ja-JP")+'円</em>':'')+'</a></li>'}).join("");
+}
+var t;q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(run,120)});
+window.addEventListener("load",function(){if(q.value)run()});
+})();
+</script>
 </main>
 
 <footer class="site-footer">
