@@ -126,7 +126,7 @@ function run(){
       +(c[4]?'<em>'+c[4].toLocaleString("ja-JP")+'円</em>':'')+'</a></li>'}).join("");
 }
 var t;q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(run,120)});
-window.addEventListener("load",function(){if(q.value)run()});
+window.addEventListener("load",function(){var u=new URLSearchParams(location.search).get("q");if(u)q.value=u;if(q.value)run()});
 })();
 </script>
 </main>
