@@ -7,7 +7,7 @@ window.PRODUCTS = [
   { slug: "hadou-seeker", name: "ハドウシーカー", kind: "拡張パック", release: "2026-11-27", price: "1パック200円",
     keys: ["ハドウシーカー"], article: "hadou-seeker", colors: ["#1e3a8a", "#0ea5e9"] },
   { slug: "30th-celebration", name: "30th CELEBRATION", kind: "拡張パック", release: "2026-09-16", price: "1パック360円",
-    keys: ["30th CELEBRATION BOX", "30th CELEBRATION カードセット", "30th CELEBRATION カードセット フシギダネ・ヒトカゲ・ゼニガメ", "30th CELEBRATION カードセット チコリータ・ヒノアラシ・ワニノコ", "30th CELEBRATION カードセット キモリ・アチャモ・ミズゴロウ", "30th CELEBRATION カードセット ナエトル・ヒコザル・ポッチャマ", "30th CELEBRATION カードセット ツタージャ・ポカブ・ミジュマル", "30th CELEBRATION カードセット ハリマロン・フォッコ・ケロマツ", "30th CELEBRATION カードセット モクロー・ニャビー・アシマリ", "30th CELEBRATION カードセット サルノリ・ヒバニー・メッソン", "30th CELEBRATION カードセット ニャオハ・ホゲータ・クワッス"], article: "30th-celebration-lottery", colors: ["#7c2d12", "#f59e0b"] },
+    keys: ["30th CELEBRATION", "30th CELEBRATION BOX", "30th CELEBRATION カードセット", "30th CELEBRATION カードセット フシギダネ・ヒトカゲ・ゼニガメ", "30th CELEBRATION カードセット チコリータ・ヒノアラシ・ワニノコ", "30th CELEBRATION カードセット キモリ・アチャモ・ミズゴロウ", "30th CELEBRATION カードセット ナエトル・ヒコザル・ポッチャマ", "30th CELEBRATION カードセット ツタージャ・ポカブ・ミジュマル", "30th CELEBRATION カードセット ハリマロン・フォッコ・ケロマツ", "30th CELEBRATION カードセット モクロー・ニャビー・アシマリ", "30th CELEBRATION カードセット サルノリ・ヒバニー・メッソン", "30th CELEBRATION カードセット ニャオハ・ホゲータ・クワッス"], article: "30th-celebration-lottery", colors: ["#7c2d12", "#f59e0b"] },
   { slug: "30th-premium-deck-espeon-umbreon", name: "プレミアムデッキセット エーフィ・ブラッキー", kind: "30th デッキ", release: "2026-09-16", price: "6,200円",
     keys: ["30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"], article: "30th-premium-deck-lottery", colors: ["#312e81", "#c026d3"] },
   { slug: "30th-futuristic-box", name: "FUTURISTIC BOX", kind: "30th 記念BOX", release: "2026-09-16", price: "27,500円",
@@ -42,6 +42,8 @@ window.PRODUCTS = [
     keys: ["MEGAドリームex"], article: null, colors: ["#111827", "#ec4899"] },
   { slug: "terastal-fes-ex", name: "テラスタルフェスex", kind: "ハイクラスパック", release: null, price: null,
     keys: ["テラスタルフェスex"], article: null, colors: ["#155e75", "#f9a8d4"] },
+  { slug: "inferno-x", name: "インフェルノX", kind: "拡張パック", release: null, price: null,
+    keys: ["インフェルノX"], article: null, colors: ["#232329", "#d42a31"] },
   { slug: "hakunetsu-arcana", name: "白熱のアルカナ", kind: "強化拡張パック", release: null, price: null,
     keys: ["白熱のアルカナ"], article: null, colors: ["#1e3a8a", "#f87171"] }
 ];
