@@ -477,7 +477,7 @@ window.LOTTERIES = [
   },
   {
     "id": "geo-20261202-30th-pack",
-    "store": "ゲオ 各店",
+    "store": "ゲオ（店頭・先着販売）",
     "products": [
       "30th CELEBRATION"
     ],
@@ -1337,7 +1337,7 @@ window.LOTTERIES = [
   },
   {
     "id": "dorasuta-20261129",
-    "store": "ドラゴンスター",
+    "store": "ドラゴンスター（店頭受け取り）",
     "products": [
       "ハドウシーカー"
     ],
@@ -1361,7 +1361,7 @@ window.LOTTERIES = [
   },
   {
     "id": "dorasuta-20261202",
-    "store": "ドラゴンスター通販",
+    "store": "ドラゴンスター（通販）",
     "products": [
       "ハドウシーカー"
     ],
@@ -1378,23 +1378,6 @@ window.LOTTERIES = [
     "result": "2026-12-06",
     "buy_start": "2026-12-06",
     "buy_end": "2026-12-12"
-  },
-  {
-    "id": "dorasuta-20261130-30th-cardset",
-    "store": "ドラゴンスター（通販・先着販売）",
-    "products": [
-      "30th CELEBRATION カードセット ニャオハ・ホゲータ・クワッス"
-    ],
-    "method": "web",
-    "start": null,
-    "end": null,
-    "requirement": "抽選ではなく、ドラゴンスター通販での販売（11/30に販売開始）",
-    "conditions": null,
-    "forms": [
-      "set"
-    ],
-    "url": null,
-    "verified": false
   },
   {
     "id": "oretan-20261125",
@@ -1536,62 +1519,6 @@ window.LOTTERIES = [
     "buy_start": "2026-12-25",
     "buy_end": "2026-12-27",
     "conditions": null,
-    "forms": [],
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "joshin-app-20261201-hadou-seeker",
-    "store": "Joshin（店頭・アプリの購入券）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "store",
-    "start": null,
-    "end": null,
-    "requirement": "抽選ではなく、ジョーシンアプリに出る購入券を使う先着販売（ジョーシンカード会員限定）。アプリのトップページ中ほどのバナーから確認。1BOXまで・本人1回限り。シュリンクを外しての販売。購入券があっても品切れの場合あり",
-    "conditions": [
-      "アプリ",
-      "会員登録"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "joshin-app-20261201-start-deck-100",
-    "store": "Joshin（店頭・アプリの購入券）",
-    "products": [
-      "スタートデッキ100 バトルコレクション"
-    ],
-    "method": "store",
-    "start": null,
-    "end": null,
-    "requirement": "抽選ではなく、ジョーシンアプリに出る購入券を使う先着販売（ジョーシンカード会員限定）。アプリのトップページ中ほどのバナーから確認。1人1個まで・本人1回限り。購入券があっても品切れの場合あり",
-    "conditions": [
-      "アプリ",
-      "会員登録"
-    ],
-    "forms": [],
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "joshin-app-20261202-storm-emeralda",
-    "store": "Joshin（店頭・アプリの購入券）",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "store",
-    "start": null,
-    "end": null,
-    "requirement": "抽選ではなく、ジョーシンアプリに出る購入券を使う先着販売（12/2も実施）。購入券があっても品切れの場合あり。購入数などの条件は店頭・アプリの案内で確認してください",
-    "conditions": [
-      "アプリ",
-      "会員登録"
-    ],
     "forms": [],
     "url": null,
     "verified": false
@@ -1795,57 +1722,6 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "pokecen-online-20261201-30th-cardset-kanto",
-    "store": "ポケモンセンターオンライン（先着販売）",
-    "products": [
-      "30th CELEBRATION カードセット フシギダネ・ヒトカゲ・ゼニガメ"
-    ],
-    "method": "web",
-    "start": null,
-    "end": null,
-    "requirement": "ポケモンセンターオンラインでの先着販売（抽選ではありません）。12月1日の午前に販売中。在庫がなくなっている場合があります",
-    "conditions": null,
-    "forms": [
-      "set"
-    ],
-    "url": "https://www.pokemoncenter-online.com/4521329462295.html",
-    "verified": false
-  },
-  {
-    "id": "pokecen-online-20261201-30th-cardset-johto",
-    "store": "ポケモンセンターオンライン（先着販売）",
-    "products": [
-      "30th CELEBRATION カードセット チコリータ・ヒノアラシ・ワニノコ"
-    ],
-    "method": "web",
-    "start": null,
-    "end": null,
-    "requirement": "ポケモンセンターオンラインでの先着販売（抽選ではありません）。12月1日の午前に販売中。在庫がなくなっている場合があります",
-    "conditions": null,
-    "forms": [
-      "set"
-    ],
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "pokecen-online-20261201-30th-cardset-hoenn",
-    "store": "ポケモンセンターオンライン（先着販売）",
-    "products": [
-      "30th CELEBRATION カードセット キモリ・アチャモ・ミズゴロウ"
-    ],
-    "method": "web",
-    "start": null,
-    "end": null,
-    "requirement": "ポケモンセンターオンラインでの先着販売（抽選ではありません）。12月1日の午前に販売中。在庫がなくなっている場合があります",
-    "conditions": null,
-    "forms": [
-      "set"
-    ],
-    "url": null,
-    "verified": false
-  },
-  {
     "id": "pokecen-online-20261201-30th-box",
     "store": "ポケモンセンターオンライン",
     "products": [
@@ -2041,26 +1917,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "nojima-20261115",
-    "store": "ノジマオンライン（シークレット販売会）",
-    "products": [
-      "ポケモンカード各種"
-    ],
-    "method": "invite",
-    "start": "2026-11-15T00:00:00+09:00",
-    "end": null,
-    "requirement": "ノジマオンライン会員ID（0から始まる16桁）でエントリー。購入履歴（目安：税込5,000円以上）などから選ばれた人に購入URLがメールで届く（抽選ではなく招待制）。締切は予告なく終了",
-    "conditions": [
-      "会員登録",
-      "購入実績"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLScmxaZTyfeXhYnHVW4L9ZuqAgTeLoycN0Nk2XSHDn_tXDrwPA/viewform",
-    "verified": true
-  },
-  {
     "id": "nojima-20261202",
     "store": "ノジマオンライン（シークレット販売会）",
     "products": [
@@ -2099,23 +1955,6 @@ window.LOTTERIES = [
       "set"
     ],
     "url": "https://www.lawson.co.jp/lab/entertainment/art/20260623_giftpokemon.html",
-    "verified": true
-  },
-  {
-    "id": "lawson-20261127",
-    "store": "ローソン（店頭・先着販売）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "store",
-    "start": "2026-11-27T07:00:00+09:00",
-    "end": null,
-    "requirement": "抽選ではなく店頭での先着販売（なくなり次第終了）。1人1会計10パックまで・予約や取り置きなし・扱いのない店舗もあり",
-    "conditions": [],
-    "forms": [
-      "pack"
-    ],
-    "url": "https://www.lawson.co.jp/lab/entertainment/art/20261117_toypokemon.html",
     "verified": true
   },
   {
@@ -2516,31 +2355,6 @@ window.LOTTERIES = [
     ],
     "forms": [],
     "url": "https://link.amazon/B0hvqrSv1",
-    "verified": true
-  },
-  {
-    "id": "shibuyatsutaya-20261127",
-    "store": "SHIBUYA TSUTAYA（POKÉMON CARD LOUNGE）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-11-27T10:00:00+09:00",
-    "end": "2026-11-29T23:59:00+09:00",
-    "result": "2026-12-08T18:00:00+09:00",
-    "result_how": "CLOUD PASSからメールで連絡（マイページでも確認できる）",
-    "buy_start": "2026-12-15",
-    "buy_end": "2026-12-20",
-    "requirement": "CLOUD PASSで受取日を選んで応募（1人1BOX・1回まで）。申込時に顔写真付き本人確認書類の登録が必要。受け取りは12/15〜12/20に5階のカードラウンジで、支払いはキャッシュレスのみ",
-    "note": "配送なし・指定日に来店して受け取り",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "url": "https://cloud-pass.jp/pr/98e6a804c482ebeb4e329c49224a346767bc80eb5e4ca4372d5960292993347b",
     "verified": true
   },
   {
