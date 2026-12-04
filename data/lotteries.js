@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-04T13:32:00+09:00";
+window.SITE_UPDATED = "2026-12-04T19:27:00+09:00";
 window.LOTTERIES = [
   {
     "id": "amiami-20261204-30th-box",
@@ -3359,6 +3359,24 @@ window.LOTTERIES = [
       "box_shrink"
     ],
     "url": "https://myca.dmm.com/campaign/30thbox-dec03",
+    "verified": false
+  },
+  {
+    "id": "dmmmyca-20261204-151",
+    "store": "DMMマイカ",
+    "products": [
+      "ポケモンカード151"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-11T23:59:00+09:00",
+    "result": "2026-12-14",
+    "requirement": "DMMマイカの抽選販売。当選発表は12/14以降順次、受け取りは郵送",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://myca.dmm.com/campaign/pokeca151box-1yen",
     "verified": false
   }
 ];

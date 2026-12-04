@@ -45,5 +45,7 @@ window.PRODUCTS = [
   { slug: "inferno-x", name: "インフェルノX", kind: "拡張パック", release: null, price: null,
     keys: ["インフェルノX"], article: null, colors: ["#232329", "#d42a31"] },
   { slug: "hakunetsu-arcana", name: "白熱のアルカナ", kind: "強化拡張パック", release: null, price: null,
-    keys: ["白熱のアルカナ"], article: null, colors: ["#1e3a8a", "#f87171"] }
+    keys: ["白熱のアルカナ"], article: null, colors: ["#1e3a8a", "#f87171"] },
+  { slug: "pokemon-151", name: "ポケモンカード151", kind: "強化拡張パック", release: null, price: null,
+    keys: ["ポケモンカード151"], article: null, colors: ["#7f1d1d", "#f59e0b"] }
 ];
