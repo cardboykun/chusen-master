@@ -8,8 +8,146 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-04T12:40:00+09:00";
+window.SITE_UPDATED = "2026-12-04T13:32:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "amiami-20261204-30th-box",
+    "store": "あみあみ",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-08T13:59:00+09:00",
+    "requirement": "amiami.jp（あみあみ通販本店）のアカウントとメールマガジンの購読設定が必要。2025年12月4日〜2026年12月3日に受け取った商品が合計5,000円（税込）以上の人は優先。再販分の抽選で、同じ住所につき1商品1個まで。送料は別",
+    "url": "https://form.amiami.jp/draw20261204",
+    "verified": true,
+    "result": "2026-12-10",
+    "result_how": "当選者にだけメールで連絡",
+    "note": "複数の商品に同時に応募できる",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ]
+  },
+  {
+    "id": "amiami-20261204-storm-emeralda",
+    "store": "あみあみ",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-08T13:59:00+09:00",
+    "requirement": "amiami.jp（あみあみ通販本店）のアカウントとメールマガジンの購読設定が必要。2025年12月4日〜2026年12月3日に受け取った商品が合計5,000円（税込）以上の人は優先。再販分の抽選で、同じ住所につき1商品1個まで。送料は別",
+    "url": "https://form.amiami.jp/draw20261204",
+    "verified": true,
+    "result": "2026-12-10",
+    "result_how": "当選者にだけメールで連絡",
+    "note": "複数の商品に同時に応募できる",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ]
+  },
+  {
+    "id": "amiami-20261204-ninja-spinner",
+    "store": "あみあみ",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-08T13:59:00+09:00",
+    "requirement": "amiami.jp（あみあみ通販本店）のアカウントとメールマガジンの購読設定が必要。2025年12月4日〜2026年12月3日に受け取った商品が合計5,000円（税込）以上の人は優先。再販分の抽選で、同じ住所につき1商品1個まで。送料は別",
+    "url": "https://form.amiami.jp/draw20261204",
+    "verified": true,
+    "result": "2026-12-10",
+    "result_how": "当選者にだけメールで連絡",
+    "note": "複数の商品に同時に応募できる",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ]
+  },
+  {
+    "id": "amiami-20261204-mega-symphonia",
+    "store": "あみあみ",
+    "products": [
+      "メガシンフォニア"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-08T13:59:00+09:00",
+    "requirement": "amiami.jp（あみあみ通販本店）のアカウントとメールマガジンの購読設定が必要。2025年12月4日〜2026年12月3日に受け取った商品が合計5,000円（税込）以上の人は優先。再販分の抽選で、同じ住所につき1商品1個まで。送料は別",
+    "url": "https://form.amiami.jp/draw20261204",
+    "verified": true,
+    "result": "2026-12-10",
+    "result_how": "当選者にだけメールで連絡",
+    "note": "複数の商品に同時に応募できる",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ]
+  },
+  {
+    "id": "amiami-20261204-mega-brave",
+    "store": "あみあみ",
+    "products": [
+      "メガブレイブ"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-08T13:59:00+09:00",
+    "requirement": "amiami.jp（あみあみ通販本店）のアカウントとメールマガジンの購読設定が必要。2025年12月4日〜2026年12月3日に受け取った商品が合計5,000円（税込）以上の人は優先。再販分の抽選で、同じ住所につき1商品1個まで。送料は別",
+    "url": "https://form.amiami.jp/draw20261204",
+    "verified": true,
+    "result": "2026-12-10",
+    "result_how": "当選者にだけメールで連絡",
+    "note": "複数の商品に同時に応募できる",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ]
+  },
+  {
+    "id": "amiami-20261204-30th-cardset",
+    "store": "あみあみ",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-08T13:59:00+09:00",
+    "requirement": "amiami.jp（あみあみ通販本店）のアカウントとメールマガジンの購読設定が必要。2025年12月4日〜2026年12月3日に受け取った商品が合計5,000円（税込）以上の人は優先。再販分の抽選で、同じ住所につき1商品1個まで。送料は別",
+    "url": "https://form.amiami.jp/draw20261204",
+    "verified": true,
+    "result": "2026-12-10",
+    "result_how": "当選者にだけメールで連絡",
+    "note": "複数の商品に同時に応募できる",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "set"
+    ]
+  },
   {
     "id": "edion-20261204-hadou-seeker",
     "store": "エディオン",
