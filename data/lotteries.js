@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-04T10:48:43+09:00";
+window.SITE_UPDATED = "2026-12-04T12:40:00+09:00";
 window.LOTTERIES = [
   {
     "id": "edion-20261204-hadou-seeker",
@@ -927,28 +927,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "tsutaya-stores-20260916-kitanarashino",
-    "store": "TSUTAYA 北習志野駅前店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-11-26T23:59:00+09:00",
-    "requirement": "千葉の店。LivePocketで応募する抽選で、申し込みには店頭で配るシリアルコードが必要。BOXはシュリンクとミシン目を開けた状態で販売。応募方法・条件はお店の告知で確認してください",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink",
-      "box_noperi"
-    ],
-    "url": "https://livepocket.jp/e/merhm",
-    "same_page": true,
-    "verified": true
-  },
-  {
     "id": "tsutaya-stores-20260916-shinmei",
     "store": "TSUTAYA 神明店",
     "products": [
@@ -989,27 +967,6 @@ window.LOTTERIES = [
       "box_noperi"
     ],
     "url": "https://livepocket.jp/e/777p3",
-    "verified": true
-  },
-  {
-    "id": "tsutaya-stores-20260731-kitanarashino",
-    "store": "TSUTAYA 北習志野駅前店",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-11-26T23:59:00+09:00",
-    "requirement": "千葉の店。LivePocketで応募する抽選で、申し込みには店頭で配るシリアルコードが必要。BOXはシュリンクを開けた状態で販売。応募方法・条件はお店の告知で確認してください",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://livepocket.jp/e/merhm",
-    "same_page": true,
     "verified": true
   },
   {
@@ -1524,20 +1481,23 @@ window.LOTTERIES = [
     "products": [
       "30th CELEBRATION BOX"
     ],
-    "method": "store",
-    "start": "2026-12-04T00:00:00+09:00",
+    "method": "web",
+    "start": "2026-12-04T10:00:00+09:00",
     "end": "2026-12-06T23:59:00+09:00",
-    "requirement": "店頭に掲示されたQRコードを読み込み、LivePocketから応募する抽選。対象店舗と実際の受付時間は各店の掲示で確認してください",
+    "requirement": "イトーヨーカドー（TOYLO）の大和鶴間・アリオ蘇我・アリオ亀有・ららぽーと横浜・アリオ西新井・アリオ北砂・アリオ橋本・あべの・グランツリー武蔵小杉の9店で、店ごとにLivePocketから応募する抽選（1人1回）。1パック360円で20パックまでのパック販売です。購入は12/25〜12/27の11時〜19時に店頭で、LivePocketの登録名と同じ名前の身分証（原本）が必要。代理受け取りはできません",
     "buy_start": "2026-12-25",
     "buy_end": "2026-12-27",
     "conditions": [
-      "会員登録"
+      "会員登録",
+      "本人確認"
     ],
     "forms": [
-      "box_shrink"
+      "pack"
     ],
-    "url": null,
-    "verified": false
+    "url": "https://livepocket.jp/e/k-9vsb8dgc",
+    "verified": true,
+    "result_how": "LivePocketに登録したメールに結果が届く（12月下旬）",
+    "same_page": true
   },
   {
     "id": "itoyokado-20261204-hadou-seeker",
@@ -1545,18 +1505,23 @@ window.LOTTERIES = [
     "products": [
       "ハドウシーカー"
     ],
-    "method": "store",
-    "start": "2026-12-04T00:00:00+09:00",
+    "method": "web",
+    "start": "2026-12-04T10:00:00+09:00",
     "end": "2026-12-06T23:59:00+09:00",
-    "requirement": "店頭に掲示されたQRコードを読み込み、LivePocketから応募する抽選。対象店舗と実際の受付時間は各店の掲示で確認してください",
+    "requirement": "イトーヨーカドー（TOYLO）の大和鶴間・アリオ蘇我・アリオ亀有・ららぽーと横浜・アリオ西新井・アリオ北砂・アリオ橋本・あべの・グランツリー武蔵小杉の9店で、店ごとにLivePocketから応募する抽選（1人1回）。1パック200円で30パックまでのパック販売です。購入は12/25〜12/27の11時〜19時に店頭で、LivePocketの登録名と同じ名前の身分証（原本）が必要。代理受け取りはできません",
     "buy_start": "2026-12-25",
     "buy_end": "2026-12-27",
     "conditions": [
-      "会員登録"
+      "会員登録",
+      "本人確認"
     ],
-    "forms": [],
-    "url": null,
-    "verified": false
+    "forms": [
+      "pack"
+    ],
+    "url": "https://livepocket.jp/e/k-9vsb8dgc",
+    "verified": true,
+    "result_how": "LivePocketに登録したメールに結果が届く（12月下旬）",
+    "same_page": true
   },
   {
     "id": "itoyokado-20261204-ninja-spinner",
@@ -1574,236 +1539,6 @@ window.LOTTERIES = [
     "forms": [],
     "url": null,
     "verified": false
-  },
-  {
-    "id": "hobbystation-hadou-20261124",
-    "store": "ホビーステーション 各店",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": "2026-11-24T12:00:00+09:00",
-    "end": "2026-11-26T23:59:00+09:00",
-    "result": "2026-12-03",
-    "requirement": "LivePocketで応募する再販の抽選（1BOX 6,000円、1人2BOXまで）。対象28店舗から1店舗だけ選んで応募し、12/7〜12/13に応募した店舗の店頭で受け取り（郵送なし）。本人確認はマイナンバーカードのみで、LivePocketの氏名と一致が必要。シュリンクは外して販売",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://livepocket.jp/e/d275s",
-    "verified": true,
-    "buy_start": "2026-12-07",
-    "buy_end": "2026-12-13"
-  },
-  {
-    "id": "hobbystation-munikis-20261124",
-    "store": "ホビーステーション 各店",
-    "products": [
-      "ムニキスゼロ"
-    ],
-    "method": "web",
-    "start": "2026-11-24T12:00:00+09:00",
-    "end": "2026-11-26T23:59:00+09:00",
-    "result": "2026-12-04",
-    "requirement": "LivePocketで応募する再販の抽選（1BOX 5,400円、1人2BOXまで）。対象28店舗から1店舗だけ選んで応募し、12/7〜12/13に応募した店舗の店頭で受け取り（郵送なし）。本人確認はマイナンバーカードのみで、LivePocketの氏名と一致が必要。シュリンクは外して販売。当選発表は12/4〜12/5の予定",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://livepocket.jp/e/x1x8-",
-    "verified": true,
-    "buy_start": "2026-12-07",
-    "buy_end": "2026-12-13"
-  },
-  {
-    "id": "bookoff-stores-20261127",
-    "store": "ブックオフ 各店（店ごとの抽選）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-11-27T12:00:00+09:00",
-    "requirement": "秋葉原駅前・横須賀中央・ヴィータモールせいせき・スーパーバザーショップス市川・池袋サンシャイン60通り・JR蒲田駅東口・武蔵小金井・東千葉祐光・大宮ラクーン・荒川沖・四日市日永・イオン桑名・那覇与儀ほか約55店で、店ごとに抽選を受付中。店の公式Xのフォロー・リポストで応募する店が多く、店頭やアプリで受け付ける店もある。締切は店ごとに違い、早い店は11/24 14時ごろ、遅い店は11/27 12時。応募方法・条件は各店の告知で確認してください",
-    "conditions": null,
-    "forms": [],
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "batoloco-stores-20261127",
-    "store": "バトロコ 各店（店ごとの抽選）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-11-26T18:00:00+09:00",
-    "requirement": "吉祥寺駅前・渋谷センター街・池袋・柏駅前・沼津駅前・盛岡大通・札幌大通・仙台駅東口・新潟万代・金沢駅前ほか約25店（バトロコミニ・satelliteを含む）で、店ごとに抽選を受付中。会員向けのWeb応募で購入時に本人確認がある店が多く、店の公式Xのリポストや店頭で受け付ける店もある。締切は店ごとに違い、早い店は11/24 20時、遅い店は11/26 18時。応募方法・条件は各店の告知で確認してください",
-    "conditions": null,
-    "forms": [],
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "surugaya-stores-20261127",
-    "store": "駿河屋 各店（店ごとの抽選）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-11-26T23:59:00+09:00",
-    "requirement": "横浜・秋葉原本館・千葉中央・大宮マルイ・高崎OPA・小山・札幌ノルベサ・博多マルイ・小倉あるあるCity・大垣・名古屋大須トレカ・ボードゲーム館ほか約16店（駿河屋の看板の提携店を含む）で、店ごとに抽選を受付中。店と駿河屋トレカの公式Xのフォロー・リポストで応募する店が多い（横浜店は当選発表日にDMを開けておく必要あり）。締切は店ごとに違い、早い店は11/24 23:59、多くは11/25 23:59、遅い店は11/26 23:59。応募方法・条件は各店の告知で確認してください（通販の抽選は終了）",
-    "conditions": null,
-    "forms": [],
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "mint-stores-20261127",
-    "store": "MINT（ミント） 各店（店ごとの抽選）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-11-26T12:00:00+09:00",
-    "requirement": "新宿・MINT GAMES 池袋・吉祥寺・渋谷・名古屋・仙台・沖縄の7店で、店ごとに抽選を受付中。店の公式Xで応募する店と、Webで応募する店がある。締切は店ごとに違い、早い店は11/24 20時、遅い店は11/26 12時。応募方法・条件は各店の告知で確認してください",
-    "conditions": null,
-    "forms": [],
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "asobiva-stores-20261127",
-    "store": "あそビバ 各店（店ごとの抽選）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-11-25T23:59:00+09:00",
-    "requirement": "イオンモール岐阜各務原店・イオンモール草津店の2店で、店ごとに抽選を受付中（どちらも11/25締切）。応募方法・条件は各店の告知で確認してください",
-    "conditions": null,
-    "forms": [],
-    "url": null,
-    "verified": false,
-    "branches": [
-      {
-        "name": "イオンモール岐阜各務原店",
-        "end": "2026-11-25T23:59:00+09:00",
-        "url": null
-      },
-      {
-        "name": "イオンモール草津店",
-        "end": "2026-11-25T23:59:00+09:00",
-        "url": null
-      }
-    ]
-  },
-  {
-    "id": "wondergoo-stores-20261127",
-    "store": "WonderGOO 各店（店ごとの抽選）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "app",
-    "start": null,
-    "end": "2026-11-25T23:59:00+09:00",
-    "requirement": "全店での抽選（11/16締切）の対象外だった瑞江店・下瀬谷店で、店ごとに抽選を受付中。締切は下瀬谷店が11/24 23時、瑞江店が11/25 23:59。応募方法・条件は各店の告知で確認してください",
-    "conditions": null,
-    "forms": [],
-    "url": null,
-    "verified": false,
-    "branches": [
-      {
-        "name": "下瀬谷店",
-        "end": "2026-11-24T23:00:00+09:00",
-        "url": null
-      },
-      {
-        "name": "瑞江店",
-        "end": "2026-11-25T23:59:00+09:00",
-        "url": null
-      }
-    ]
-  },
-  {
-    "id": "clabo-stores-20261127",
-    "store": "カードラボ 各店（店ごとの抽選）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-11-24T23:59:00+09:00",
-    "requirement": "秋葉原ラジオ会館本店・販売買取センターNAMBAで、店ごとに抽選を受付中（どちらも11/24 23:59締切）。マルイ海老名店などの抽選は終了。応募方法・条件は各店の告知で確認してください",
-    "conditions": null,
-    "forms": [],
-    "url": null,
-    "verified": false,
-    "branches": [
-      {
-        "name": "販売買取センターNAMBA",
-        "end": "2026-11-24T23:59:00+09:00",
-        "how": "X（フォロー＋リポスト）・1BOX・シュリンクなし",
-        "url": "https://www.c-labo.jp/shop/namba2nd/blog/625078/"
-      },
-      {
-        "name": "秋葉原ラジオ会館本店",
-        "end": "2026-11-24T23:59:00+09:00",
-        "url": null
-      }
-    ]
-  },
-  {
-    "id": "yamada-20261123",
-    "store": "ヤマダデンキ（ヤマダデジタル会員アプリ）",
-    "products": [
-      "30th CELEBRATION カードセット"
-    ],
-    "method": "app",
-    "start": null,
-    "end": "2026-11-25T23:59:00+09:00",
-    "result": "2026-12-09T12:00:00+09:00",
-    "requirement": "ヤマダデジタル会員アプリから応募する抽選（一部の店舗だけ）。9種まとめての販売。当選発表は12/9 12時ごろ、購入は12/12〜12/18の予定。応募できる店舗・条件はアプリ内の案内で確認してください",
-    "conditions": [
-      "アプリ"
-    ],
-    "forms": [
-      "set"
-    ],
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "joshin-store-20261124",
-    "store": "Joshin（店頭・アプリ必須）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "store",
-    "start": "2026-11-24T00:00:00+09:00",
-    "end": "2026-11-26T19:00:00+09:00",
-    "result": "2026-11-27",
-    "requirement": "ジョーシンの店頭で応募する抽選で、ジョーシンアプリが必要（11/24 10時〜11/26 19時）。応募した店舗が受け取りの店舗になる。当選発表は11/27から、購入は11/27〜11/29の予定。対象店舗・受付時間はお店の案内で確認してください",
-    "conditions": [
-      "アプリ",
-      "会員登録"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": null,
-    "verified": false,
-    "result_how": "店頭で発表"
   },
   {
     "id": "joshin-app-20261201-hadou-seeker",
@@ -2060,27 +1795,6 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "biccamera-kanagawa-20261123",
-    "store": "ビックカメラ 各店（藤沢・相模大野駅・新横浜・ラゾーナ川崎）",
-    "products": [
-      "30th CELEBRATION カードセット"
-    ],
-    "method": "store",
-    "start": "2026-11-23T00:00:00+09:00",
-    "end": "2026-11-24T20:00:00+09:00",
-    "result": "2026-11-28T13:00:00+09:00",
-    "requirement": "藤沢店・相模大野駅店・新横浜店・ラゾーナ川崎店の店頭抽選（11/23〜11/24。受付時間は店舗ごとに違う）。ビックカメラSuicaカード会員が対象で、マイナンバーカードが必要。1人1点・1店舗1回。当選発表は11/28 13時から、購入は11/29〜11/30の予定。詳しくはお店の案内で確認してください",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "set"
-    ],
-    "url": null,
-    "verified": false
-  },
-  {
     "id": "pokecen-online-20261201-30th-cardset-kanto",
     "store": "ポケモンセンターオンライン（先着販売）",
     "products": [
@@ -2262,45 +1976,6 @@ window.LOTTERIES = [
       "set"
     ],
     "url": "https://geo-online.co.jp/news/792",
-    "verified": true
-  },
-  {
-    "id": "gameark-takarajima-20261120",
-    "store": "ゲームアーク・宝島 各店（モバイル会員限定）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": "2026-11-20T10:00:00+09:00",
-    "end": "2026-11-24T23:59:00+09:00",
-    "result": "2026-11-25",
-    "requirement": "モバイル会員ページのメニュー「抽選申込み」から応募。当選発表は11/25、購入は11/27〜11/28",
-    "conditions": [
-      "会員登録"
-    ],
-    "forms": [],
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "gangi-20261119",
-    "store": "ガンギ HOBBY SHOP（通販）",
-    "products": [
-      "VSTARユニバース"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-11-25T23:59:00+09:00",
-    "result_how": "締切後、当選者だけにメールで連絡",
-    "requirement": "ガンギ HOBBY SHOPの会員限定。公式X（@MS_GANGI）のフォローと指定ポストのリポストが必要。1人1BOXまで（5,500円＋送料）。結果は当選者にのみメール",
-    "conditions": [
-      "会員登録",
-      "SNS"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "url": "https://www.gangi.co.jp/blog/drawsale-720",
     "verified": true
   },
   {
@@ -3143,8 +2818,8 @@ window.LOTTERIES = [
     ],
     "method": "web",
     "start": "2026-11-26T10:00:00+09:00",
-    "end": "2026-12-03T21:00:00+09:00",
-    "requirement": "野口店（兵庫）・市川鬼高店（千葉）・イオンモール今治新都市店（愛媛）でLivePocketの抽選。9種セット1点（税込10,800円）。市川鬼高店は12/1 22時まで、今治新都市店は12/3 21時までで当選発表は12/4、購入は12/7〜12/9。本人確認は顔写真付きの決められた書類の現物だけで、代理購入はできません。締切・応募方法は店ごとに違うので、各店の告知で確認してください",
+    "end": "2026-12-05T22:00:00+09:00",
+    "requirement": "ふるいち・古本市場の店ごとのLivePocketの抽選。受付中は船橋（12/4 21時まで）・潮芦屋（12/5 21時まで）・熱田（12/5 21:01まで）の9種セット（税込10,800円）と、野口店の1種ずつの抽選（各1,200円・12/5 22時まで）。すでに市川鬼高・今治新都市なども受け付けていました。本人確認は顔写真付きの決められた書類の現物だけで、熱田店はふるいちポイントアプリの会員番号もいります。代理購入はできません。締切・応募方法は店ごとに違うので、各店の告知で確認してください",
     "conditions": [
       "会員登録",
       "本人確認"
@@ -3172,6 +2847,30 @@ window.LOTTERIES = [
         "end": "2026-12-03T21:00:00+09:00",
         "how": "LivePocket",
         "url": "https://livepocket.jp/e/x6dsx"
+      },
+      {
+        "name": "イオンモール船橋店（千葉）",
+        "end": "2026-12-04T21:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/tuew2"
+      },
+      {
+        "name": "潮芦屋店（兵庫）",
+        "end": "2026-12-05T21:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/jxi9p"
+      },
+      {
+        "name": "イオンモール熱田店（愛知）",
+        "end": "2026-12-05T21:01:00+09:00",
+        "how": "LivePocket（アプリの会員番号が必要）",
+        "url": "https://livepocket.jp/e/andrn"
+      },
+      {
+        "name": "野口店（兵庫・2回目）",
+        "end": "2026-12-05T22:00:00+09:00",
+        "how": "LivePocket（9種を1種ずつ、各1,200円）",
+        "url": "https://livepocket.jp/e/g0hj4"
       }
     ],
     "same_page": true
@@ -3275,8 +2974,8 @@ window.LOTTERIES = [
     ],
     "method": "web",
     "start": "2026-11-28T10:00:00+09:00",
-    "end": "2026-12-03T21:00:00+09:00",
-    "requirement": "ふるいち・古本市場の神戸北・川西・新発田・志木・熱田・名古屋大須・今治新都市の7店がLivePocketで1BOXの抽選（1人1回）。締切は店ごとに違い、いちばん遅い今治新都市店は12/3 21時まで。本人確認は顔写真付きの決められた書類の現物が必要で、熱田・名古屋大須はふるいちポイントアプリの会員番号もいります。BOXはシュリンクを外して渡されます。応募方法・条件は各店の告知で確認してください",
+    "end": "2026-12-06T22:00:00+09:00",
+    "requirement": "ふるいち・古本市場の神戸北・川西・新発田・志木・熱田・名古屋大須・今治新都市・野口・東浦・花の街の10店がLivePocketで1BOX（6,000円）の抽選（1人1回）。締切は店ごとに違い、受付中の店は野口店が12/5 22時、東浦店が12/6 21:05、花の街店が12/6 22時まで。本人確認は顔写真付きの決められた書類の現物が必要で、熱田・名古屋大須・東浦はふるいちポイントアプリの会員番号もいります。BOXはシュリンクを外して（東浦店はパックだけで）渡されます。応募方法・条件は各店の告知で確認してください",
     "conditions": [
       "会員登録",
       "本人確認"
@@ -3328,9 +3027,118 @@ window.LOTTERIES = [
         "end": "2026-12-03T21:00:00+09:00",
         "how": "LivePocket",
         "url": "https://livepocket.jp/e/x6dsx"
+      },
+      {
+        "name": "野口店（兵庫）",
+        "end": "2026-12-05T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/a2ii4"
+      },
+      {
+        "name": "イオンモール東浦店（愛知）",
+        "end": "2026-12-06T21:05:00+09:00",
+        "how": "LivePocket（アプリの会員番号が必要）",
+        "url": "https://livepocket.jp/e/f37io"
+      },
+      {
+        "name": "花の街店（岡山）",
+        "end": "2026-12-06T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/8f-az"
       }
     ],
     "same_page": true
+  },
+  {
+    "id": "furuichi-higashiura-20261130-storm-emeralda",
+    "store": "ふるいち イオンモール東浦店",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-11-30T10:00:00+09:00",
+    "end": "2026-12-06T21:05:00+09:00",
+    "requirement": "愛知の店。LivePocketで1BOX分（6,000円）の抽選、1人1回。ふるいちポイントアプリの一般会員・VIP会員の会員番号が必要（ゲスト会員は対象外）。外箱を外してパックだけで渡されます。購入は12/11〜12/14に店頭で、アプリの会員番号と顔写真付きの本人確認書類が必要",
+    "conditions": [
+      "アプリ",
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "pack"
+    ],
+    "url": "https://livepocket.jp/e/147_a",
+    "verified": true,
+    "buy_start": "2026-12-11",
+    "buy_end": "2026-12-14"
+  },
+  {
+    "id": "tsutaya-shinmei-20261127",
+    "store": "TSUTAYA 神明店",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-02T19:33:00+09:00",
+    "end": "2026-12-04T23:59:00+09:00",
+    "result": "2026-12-05",
+    "result_how": "当選者に登録したメールで連絡",
+    "requirement": "福井の店。LivePocketで1BOX（6,000円）の購入券の抽選、1人1回。本名と正しい生年月日で登録します。来店のときは登録済みのVポイントカード（モバイル可）、マイナンバーカード（カードの実物）、当選のQRチケット（印刷・スクショ不可）が必要。BOXはビニールを破いて販売",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/47brg",
+    "verified": true,
+    "buy_start": "2026-12-08",
+    "buy_end": "2026-12-10"
+  },
+  {
+    "id": "tsutaya-nakatsu-20261127",
+    "store": "TSUTAYA 中津店",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-01T15:18:00+09:00",
+    "end": "2026-12-06T23:59:00+09:00",
+    "result": "2026-12-08",
+    "requirement": "大分の店。LivePocketで受け付ける2回目の抽選、1人1回。販売は12/10の朝9時からで、取り置きは12/13まで。店頭での受け取りだけで、顔写真付きの本人確認書類が必要。代理購入はできません",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [],
+    "url": "https://livepocket.jp/e/6543w",
+    "verified": true,
+    "buy_start": "2026-12-10",
+    "buy_end": "2026-12-13"
+  },
+  {
+    "id": "tsutaya-kanuma-20260919-premiumdeck",
+    "store": "TSUTAYA 鹿沼店",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "web",
+    "start": "2026-12-03T09:00:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-08",
+    "requirement": "栃木の店。LivePocketで1点（6,200円）の抽選、1人1回。氏名は本人確認書類どおりに登録します。購入は12/11〜12/13に店頭で、運転免許証・マイナンバーカードなどの本人確認書類を持っていきます。発送はなし",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://livepocket.jp/e/4hrzo",
+    "verified": true,
+    "buy_start": "2026-12-11",
+    "buy_end": "2026-12-13"
   },
   {
     "id": "superkabos-stores-20261212-hadou-seeker",
@@ -3340,11 +3148,10 @@ window.LOTTERIES = [
     ],
     "method": "web",
     "start": "2026-11-30T09:30:00+09:00",
-    "end": "2026-12-06T23:59:00+09:00",
-    "result": "2026-12-09",
-    "result_how": "抽選ページの結果確認で見る（店からの連絡はなし。当選者に電話がくることもある）",
+    "end": "2026-12-09T23:59:00+09:00",
+    "result_how": "抽選ページの結果確認で見る（発表は12/9〜12/11で店ごとに違う）",
     "buy_text": "12/12(土)の再販日から店頭で購入（受け取りの期限は店ごとに違う）",
-    "requirement": "二の宮本店・武生店・敦賀店・三国店の再販分（12/12発売）の抽選で、1BOX 6,000円。その店で買える人だけ応募でき、1つの抽選に1人1口（電話番号の重複は無効）。締切は店ごとに違い、早い店は12/6 22時。名前は本人確認書類と同じにして、受け取りのときに顔写真付きの身分証を持っていきます。応募方法・条件は各店の告知で確認してください",
+    "requirement": "二の宮本店・武生店・敦賀店・三国店・wasse店・鯖江店の再販分（12/12発売）の抽選で、1BOX 6,000円。その店で買える人だけ応募でき、1つの抽選に1人1口（電話番号の重複は無効）。締切は店ごとに違い、早い店は12/6 22時、いちばん遅い鯖江店は12/9まで。名前は本人確認書類と同じにして、受け取りのときに顔写真付きの身分証を持っていきます。応募方法・条件は各店の告知で確認してください",
     "note": "1つの抽選ページで商品を1つだけ選んで応募します",
     "conditions": [
       "本人確認"
@@ -3376,6 +3183,18 @@ window.LOTTERIES = [
         "end": "2026-12-06T23:59:00+09:00",
         "how": "Web（抽選ページ）",
         "url": "https://shoplottery.e-starbox.com/lottery/entry?code=i4rDdO0myN"
+      },
+      {
+        "name": "SuperKaBoS＋ゲオwasse店",
+        "end": "2026-12-06T23:59:00+09:00",
+        "how": "Web（抽選ページ）",
+        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=u4eDyl9NOm"
+      },
+      {
+        "name": "SuperKaBoS＋GEO鯖江店",
+        "end": "2026-12-09T23:59:00+09:00",
+        "how": "Web（抽選ページ・発表12/11）",
+        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=z5dyqUfA9K"
       }
     ]
   },
@@ -3387,11 +3206,10 @@ window.LOTTERIES = [
     ],
     "method": "web",
     "start": "2026-11-30T09:30:00+09:00",
-    "end": "2026-12-06T23:59:00+09:00",
-    "result": "2026-12-09",
-    "result_how": "抽選ページの結果確認で見る（店からの連絡はなし。当選者に電話がくることもある）",
+    "end": "2026-12-09T23:59:00+09:00",
+    "result_how": "抽選ページの結果確認で見る（発表は12/9〜12/11で店ごとに違う）",
     "buy_text": "12/12(土)の再販日から店頭で購入（受け取りの期限は店ごとに違う）",
-    "requirement": "二の宮本店・武生店・敦賀店・三国店の再販分（12/12発売）の抽選で、1BOX 5,400円。その店で買える人だけ応募でき、1つの抽選に1人1口（電話番号の重複は無効）。締切は店ごとに違い、早い店は12/6 22時。名前は本人確認書類と同じにして、受け取りのときに顔写真付きの身分証を持っていきます。応募方法・条件は各店の告知で確認してください",
+    "requirement": "二の宮本店・武生店・敦賀店・三国店・wasse店・鯖江店の再販分（12/12発売）の抽選で、1BOX 5,400円。その店で買える人だけ応募でき、1つの抽選に1人1口（電話番号の重複は無効）。締切は店ごとに違い、早い店は12/6 22時、いちばん遅い鯖江店は12/9まで。名前は本人確認書類と同じにして、受け取りのときに顔写真付きの身分証を持っていきます。応募方法・条件は各店の告知で確認してください",
     "note": "1つの抽選ページで商品を1つだけ選んで応募します",
     "conditions": [
       "本人確認"
@@ -3423,6 +3241,18 @@ window.LOTTERIES = [
         "end": "2026-12-06T23:59:00+09:00",
         "how": "Web（抽選ページ）",
         "url": "https://shoplottery.e-starbox.com/lottery/entry?code=i4rDdO0myN"
+      },
+      {
+        "name": "SuperKaBoS＋ゲオwasse店",
+        "end": "2026-12-06T23:59:00+09:00",
+        "how": "Web（抽選ページ）",
+        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=u4eDyl9NOm"
+      },
+      {
+        "name": "SuperKaBoS＋GEO鯖江店",
+        "end": "2026-12-09T23:59:00+09:00",
+        "how": "Web（抽選ページ・発表12/11）",
+        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=z5dyqUfA9K"
       }
     ]
   },
@@ -3434,11 +3264,10 @@ window.LOTTERIES = [
     ],
     "method": "web",
     "start": "2026-11-30T09:30:00+09:00",
-    "end": "2026-12-06T23:59:00+09:00",
-    "result": "2026-12-09",
-    "result_how": "抽選ページの結果確認で見る（店からの連絡はなし。当選者に電話がくることもある）",
+    "end": "2026-12-09T23:59:00+09:00",
+    "result_how": "抽選ページの結果確認で見る（発表は12/9〜12/11で店ごとに違う）",
     "buy_text": "12/12(土)の再販日から店頭で購入（受け取りの期限は店ごとに違う）",
-    "requirement": "武生店・敦賀店・三国店の再販分（12/12発売）の抽選で、1BOX 5,400円。その店で買える人だけ応募でき、1つの抽選に1人1口（電話番号の重複は無効）。締切は店ごとに違い、早い店は12/6 22時。名前は本人確認書類と同じにして、受け取りのときに顔写真付きの身分証を持っていきます。応募方法・条件は各店の告知で確認してください",
+    "requirement": "武生店・敦賀店・三国店・wasse店・鯖江店の再販分（12/12発売）の抽選で、1BOX 5,400円。その店で買える人だけ応募でき、1つの抽選に1人1口（電話番号の重複は無効）。締切は店ごとに違い、早い店は12/6 22時、いちばん遅い鯖江店は12/9まで。名前は本人確認書類と同じにして、受け取りのときに顔写真付きの身分証を持っていきます。応募方法・条件は各店の告知で確認してください",
     "note": "1つの抽選ページで商品を1つだけ選んで応募します",
     "conditions": [
       "本人確認"
@@ -3464,6 +3293,18 @@ window.LOTTERIES = [
         "end": "2026-12-06T23:59:00+09:00",
         "how": "Web（抽選ページ）",
         "url": "https://shoplottery.e-starbox.com/lottery/entry?code=i4rDdO0myN"
+      },
+      {
+        "name": "SuperKaBoS＋ゲオwasse店",
+        "end": "2026-12-06T23:59:00+09:00",
+        "how": "Web（抽選ページ）",
+        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=u4eDyl9NOm"
+      },
+      {
+        "name": "SuperKaBoS＋GEO鯖江店",
+        "end": "2026-12-09T23:59:00+09:00",
+        "how": "Web（抽選ページ・発表12/11）",
+        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=z5dyqUfA9K"
       }
     ]
   },
@@ -3475,11 +3316,10 @@ window.LOTTERIES = [
     ],
     "method": "web",
     "start": "2026-11-30T09:30:00+09:00",
-    "end": "2026-12-06T23:59:00+09:00",
-    "result": "2026-12-09",
-    "result_how": "抽選ページの結果確認で見る（店からの連絡はなし。当選者に電話がくることもある）",
+    "end": "2026-12-09T23:59:00+09:00",
+    "result_how": "抽選ページの結果確認で見る（発表は12/9〜12/11で店ごとに違う）",
     "buy_text": "12/12(土)の再販日から店頭で購入（受け取りの期限は店ごとに違う）",
-    "requirement": "武生店・敦賀店・三国店の再販分（12/12発売）の抽選で、1BOX 6,000円。その店で買える人だけ応募でき、1つの抽選に1人1口（電話番号の重複は無効）。締切は店ごとに違い、早い店は12/6 22時。名前は本人確認書類と同じにして、受け取りのときに顔写真付きの身分証を持っていきます。応募方法・条件は各店の告知で確認してください",
+    "requirement": "武生店・敦賀店・三国店・wasse店・鯖江店の再販分（12/12発売）の抽選で、1BOX 6,000円。その店で買える人だけ応募でき、1つの抽選に1人1口（電話番号の重複は無効）。締切は店ごとに違い、早い店は12/6 22時、いちばん遅い鯖江店は12/9まで。名前は本人確認書類と同じにして、受け取りのときに顔写真付きの身分証を持っていきます。応募方法・条件は各店の告知で確認してください",
     "note": "1つの抽選ページで商品を1つだけ選んで応募します",
     "conditions": [
       "本人確認"
@@ -3505,6 +3345,18 @@ window.LOTTERIES = [
         "end": "2026-12-06T23:59:00+09:00",
         "how": "Web（抽選ページ）",
         "url": "https://shoplottery.e-starbox.com/lottery/entry?code=i4rDdO0myN"
+      },
+      {
+        "name": "SuperKaBoS＋ゲオwasse店",
+        "end": "2026-12-06T23:59:00+09:00",
+        "how": "Web（抽選ページ）",
+        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=u4eDyl9NOm"
+      },
+      {
+        "name": "SuperKaBoS＋GEO鯖江店",
+        "end": "2026-12-09T23:59:00+09:00",
+        "how": "Web（抽選ページ・発表12/11）",
+        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=z5dyqUfA9K"
       }
     ]
   },
