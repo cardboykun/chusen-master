@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Outfit:wght@600;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=5d414efd">
+<link rel="stylesheet" href="assets/style.css?v=d2b44b8a">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TYYTECGVBV"></script>
 <script>
@@ -73,7 +73,6 @@
 .ev-vs-grid small{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
 .ev-vs-out{margin:10px 0 0;font-weight:800;padding:8px 12px;border-radius:10px}
 .ev-vs-out.buy{background:#e0f2fe;color:#0369a1}.ev-vs-out.open{background:#fce7f3;color:#be185d}
-@media (prefers-color-scheme:dark){.ev-vs-out.buy{background:#0c2a3d;color:#7dd3fc}.ev-vs-out.open{background:#3a1530;color:#f9a8d4}}
 .ev-spark{width:100%;height:60px;display:block;color:var(--accent)}
 .ev-spark-none{font-size:.8rem;color:var(--muted)}
 .ev-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
@@ -85,7 +84,6 @@
 .ev-item dt{color:var(--muted)}
 .ev-item dd{margin:0;text-align:right;font-family:var(--font-num);font-weight:700}
 .ev-item dd.big{font-size:1.3rem;font-weight:800}
-@media (prefers-color-scheme:dark){.ev-plus{color:#7dd3fc}.ev-minus{color:#fda4af}.ev-spark{color:var(--accent)}}
 </style>
 </head>
 <body>
@@ -104,19 +102,19 @@
     <p class="page-lead">1BOX（30パック）を開けたとき、当たりカードがどれくらいの金額になるかの<strong>目安</strong>です。カードショップの買取価格・販売価格と封入率の目安から、毎日計算し直しています。</p>
   </div>
   <section class="ev-sum" aria-label="期待値のまとめ">
-    <div class="ev-stat"><h2>開けて売ったら（買取価格）</h2><p>3,017<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-18,383円</span></div></div>
-    <div class="ev-stat"><h2>欲しいカードを買うなら（販売価格）</h2><p>6,419<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-14,981円</span></div></div>
-    <div class="ev-stat"><h2>BOX相場（シュリンク付き最低価格）</h2><p>21,400<small>円</small></p><div class="sub">定価 5,400円</div></div>
+    <div class="ev-stat"><h2>開けて売ったら（買取価格）</h2><p>3,017<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-18,483円</span></div></div>
+    <div class="ev-stat"><h2>欲しいカードを買うなら（販売価格）</h2><p>6,419<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-15,081円</span></div></div>
+    <div class="ev-stat"><h2>BOX相場（シュリンク付き最低価格）</h2><p>21,500<small>円</small></p><div class="sub">定価 5,400円</div></div>
   </section>
-  <p>BOXのまま持っておくと 21,400円の目安、開けて当たりを売ると平均 3,017円の目安です。開けると平均で <b class='ev-minus'>-18,383円</b> になる計算です。ただし平均なので、当たりが出なければもっと下がり、高いカードが出れば大きく上回ります。</p>
+  <p>BOXのまま持っておくと 21,500円の目安、開けて当たりを売ると平均 3,017円の目安です。開けると平均で <b class='ev-minus'>-18,483円</b> になる計算です。ただし平均なので、当たりが出なければもっと下がり、高いカードが出れば大きく上回ります。</p>
   
 
   <h2 class="ev-sec" id="calc">自分で計算してみる<small>買った値段とBOX数を入れてください。カードを選ぶと「開けるか、買うか」もくらべられます</small></h2>
   <div class="ev-calc" id="ev-calc">
     <div class="ev-form">
-      <label>1BOXの値段（円）<input type="number" id="ev-price" min="0" step="100" value="21400"></label>
+      <label>1BOXの値段（円）<input type="number" id="ev-price" min="0" step="100" value="21500"></label>
       <label>開けるBOX数<input type="number" id="ev-n" min="1" max="100" step="1" value="1"></label>
-      <div class="quick"><button type="button" data-p="5400">定価</button><button type="button" data-p="21400">BOX相場</button></div>
+      <div class="quick"><button type="button" data-p="5400">定価</button><button type="button" data-p="21500">BOX相場</button></div>
     </div>
     <div class="ev-out">
       <div><span>払う金額</span><b id="ev-cost">－</b></div>
@@ -139,17 +137,17 @@
   <h2 class="ev-sec">当たりカード TOP10<small>買取価格の高い順</small></h2>
   <div class="ev-scroll"><table class="ev-table">
     <thead><tr><th>#</th><th>カード</th><th>買取</th><th>販売</th><th>出る目安</th></tr></thead>
-    <tbody><tr><td>1</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のミュウツーex<br><small>125/098</small></td><td>25,100円</td><td>49,860円</td><td>約36BOXに1枚</td></tr><tr><td>2</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のファイヤーex<br><small>124/098</small></td><td>12,610円</td><td>17,120円</td><td>約36BOXに1枚</td></tr><tr><td>3</td><td class="nm"><span class="ev-tag">UR</span>ロケット団のミュウツーex<br><small>130/098</small></td><td>6,690円</td><td>9,980円</td><td>約24BOXに1枚</td></tr><tr><td>4</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のニドキングex<br><small>126/098</small></td><td>7,240円</td><td>10,060円</td><td>約36BOXに1枚</td></tr><tr><td>5</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のクロバットex<br><small>127/098</small></td><td>4,900円</td><td>7,000円</td><td>約36BOXに1枚</td></tr><tr><td>6</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のサカキ<br><small>129/098</small></td><td>2,190円</td><td>3,740円</td><td>約36BOXに1枚</td></tr><tr><td>7</td><td class="nm"><span class="ev-tag">SR</span>ロケット団のラムダ<br><small>122/098</small></td><td>2,500円</td><td>3,630円</td><td>約18BOXに1枚</td></tr><tr><td>8</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のアテナ<br><small>128/098</small></td><td>2,430円</td><td>3,430円</td><td>約36BOXに1枚</td></tr><tr><td>9</td><td class="nm"><span class="ev-tag">UR</span>ロケット団のクロバットex<br><small>131/098</small></td><td>1,600円</td><td>2,920円</td><td>約24BOXに1枚</td></tr><tr><td>10</td><td class="nm"><span class="ev-tag">SR</span>ロケット団のミュウツーex<br><small>114/098</small></td><td>1,250円</td><td>3,140円</td><td>約18BOXに1枚</td></tr></tbody>
+    <tbody><tr><td>1</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のミュウツーex<br><small>125/098</small></td><td>24,320円</td><td>49,190円</td><td>約36BOXに1枚</td></tr><tr><td>2</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のファイヤーex<br><small>124/098</small></td><td>12,050円</td><td>17,080円</td><td>約36BOXに1枚</td></tr><tr><td>3</td><td class="nm"><span class="ev-tag">UR</span>ロケット団のミュウツーex<br><small>130/098</small></td><td>7,160円</td><td>9,730円</td><td>約24BOXに1枚</td></tr><tr><td>4</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のニドキングex<br><small>126/098</small></td><td>7,170円</td><td>9,560円</td><td>約36BOXに1枚</td></tr><tr><td>5</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のクロバットex<br><small>127/098</small></td><td>4,570円</td><td>7,360円</td><td>約36BOXに1枚</td></tr><tr><td>6</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のサカキ<br><small>129/098</small></td><td>2,050円</td><td>3,590円</td><td>約36BOXに1枚</td></tr><tr><td>7</td><td class="nm"><span class="ev-tag">SR</span>ロケット団のラムダ<br><small>122/098</small></td><td>1,950円</td><td>3,040円</td><td>約18BOXに1枚</td></tr><tr><td>8</td><td class="nm"><span class="ev-tag">SAR</span>ロケット団のアテナ<br><small>128/098</small></td><td>2,190円</td><td>2,790円</td><td>約36BOXに1枚</td></tr><tr><td>9</td><td class="nm"><span class="ev-tag">UR</span>ロケット団のクロバットex<br><small>131/098</small></td><td>1,610円</td><td>2,720円</td><td>約24BOXに1枚</td></tr><tr><td>10</td><td class="nm"><span class="ev-tag">SR</span>ロケット団のミュウツーex<br><small>114/098</small></td><td>1,460円</td><td>2,780円</td><td>約18BOXに1枚</td></tr></tbody>
   </table></div>
 
   <h2 class="ev-sec">期待値（買取）の推移<small>直近30回</small></h2>
-  <div class="ev-stat"><svg class="ev-spark" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0,38.7 L37.5,38.7 L75.0,38.7 L112.5,38.7 L150.0,38.7 L187.5,56.0 L225.0,56.0 L262.5,56.0 L300.0,4.0" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
+  <div class="ev-stat"><svg class="ev-spark" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0,38.7 L33.3,38.7 L66.7,38.7 L100.0,38.7 L133.3,38.7 L166.7,56.0 L200.0,56.0 L233.3,56.0 L266.7,4.0 L300.0,4.0" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
 
   <p style="margin-top:20px"><a href="ev.html">← ほかの弾の開封期待値を見る</a>　<a href="prices.html">BOX・シングルの相場を見る</a></p>
-  <aside class="notice"><p><strong>期待値は目安です。</strong>封入率は公式に発表されておらず、開封した結果から見た推定です。価格は大手カードショップの販売価格・買取価格（12/3 18:01時点）を自動で集めたもので、同じ枠の中のカードはどれも同じくらい出やすいものとして計算しています。C・U・R は売ってもほとんど値段がつかないため入れていません。当たりカードの一覧と計算ツールのカードごとの価格は目安として幅を持たせて表示しており、実際の価格とは最大1,000円ほど違うことがあります。BOX相場はシュリンク付きBOX（1個）の最低出品価格です。実際に開けた結果とは大きく違うことがあります。<strong>開封や売買をすすめるものではありません。</strong>購入・売買の前に必ず最新の価格をご確認ください。</p></aside>
+  <aside class="notice"><p><strong>期待値は目安です。</strong>封入率は公式に発表されておらず、開封した結果から見た推定です。価格は大手カードショップの販売価格・買取価格（12/4 18:01時点）を自動で集めたもので、同じ枠の中のカードはどれも同じくらい出やすいものとして計算しています。C・U・R は売ってもほとんど値段がつかないため入れていません。当たりカードの一覧と計算ツールのカードごとの価格は目安として幅を持たせて表示しており、実際の価格とは最大1,000円ほど違うことがあります。BOX相場はシュリンク付きBOX（1個）の最低出品価格です。実際に開けた結果とは大きく違うことがあります。<strong>開封や売買をすすめるものではありません。</strong>購入・売買の前に必ず最新の価格をご確認ください。</p></aside>
 <script>
 (function(){
-var D={"evBuy": 3017, "evSell": 6419, "box": 21400, "msrp": 5400, "groups": [{"l": "UR", "p": 0.125}, {"l": "SAR", "p": 0.167}, {"l": "SR", "p": 0.71}], "cards": [{"n": "ロケット団のミュウツーex（SAR 125/098）", "p": 0.027833333333333335, "b": 25100, "s": 49860}, {"n": "ロケット団のファイヤーex（SAR 124/098）", "p": 0.027833333333333335, "b": 12610, "s": 17120}, {"n": "ロケット団のミュウツーex（UR 130/098）", "p": 0.041666666666666664, "b": 6690, "s": 9980}, {"n": "ロケット団のニドキングex（SAR 126/098）", "p": 0.027833333333333335, "b": 7240, "s": 10060}, {"n": "ロケット団のクロバットex（SAR 127/098）", "p": 0.027833333333333335, "b": 4900, "s": 7000}, {"n": "ロケット団のサカキ（SAR 129/098）", "p": 0.027833333333333335, "b": 2190, "s": 3740}, {"n": "ロケット団のラムダ（SR 122/098）", "p": 0.054615384615384614, "b": 2500, "s": 3630}, {"n": "ロケット団のアテナ（SAR 128/098）", "p": 0.027833333333333335, "b": 2430, "s": 3430}, {"n": "ロケット団のクロバットex（UR 131/098）", "p": 0.041666666666666664, "b": 1600, "s": 2920}, {"n": "ロケット団のミュウツーex（SR 114/098）", "p": 0.054615384615384614, "b": 1250, "s": 3140}, {"n": "ロケット団のニャース（AR 109/098）", "p": 0.25, "b": 810, "s": 1720}, {"n": "ロケット団のファイヤーex（SR 112/098）", "p": 0.054615384615384614, "b": 540, "s": 1490}, {"n": "ロケット団のサカキ（SR 121/098）", "p": 0.054615384615384614, "b": 550, "s": 1270}, {"n": "ジャミングタワー（UR 132/098）", "p": 0.041666666666666664, "b": 420, "s": 790}, {"n": "ロケット団のニドキングex（SR 116/098）", "p": 0.054615384615384614, "b": 360, "s": 810}, {"n": "ロケット団のアポロ（SR 120/098）", "p": 0.054615384615384614, "b": 350, "s": 770}, {"n": "ロケット団のランス（SR 123/098）", "p": 0.054615384615384614, "b": 310, "s": 800}, {"n": "ロケット団のヘルガー（AR 100/098）", "p": 0.25, "b": 260, "s": 720}, {"n": "レジロックex（SR 115/098）", "p": 0.054615384615384614, "b": 240, "s": 520}, {"n": "ロケット団のペルシアンex（SR 118/098）", "p": 0.054615384615384614, "b": 290, "s": 720}, {"n": "ロケット団のアテナ（SR 119/098）", "p": 0.054615384615384614, "b": 240, "s": 730}, {"n": "ロケット団のワナイダー（AR 099/098）", "p": 0.25, "b": 280, "s": 590}, {"n": "ロケット団のソーナンス（AR 103/098）", "p": 0.25, "b": 240, "s": 670}, {"n": "ロケット団のマタドガス（AR 105/098）", "p": 0.25, "b": 260, "s": 520}, {"n": "ガルーラ（AR 110/098）", "p": 0.25, "b": 250, "s": 540}, {"n": "オリーヴァex（SR 111/098）", "p": 0.054615384615384614, "b": 210, "s": 610}, {"n": "ハルクジラex（SR 113/098）", "p": 0.054615384615384614, "b": 240, "s": 460}, {"n": "バシャーモ（AR 101/098）", "p": 0.25, "b": 170, "s": 620}, {"n": "パールル（AR 102/098）", "p": 0.25, "b": 160, "s": 490}, {"n": "ロケット団のイオルブ（AR 104/098）", "p": 0.25, "b": 190, "s": 490}, {"n": "ザマゼンタ（AR 107/098）", "p": 0.25, "b": 170, "s": 510}, {"n": "ロケット団のラッタ（AR 108/098）", "p": 0.25, "b": 160, "s": 490}, {"n": "ロケット団のクロバットex（SR 117/098）", "p": 0.054615384615384614, "b": 160, "s": 530}, {"n": "ロケット団のヤミカラス（AR 106/098）", "p": 0.25, "b": 160, "s": 440}]};
+var D={"evBuy": 3017, "evSell": 6419, "box": 21500, "msrp": 5400, "groups": [{"l": "UR", "p": 0.125}, {"l": "SAR", "p": 0.167}, {"l": "SR", "p": 0.71}], "cards": [{"n": "ロケット団のミュウツーex（SAR 125/098）", "p": 0.027833333333333335, "b": 24320, "s": 49190}, {"n": "ロケット団のファイヤーex（SAR 124/098）", "p": 0.027833333333333335, "b": 12050, "s": 17080}, {"n": "ロケット団のミュウツーex（UR 130/098）", "p": 0.041666666666666664, "b": 7160, "s": 9730}, {"n": "ロケット団のニドキングex（SAR 126/098）", "p": 0.027833333333333335, "b": 7170, "s": 9560}, {"n": "ロケット団のクロバットex（SAR 127/098）", "p": 0.027833333333333335, "b": 4570, "s": 7360}, {"n": "ロケット団のサカキ（SAR 129/098）", "p": 0.027833333333333335, "b": 2050, "s": 3590}, {"n": "ロケット団のラムダ（SR 122/098）", "p": 0.054615384615384614, "b": 1950, "s": 3040}, {"n": "ロケット団のアテナ（SAR 128/098）", "p": 0.027833333333333335, "b": 2190, "s": 2790}, {"n": "ロケット団のクロバットex（UR 131/098）", "p": 0.041666666666666664, "b": 1610, "s": 2720}, {"n": "ロケット団のミュウツーex（SR 114/098）", "p": 0.054615384615384614, "b": 1460, "s": 2780}, {"n": "ロケット団のニャース（AR 109/098）", "p": 0.25, "b": 840, "s": 1610}, {"n": "ロケット団のファイヤーex（SR 112/098）", "p": 0.054615384615384614, "b": 540, "s": 1160}, {"n": "ロケット団のサカキ（SR 121/098）", "p": 0.054615384615384614, "b": 580, "s": 1220}, {"n": "ジャミングタワー（UR 132/098）", "p": 0.041666666666666664, "b": 380, "s": 840}, {"n": "ロケット団のニドキングex（SR 116/098）", "p": 0.054615384615384614, "b": 400, "s": 840}, {"n": "ロケット団のアポロ（SR 120/098）", "p": 0.054615384615384614, "b": 380, "s": 750}, {"n": "ロケット団のランス（SR 123/098）", "p": 0.054615384615384614, "b": 320, "s": 820}, {"n": "ロケット団のヘルガー（AR 100/098）", "p": 0.25, "b": 290, "s": 700}, {"n": "レジロックex（SR 115/098）", "p": 0.054615384615384614, "b": 270, "s": 510}, {"n": "ロケット団のペルシアンex（SR 118/098）", "p": 0.054615384615384614, "b": 230, "s": 770}, {"n": "ロケット団のアテナ（SR 119/098）", "p": 0.054615384615384614, "b": 270, "s": 770}, {"n": "ロケット団のワナイダー（AR 099/098）", "p": 0.25, "b": 240, "s": 530}, {"n": "ロケット団のソーナンス（AR 103/098）", "p": 0.25, "b": 240, "s": 650}, {"n": "ロケット団のマタドガス（AR 105/098）", "p": 0.25, "b": 230, "s": 540}, {"n": "ガルーラ（AR 110/098）", "p": 0.25, "b": 260, "s": 510}, {"n": "オリーヴァex（SR 111/098）", "p": 0.054615384615384614, "b": 240, "s": 610}, {"n": "ハルクジラex（SR 113/098）", "p": 0.054615384615384614, "b": 200, "s": 490}, {"n": "バシャーモ（AR 101/098）", "p": 0.25, "b": 200, "s": 660}, {"n": "パールル（AR 102/098）", "p": 0.25, "b": 190, "s": 440}, {"n": "ロケット団のイオルブ（AR 104/098）", "p": 0.25, "b": 190, "s": 480}, {"n": "ザマゼンタ（AR 107/098）", "p": 0.25, "b": 230, "s": 460}, {"n": "ロケット団のラッタ（AR 108/098）", "p": 0.25, "b": 230, "s": 450}, {"n": "ロケット団のクロバットex（SR 117/098）", "p": 0.054615384615384614, "b": 120, "s": 530}, {"n": "ロケット団のヤミカラス（AR 106/098）", "p": 0.25, "b": 130, "s": 440}]};
 var $=function(i){return document.getElementById(i)};
 var f=function(v){return Math.round(v).toLocaleString("ja-JP")+"円"};
 var pct=function(p){return p>=0.995?"99%以上":p<0.001?"0.1%未満":(p*100).toFixed(p<0.1?1:0)+"%"};

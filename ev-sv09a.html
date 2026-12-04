@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Outfit:wght@600;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=5d414efd">
+<link rel="stylesheet" href="assets/style.css?v=d2b44b8a">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TYYTECGVBV"></script>
 <script>
@@ -73,7 +73,6 @@
 .ev-vs-grid small{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
 .ev-vs-out{margin:10px 0 0;font-weight:800;padding:8px 12px;border-radius:10px}
 .ev-vs-out.buy{background:#e0f2fe;color:#0369a1}.ev-vs-out.open{background:#fce7f3;color:#be185d}
-@media (prefers-color-scheme:dark){.ev-vs-out.buy{background:#0c2a3d;color:#7dd3fc}.ev-vs-out.open{background:#3a1530;color:#f9a8d4}}
 .ev-spark{width:100%;height:60px;display:block;color:var(--accent)}
 .ev-spark-none{font-size:.8rem;color:var(--muted)}
 .ev-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
@@ -85,7 +84,6 @@
 .ev-item dt{color:var(--muted)}
 .ev-item dd{margin:0;text-align:right;font-family:var(--font-num);font-weight:700}
 .ev-item dd.big{font-size:1.3rem;font-weight:800}
-@media (prefers-color-scheme:dark){.ev-plus{color:#7dd3fc}.ev-minus{color:#fda4af}.ev-spark{color:var(--accent)}}
 </style>
 </head>
 <body>
@@ -104,19 +102,19 @@
     <p class="page-lead">1BOX（30パック）を開けたとき、当たりカードがどれくらいの金額になるかの<strong>目安</strong>です。カードショップの買取価格・販売価格と封入率の目安から、毎日計算し直しています。</p>
   </div>
   <section class="ev-sum" aria-label="期待値のまとめ">
-    <div class="ev-stat"><h2>開けて売ったら（買取価格）</h2><p>4,316<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-13,164円</span></div></div>
-    <div class="ev-stat"><h2>欲しいカードを買うなら（販売価格）</h2><p>7,688<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-9,792円</span></div></div>
-    <div class="ev-stat"><h2>BOX相場（シュリンク付き最低価格）</h2><p>17,480<small>円</small></p><div class="sub">定価 5,400円</div></div>
+    <div class="ev-stat"><h2>開けて売ったら（買取価格）</h2><p>4,316<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-12,684円</span></div></div>
+    <div class="ev-stat"><h2>欲しいカードを買うなら（販売価格）</h2><p>7,688<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-9,312円</span></div></div>
+    <div class="ev-stat"><h2>BOX相場（シュリンク付き最低価格）</h2><p>17,000<small>円</small></p><div class="sub">定価 5,400円</div></div>
   </section>
-  <p>BOXのまま持っておくと 17,480円の目安、開けて当たりを売ると平均 4,316円の目安です。開けると平均で <b class='ev-minus'>-13,164円</b> になる計算です。ただし平均なので、当たりが出なければもっと下がり、高いカードが出れば大きく上回ります。</p>
+  <p>BOXのまま持っておくと 17,000円の目安、開けて当たりを売ると平均 4,316円の目安です。開けると平均で <b class='ev-minus'>-12,684円</b> になる計算です。ただし平均なので、当たりが出なければもっと下がり、高いカードが出れば大きく上回ります。</p>
   
 
   <h2 class="ev-sec" id="calc">自分で計算してみる<small>買った値段とBOX数を入れてください。カードを選ぶと「開けるか、買うか」もくらべられます</small></h2>
   <div class="ev-calc" id="ev-calc">
     <div class="ev-form">
-      <label>1BOXの値段（円）<input type="number" id="ev-price" min="0" step="100" value="17480"></label>
+      <label>1BOXの値段（円）<input type="number" id="ev-price" min="0" step="100" value="17000"></label>
       <label>開けるBOX数<input type="number" id="ev-n" min="1" max="100" step="1" value="1"></label>
-      <div class="quick"><button type="button" data-p="5400">定価</button><button type="button" data-p="17480">BOX相場</button></div>
+      <div class="quick"><button type="button" data-p="5400">定価</button><button type="button" data-p="17000">BOX相場</button></div>
     </div>
     <div class="ev-out">
       <div><span>払う金額</span><b id="ev-cost">－</b></div>
@@ -139,17 +137,17 @@
   <h2 class="ev-sec">当たりカード TOP10<small>買取価格の高い順</small></h2>
   <div class="ev-scroll"><table class="ev-table">
     <thead><tr><th>#</th><th>カード</th><th>買取</th><th>販売</th><th>出る目安</th></tr></thead>
-    <tbody><tr><td>1</td><td class="nm"><span class="ev-tag">SAR</span>シロナのガブリアスex<br><small>087/063</small></td><td>28,800円</td><td>38,950円</td><td>約30BOXに1枚</td></tr><tr><td>2</td><td class="nm"><span class="ev-tag">SAR</span>ヒビキのホウオウex<br><small>086/063</small></td><td>21,340円</td><td>29,220円</td><td>約30BOXに1枚</td></tr><tr><td>3</td><td class="nm"><span class="ev-tag">UR</span>シロナのガブリアスex<br><small>091/063</small></td><td>5,980円</td><td>8,180円</td><td>約24BOXに1枚</td></tr><tr><td>4</td><td class="nm"><span class="ev-tag">UR</span>ヒビキのホウオウex<br><small>090/063</small></td><td>3,760円</td><td>5,430円</td><td>約24BOXに1枚</td></tr><tr><td>5</td><td class="nm"><span class="ev-tag">SAR</span>ヒビキの冒険<br><small>089/063</small></td><td>3,400円</td><td>6,000円</td><td>約30BOXに1枚</td></tr><tr><td>6</td><td class="nm"><span class="ev-tag">AR</span>カスミのコダック<br><small>071/063</small></td><td>2,330円</td><td>4,430円</td><td>約4BOXに1枚</td></tr><tr><td>7</td><td class="nm"><span class="ev-tag">AR</span>カスミのラプラス<br><small>072/063</small></td><td>1,140円</td><td>2,670円</td><td>約4BOXに1枚</td></tr><tr><td>8</td><td class="nm"><span class="ev-tag">SAR</span>メガヤンマex<br><small>085/063</small></td><td>1,470円</td><td>1,880円</td><td>約30BOXに1枚</td></tr><tr><td>9</td><td class="nm"><span class="ev-tag">SR</span>ヒビキのホウオウex<br><small>077/063</small></td><td>1,040円</td><td>2,270円</td><td>約13BOXに1枚</td></tr><tr><td>10</td><td class="nm"><span class="ev-tag">AR</span>ヒビキのバクフーン<br><small>070/063</small></td><td>1,030円</td><td>2,460円</td><td>約4BOXに1枚</td></tr></tbody>
+    <tbody><tr><td>1</td><td class="nm"><span class="ev-tag">SAR</span>シロナのガブリアスex<br><small>087/063</small></td><td>28,680円</td><td>39,080円</td><td>約30BOXに1枚</td></tr><tr><td>2</td><td class="nm"><span class="ev-tag">SAR</span>ヒビキのホウオウex<br><small>086/063</small></td><td>21,000円</td><td>29,740円</td><td>約30BOXに1枚</td></tr><tr><td>3</td><td class="nm"><span class="ev-tag">UR</span>シロナのガブリアスex<br><small>091/063</small></td><td>6,060円</td><td>8,100円</td><td>約24BOXに1枚</td></tr><tr><td>4</td><td class="nm"><span class="ev-tag">UR</span>ヒビキのホウオウex<br><small>090/063</small></td><td>3,930円</td><td>5,240円</td><td>約24BOXに1枚</td></tr><tr><td>5</td><td class="nm"><span class="ev-tag">SAR</span>ヒビキの冒険<br><small>089/063</small></td><td>3,140円</td><td>5,640円</td><td>約30BOXに1枚</td></tr><tr><td>6</td><td class="nm"><span class="ev-tag">AR</span>カスミのコダック<br><small>071/063</small></td><td>2,520円</td><td>3,680円</td><td>約4BOXに1枚</td></tr><tr><td>7</td><td class="nm"><span class="ev-tag">AR</span>カスミのラプラス<br><small>072/063</small></td><td>1,680円</td><td>2,850円</td><td>約4BOXに1枚</td></tr><tr><td>8</td><td class="nm"><span class="ev-tag">SAR</span>メガヤンマex<br><small>085/063</small></td><td>940円</td><td>2,280円</td><td>約30BOXに1枚</td></tr><tr><td>9</td><td class="nm"><span class="ev-tag">SR</span>ヒビキのホウオウex<br><small>077/063</small></td><td>1,070円</td><td>1,480円</td><td>約13BOXに1枚</td></tr><tr><td>10</td><td class="nm"><span class="ev-tag">AR</span>ヒビキのバクフーン<br><small>070/063</small></td><td>1,030円</td><td>1,980円</td><td>約4BOXに1枚</td></tr></tbody>
   </table></div>
 
   <h2 class="ev-sec">期待値（買取）の推移<small>直近30回</small></h2>
-  <div class="ev-stat"><svg class="ev-spark" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0,22.7 L37.5,56.0 L75.0,56.0 L112.5,56.0 L150.0,4.0 L187.5,4.0 L225.0,4.0 L262.5,4.0 L300.0,56.0" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
+  <div class="ev-stat"><svg class="ev-spark" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0,22.7 L33.3,56.0 L66.7,56.0 L100.0,56.0 L133.3,4.0 L166.7,4.0 L200.0,4.0 L233.3,4.0 L266.7,56.0 L300.0,56.0" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
 
   <p style="margin-top:20px"><a href="ev.html">← ほかの弾の開封期待値を見る</a>　<a href="prices.html">BOX・シングルの相場を見る</a></p>
-  <aside class="notice"><p><strong>期待値は目安です。</strong>封入率は公式に発表されておらず、開封した結果から見た推定です。価格は大手カードショップの販売価格・買取価格（12/3 18:01時点）を自動で集めたもので、同じ枠の中のカードはどれも同じくらい出やすいものとして計算しています。C・U・R は売ってもほとんど値段がつかないため入れていません。当たりカードの一覧と計算ツールのカードごとの価格は目安として幅を持たせて表示しており、実際の価格とは最大1,000円ほど違うことがあります。BOX相場はシュリンク付きBOX（1個）の最低出品価格です。実際に開けた結果とは大きく違うことがあります。<strong>開封や売買をすすめるものではありません。</strong>購入・売買の前に必ず最新の価格をご確認ください。</p></aside>
+  <aside class="notice"><p><strong>期待値は目安です。</strong>封入率は公式に発表されておらず、開封した結果から見た推定です。価格は大手カードショップの販売価格・買取価格（12/4 18:01時点）を自動で集めたもので、同じ枠の中のカードはどれも同じくらい出やすいものとして計算しています。C・U・R は売ってもほとんど値段がつかないため入れていません。当たりカードの一覧と計算ツールのカードごとの価格は目安として幅を持たせて表示しており、実際の価格とは最大1,000円ほど違うことがあります。BOX相場はシュリンク付きBOX（1個）の最低出品価格です。実際に開けた結果とは大きく違うことがあります。<strong>開封や売買をすすめるものではありません。</strong>購入・売買の前に必ず最新の価格をご確認ください。</p></aside>
 <script>
 (function(){
-var D={"evBuy": 4316, "evSell": 7688, "box": 17480, "msrp": 5400, "groups": [{"l": "UR", "p": 0.125}, {"l": "SAR", "p": 0.167}, {"l": "SR", "p": 0.71}], "cards": [{"n": "シロナのガブリアスex（SAR 087/063）", "p": 0.0334, "b": 28800, "s": 38950}, {"n": "ヒビキのホウオウex（SAR 086/063）", "p": 0.0334, "b": 21340, "s": 29220}, {"n": "シロナのガブリアスex（UR 091/063）", "p": 0.041666666666666664, "b": 5980, "s": 8180}, {"n": "ヒビキのホウオウex（UR 090/063）", "p": 0.041666666666666664, "b": 3760, "s": 5430}, {"n": "ヒビキの冒険（SAR 089/063）", "p": 0.0334, "b": 3400, "s": 6000}, {"n": "カスミのコダック（AR 071/063）", "p": 0.25, "b": 2330, "s": 4430}, {"n": "カスミのラプラス（AR 072/063）", "p": 0.25, "b": 1140, "s": 2670}, {"n": "メガヤンマex（SAR 085/063）", "p": 0.0334, "b": 1470, "s": 1880}, {"n": "ヒビキのホウオウex（SR 077/063）", "p": 0.07888888888888888, "b": 1040, "s": 2270}, {"n": "ヒビキのバクフーン（AR 070/063）", "p": 0.25, "b": 1030, "s": 2460}, {"n": "ハッコウシティ（UR 092/063）", "p": 0.041666666666666664, "b": 890, "s": 1350}, {"n": "ペパーのマフィティフex（SAR 088/063）", "p": 0.0334, "b": 650, "s": 1770}, {"n": "シロナのガブリアスex（SR 080/063）", "p": 0.07888888888888888, "b": 610, "s": 1310}, {"n": "シロナのロズレイド（AR 065/063）", "p": 0.25, "b": 560, "s": 1490}, {"n": "MCの盛り上げ（SR 082/063）", "p": 0.07888888888888888, "b": 440, "s": 860}, {"n": "ヒビキの冒険（SR 084/063）", "p": 0.07888888888888888, "b": 380, "s": 830}, {"n": "シェイミ（AR 066/063）", "p": 0.25, "b": 360, "s": 870}, {"n": "ジャッジマン（SR 083/063）", "p": 0.07888888888888888, "b": 220, "s": 570}, {"n": "メガヤンマex（SR 076/063）", "p": 0.07888888888888888, "b": 230, "s": 470}, {"n": "ヘイラッシャex（SR 078/063）", "p": 0.07888888888888888, "b": 170, "s": 430}, {"n": "エレキブルex（SR 079/063）", "p": 0.07888888888888888, "b": 220, "s": 440}, {"n": "ペパーのマフィティフex（SR 081/063）", "p": 0.07888888888888888, "b": 180, "s": 440}, {"n": "ヤンヤンマ（AR 064/063）", "p": 0.25, "b": 230, "s": 490}, {"n": "イワパレス（AR 067/063）", "p": 0.25, "b": 190, "s": 460}, {"n": "カミツオロチ（AR 068/063）", "p": 0.25, "b": 170, "s": 470}, {"n": "ギャロップ（AR 069/063）", "p": 0.25, "b": 160, "s": 550}, {"n": "ラクライ（AR 073/063）", "p": 0.25, "b": 210, "s": 430}, {"n": "ロトム（AR 074/063）", "p": 0.25, "b": 170, "s": 440}, {"n": "ペパーのヨクバリス（AR 075/063）", "p": 0.25, "b": 190, "s": 460}]};
+var D={"evBuy": 4316, "evSell": 7688, "box": 17000, "msrp": 5400, "groups": [{"l": "UR", "p": 0.125}, {"l": "SAR", "p": 0.167}, {"l": "SR", "p": 0.71}], "cards": [{"n": "シロナのガブリアスex（SAR 087/063）", "p": 0.0334, "b": 28680, "s": 39080}, {"n": "ヒビキのホウオウex（SAR 086/063）", "p": 0.0334, "b": 21000, "s": 29740}, {"n": "シロナのガブリアスex（UR 091/063）", "p": 0.041666666666666664, "b": 6060, "s": 8100}, {"n": "ヒビキのホウオウex（UR 090/063）", "p": 0.041666666666666664, "b": 3930, "s": 5240}, {"n": "ヒビキの冒険（SAR 089/063）", "p": 0.0334, "b": 3140, "s": 5640}, {"n": "カスミのコダック（AR 071/063）", "p": 0.25, "b": 2520, "s": 3680}, {"n": "カスミのラプラス（AR 072/063）", "p": 0.25, "b": 1680, "s": 2850}, {"n": "メガヤンマex（SAR 085/063）", "p": 0.0334, "b": 940, "s": 2280}, {"n": "ヒビキのホウオウex（SR 077/063）", "p": 0.07888888888888888, "b": 1070, "s": 1480}, {"n": "ヒビキのバクフーン（AR 070/063）", "p": 0.25, "b": 1030, "s": 1980}, {"n": "ハッコウシティ（UR 092/063）", "p": 0.041666666666666664, "b": 850, "s": 1070}, {"n": "ペパーのマフィティフex（SAR 088/063）", "p": 0.0334, "b": 680, "s": 1830}, {"n": "シロナのガブリアスex（SR 080/063）", "p": 0.07888888888888888, "b": 670, "s": 1530}, {"n": "シロナのロズレイド（AR 065/063）", "p": 0.25, "b": 520, "s": 810}, {"n": "MCの盛り上げ（SR 082/063）", "p": 0.07888888888888888, "b": 360, "s": 790}, {"n": "ヒビキの冒険（SR 084/063）", "p": 0.07888888888888888, "b": 430, "s": 810}, {"n": "シェイミ（AR 066/063）", "p": 0.25, "b": 360, "s": 850}, {"n": "ジャッジマン（SR 083/063）", "p": 0.07888888888888888, "b": 250, "s": 520}, {"n": "メガヤンマex（SR 076/063）", "p": 0.07888888888888888, "b": 180, "s": 460}, {"n": "ヘイラッシャex（SR 078/063）", "p": 0.07888888888888888, "b": 230, "s": 460}, {"n": "エレキブルex（SR 079/063）", "p": 0.07888888888888888, "b": 160, "s": 480}, {"n": "ペパーのマフィティフex（SR 081/063）", "p": 0.07888888888888888, "b": 160, "s": 500}, {"n": "ヤンヤンマ（AR 064/063）", "p": 0.25, "b": 240, "s": 460}, {"n": "イワパレス（AR 067/063）", "p": 0.25, "b": 200, "s": 500}, {"n": "カミツオロチ（AR 068/063）", "p": 0.25, "b": 230, "s": 510}, {"n": "ギャロップ（AR 069/063）", "p": 0.25, "b": 180, "s": 560}, {"n": "ラクライ（AR 073/063）", "p": 0.25, "b": 180, "s": 480}, {"n": "ロトム（AR 074/063）", "p": 0.25, "b": 180, "s": 490}, {"n": "ペパーのヨクバリス（AR 075/063）", "p": 0.25, "b": 110, "s": 500}]};
 var $=function(i){return document.getElementById(i)};
 var f=function(v){return Math.round(v).toLocaleString("ja-JP")+"円"};
 var pct=function(p){return p>=0.995?"99%以上":p<0.001?"0.1%未満":(p*100).toFixed(p<0.1?1:0)+"%"};

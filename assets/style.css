@@ -17,13 +17,6 @@
   --font-head:"M PLUS Rounded 1c",system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;
   --font-num:"Outfit",system-ui,sans-serif;
 }
-@media (prefers-color-scheme: dark){
-  :root{
-    --bg:#121216; --surface:#1c1c22; --surface-2:#23232a; --text:#f2f0ee; --muted:#a8a5ad; --line:#33333b;
-    --accent:#ff6b70; --accent-soft:#3a1a1c; --cta:#e8343b; --on-cta:#fff; --hot:#ff6b70; --ok:#4fd393; --ok-soft:#12301f; --warn:#f2b84b; --warn-soft:#382a10; --chip:#26262d;
-    --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -14px rgba(0,0,0,.7);
-  }
-}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;-webkit-font-smoothing:antialiased}
@@ -628,7 +621,7 @@ a.badge.market:hover{text-decoration:underline}
    ブランド色（赤・黒・黄）は「目印」にだけ使い、面は白とごく薄い灰色。
    ===================================================================== */
 :root{
-  color-scheme:light;
+  color-scheme:only light; /* 2026-12-04 持ち主の希望でダークモード非対応。only はスマホのブラウザが勝手に暗くするのも止める */
   --bg:#f6f6f8; --surface:#ffffff; --surface-2:#f9f9fa; --text:#232329; --muted:#5f5e68; --line:#e2e2e6; --line-2:#c9c9d0;
   --navy:#232329; --navy-2:#34343d; --brand:#d42a31; --brand-2:#e8343b;
   --accent:#b81f27; --accent-soft:#fdeeee;
@@ -639,25 +632,10 @@ a.badge.market:hover{text-decoration:underline}
   --shadow:0 1px 2px rgba(20,20,30,.05),0 4px 14px -6px rgba(20,20,30,.10);
   --shadow-lift:0 2px 4px rgba(20,20,30,.06),0 14px 30px -12px rgba(20,20,30,.22);
   --ease:cubic-bezier(.2,.7,.2,1);
-  /* 白で決め打ちしていた色（暗い画面で切りかえるため変数にした） */
+  /* 白で決め打ちしていた色（前はダークモードで切りかえるため変数にした。2026-12-04 からダークモード非対応） */
   --head-bg:rgba(255,255,255,.88); --red-line:#f1cdcf; --gold-line:#f0d78a; --gold-ink:#6b4a00;
   --go-hover:#fbdcdd; --upcoming-bar:#d9a300; --on-text:#fff; --sel-bg:var(--navy); --cal-has-line:#f1b9bc;
   --fab-shadow:0 8px 22px -8px rgba(20,20,30,.35);
-}
-/* ダークモード：見る人の端末の設定にあわせる（2026-12-03 持ち主の希望）。
-   白ベースと同じ組み立てで、面を暗い灰色、目印の赤・黄を明るめにする */
-@media (prefers-color-scheme: dark){
-  :root{
-    color-scheme:dark;
-    --bg:#121216; --surface:#1c1c22; --surface-2:#23232a; --text:#f2f0ee; --muted:#aeabb4; --line:#33333b; --line-2:#4a4a55;
-    --accent:#ff7a7f; --accent-soft:#3a1a1c; --cta:#e0333a; --on-cta:#fff; --hot:#ff6b70;
-    --gold-soft:#2f2711; --ok:#4fd393; --ok-soft:#12301f; --warn:#f2b84b; --warn-soft:#382a10; --chip:#2a2a31;
-    --shadow:0 1px 2px rgba(0,0,0,.45),0 6px 18px -8px rgba(0,0,0,.6);
-    --shadow-lift:0 2px 4px rgba(0,0,0,.5),0 16px 32px -12px rgba(0,0,0,.75);
-    --head-bg:rgba(24,24,30,.88); --red-line:#5a2427; --gold-line:#5c4a18; --gold-ink:#f2c94c;
-    --go-hover:#4a2023; --upcoming-bar:#e0b23a; --on-text:#121216; --sel-bg:var(--brand); --cal-has-line:#7a2e32;
-    --fab-shadow:0 8px 22px -8px rgba(0,0,0,.8);
-  }
 }
 body{background:var(--bg);letter-spacing:.01em}
 .prose{line-height:1.85}
@@ -860,7 +838,7 @@ body{background:var(--bg);letter-spacing:.01em}
 @media (hover:hover){.cal-grid .day.has:hover{transform:translateY(-2px);box-shadow:var(--shadow)}}
 .cal-grid .day.sel,.cal-grid .day.has.sel{background:var(--sel-bg);color:#fff;border:2px solid var(--sel-bg)}
 .cal-grid .day.sel .n{color:#fff}
-@media (prefers-color-scheme: light){.cal-grid .day.sel .n{color:var(--gold)}}
+.cal-grid .day.sel .n{color:var(--gold)}
 .cal-grid .day.today:not(.sel){outline:2px solid var(--brand);outline-offset:-1px}
 
 /* ヘッダーのロゴ（2026-12-03 持ち主の希望。2026-12-04 から白の背景に黒い稲妻）：★の文字を隠して、持ち主が渡した稲妻の画像を丸く出す。

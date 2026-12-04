@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Outfit:wght@600;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=5d414efd">
+<link rel="stylesheet" href="assets/style.css?v=d2b44b8a">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TYYTECGVBV"></script>
 <script>
@@ -73,7 +73,6 @@
 .ev-vs-grid small{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
 .ev-vs-out{margin:10px 0 0;font-weight:800;padding:8px 12px;border-radius:10px}
 .ev-vs-out.buy{background:#e0f2fe;color:#0369a1}.ev-vs-out.open{background:#fce7f3;color:#be185d}
-@media (prefers-color-scheme:dark){.ev-vs-out.buy{background:#0c2a3d;color:#7dd3fc}.ev-vs-out.open{background:#3a1530;color:#f9a8d4}}
 .ev-spark{width:100%;height:60px;display:block;color:var(--accent)}
 .ev-spark-none{font-size:.8rem;color:var(--muted)}
 .ev-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
@@ -85,7 +84,6 @@
 .ev-item dt{color:var(--muted)}
 .ev-item dd{margin:0;text-align:right;font-family:var(--font-num);font-weight:700}
 .ev-item dd.big{font-size:1.3rem;font-weight:800}
-@media (prefers-color-scheme:dark){.ev-plus{color:#7dd3fc}.ev-minus{color:#fda4af}.ev-spark{color:var(--accent)}}
 </style>
 </head>
 <body>
@@ -104,19 +102,19 @@
     <p class="page-lead">1BOX（30パック）を開けたとき、当たりカードがどれくらいの金額になるかの<strong>目安</strong>です。カードショップの買取価格・販売価格と封入率の目安から、毎日計算し直しています。</p>
   </div>
   <section class="ev-sum" aria-label="期待値のまとめ">
-    <div class="ev-stat"><h2>開けて売ったら（買取価格）</h2><p>2,276<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-4,413円</span></div></div>
-    <div class="ev-stat"><h2>欲しいカードを買うなら（販売価格）</h2><p>4,784<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-1,905円</span></div></div>
-    <div class="ev-stat"><h2>BOX相場（シュリンク付き最低価格）</h2><p>6,689<small>円</small></p><div class="sub">定価 6,000円</div></div>
+    <div class="ev-stat"><h2>開けて売ったら（買取価格）</h2><p>2,348<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-4,651円</span></div></div>
+    <div class="ev-stat"><h2>欲しいカードを買うなら（販売価格）</h2><p>4,937<small>円</small></p><div class="sub">BOX相場との差 <span class="ev-minus">-2,062円</span></div></div>
+    <div class="ev-stat"><h2>BOX相場（シュリンク付き最低価格）</h2><p>6,999<small>円</small></p><div class="sub">定価 6,000円</div></div>
   </section>
-  <p>BOXのまま持っておくと 6,689円の目安、開けて当たりを売ると平均 2,276円の目安です。開けると平均で <b class='ev-minus'>-4,413円</b> になる計算です。ただし平均なので、当たりが出なければもっと下がり、高いカードが出れば大きく上回ります。</p>
-  <p class="notice">めったに出ない <b>MUR</b> を除くと、開けて売ったときの期待値は <b>1,562円</b> です（ほとんどのBOXはこちらに近い結果になります）。</p>
+  <p>BOXのまま持っておくと 6,999円の目安、開けて当たりを売ると平均 2,348円の目安です。開けると平均で <b class='ev-minus'>-4,651円</b> になる計算です。ただし平均なので、当たりが出なければもっと下がり、高いカードが出れば大きく上回ります。</p>
+  <p class="notice">めったに出ない <b>MUR</b> を除くと、開けて売ったときの期待値は <b>1,634円</b> です（ほとんどのBOXはこちらに近い結果になります）。</p>
 
   <h2 class="ev-sec" id="calc">自分で計算してみる<small>買った値段とBOX数を入れてください。カードを選ぶと「開けるか、買うか」もくらべられます</small></h2>
   <div class="ev-calc" id="ev-calc">
     <div class="ev-form">
-      <label>1BOXの値段（円）<input type="number" id="ev-price" min="0" step="100" value="6689"></label>
+      <label>1BOXの値段（円）<input type="number" id="ev-price" min="0" step="100" value="6999"></label>
       <label>開けるBOX数<input type="number" id="ev-n" min="1" max="100" step="1" value="1"></label>
-      <div class="quick"><button type="button" data-p="6000">定価</button><button type="button" data-p="6689">BOX相場</button></div>
+      <div class="quick"><button type="button" data-p="6000">定価</button><button type="button" data-p="6999">BOX相場</button></div>
     </div>
     <div class="ev-out">
       <div><span>払う金額</span><b id="ev-cost">－</b></div>
@@ -132,24 +130,24 @@
   <h2 class="ev-sec">期待値の内訳<small>1BOXあたり</small></h2>
   <div class="ev-scroll"><table class="ev-table">
     <thead><tr><th>枠</th><th>出る目安</th><th>種類</th><th>平均買取</th><th>平均販売</th><th>期待値（買取）</th><th>期待値（販売）</th></tr></thead>
-    <tbody><tr><td><span class="ev-tag">MUR</span></td><td>約59BOXに1枚</td><td>1種</td><td>42,000円</td><td>59,800円</td><td><b>714円</b></td><td>1,017円</td></tr><tr><td><span class="ev-tag">SAR</span></td><td>約5BOXに1枚</td><td>6種</td><td>3,317円</td><td>5,450円</td><td><b>663円</b></td><td>1,090円</td></tr><tr><td><span class="ev-tag">SR</span></td><td>約1BOXに1枚</td><td>17種</td><td>255円</td><td>638円</td><td><b>199円</b></td><td>497円</td></tr><tr><td><span class="ev-tag">AR</span></td><td>1BOXに約3枚</td><td>12種</td><td>154円</td><td>453円</td><td><b>462円</b></td><td>1,360円</td></tr><tr><td><span class="ev-tag">RR</span></td><td>1BOXに約4枚</td><td>8種</td><td>59円</td><td>205円</td><td><b>238円</b></td><td>820円</td></tr></tbody>
-    <tfoot><tr><td>合計</td><td></td><td></td><td></td><td></td><td>2,276円</td><td>4,784円</td></tr></tfoot>
+    <tbody><tr><td><span class="ev-tag">MUR</span></td><td>約59BOXに1枚</td><td>1種</td><td>42,000円</td><td>59,800円</td><td><b>714円</b></td><td>1,017円</td></tr><tr><td><span class="ev-tag">SAR</span></td><td>約5BOXに1枚</td><td>6種</td><td>3,317円</td><td>5,450円</td><td><b>663円</b></td><td>1,090円</td></tr><tr><td><span class="ev-tag">SR</span></td><td>約1BOXに1枚</td><td>17種</td><td>248円</td><td>648円</td><td><b>194円</b></td><td>506円</td></tr><tr><td><span class="ev-tag">AR</span></td><td>1BOXに約3枚</td><td>12種</td><td>179円</td><td>495円</td><td><b>538円</b></td><td>1,485円</td></tr><tr><td><span class="ev-tag">RR</span></td><td>1BOXに約4枚</td><td>8種</td><td>60円</td><td>210円</td><td><b>240円</b></td><td>840円</td></tr></tbody>
+    <tfoot><tr><td>合計</td><td></td><td></td><td></td><td></td><td>2,348円</td><td>4,937円</td></tr></tfoot>
   </table></div>
 
   <h2 class="ev-sec">当たりカード TOP10<small>買取価格の高い順</small></h2>
   <div class="ev-scroll"><table class="ev-table">
     <thead><tr><th>#</th><th>カード</th><th>買取</th><th>販売</th><th>出る目安</th></tr></thead>
-    <tbody><tr><td>1</td><td class="nm"><span class="ev-tag">MUR</span>メガルカリオZex<br><small>114/078</small></td><td>42,360円</td><td>58,910円</td><td>約59BOXに1枚</td></tr><tr><td>2</td><td class="nm"><span class="ev-tag">SAR</span>メガルカリオZex<br><small>110/078</small></td><td>8,910円</td><td>12,360円</td><td>約30BOXに1枚</td></tr><tr><td>3</td><td class="nm"><span class="ev-tag">SAR</span>メガガブリアスZex<br><small>111/078</small></td><td>3,260円</td><td>5,760円</td><td>約30BOXに1枚</td></tr><tr><td>4</td><td class="nm"><span class="ev-tag">SAR</span>メガアブソルZex<br><small>108/078</small></td><td>3,250円</td><td>5,800円</td><td>約30BOXに1枚</td></tr><tr><td>5</td><td class="nm"><span class="ev-tag">SAR</span>コルニの本気<br><small>112/078</small></td><td>1,990円</td><td>3,940円</td><td>約30BOXに1枚</td></tr><tr><td>6</td><td class="nm"><span class="ev-tag">SAR</span>マキシの熱血<br><small>113/078</small></td><td>1,620円</td><td>2,160円</td><td>約30BOXに1枚</td></tr><tr><td>7</td><td class="nm"><span class="ev-tag">SR</span>メガルカリオZex<br><small>096/078</small></td><td>1,030円</td><td>2,480円</td><td>約22BOXに1枚</td></tr><tr><td>8</td><td class="nm"><span class="ev-tag">SAR</span>シンボラーex<br><small>109/078</small></td><td>770円</td><td>1,740円</td><td>約30BOXに1枚</td></tr><tr><td>9</td><td class="nm"><span class="ev-tag">SR</span>コルニの本気<br><small>101/078</small></td><td>690円</td><td>1,780円</td><td>約22BOXに1枚</td></tr><tr><td>10</td><td class="nm"><span class="ev-tag">AR</span>カメックス<br><small>081/078</small></td><td>660円</td><td>1,060円</td><td>約4BOXに1枚</td></tr></tbody>
+    <tbody><tr><td>1</td><td class="nm"><span class="ev-tag">MUR</span>メガルカリオZex<br><small>114/078</small></td><td>41,500円</td><td>60,170円</td><td>約59BOXに1枚</td></tr><tr><td>2</td><td class="nm"><span class="ev-tag">SAR</span>メガルカリオZex<br><small>110/078</small></td><td>8,550円</td><td>13,250円</td><td>約30BOXに1枚</td></tr><tr><td>3</td><td class="nm"><span class="ev-tag">SAR</span>メガガブリアスZex<br><small>111/078</small></td><td>3,010円</td><td>6,340円</td><td>約30BOXに1枚</td></tr><tr><td>4</td><td class="nm"><span class="ev-tag">SAR</span>メガアブソルZex<br><small>108/078</small></td><td>2,480円</td><td>6,100円</td><td>約30BOXに1枚</td></tr><tr><td>5</td><td class="nm"><span class="ev-tag">SAR</span>コルニの本気<br><small>112/078</small></td><td>2,220円</td><td>4,030円</td><td>約30BOXに1枚</td></tr><tr><td>6</td><td class="nm"><span class="ev-tag">SAR</span>マキシの熱血<br><small>113/078</small></td><td>1,680円</td><td>2,140円</td><td>約30BOXに1枚</td></tr><tr><td>7</td><td class="nm"><span class="ev-tag">SR</span>メガルカリオZex<br><small>096/078</small></td><td>800円</td><td>2,250円</td><td>約22BOXに1枚</td></tr><tr><td>8</td><td class="nm"><span class="ev-tag">AR</span>カメックス<br><small>081/078</small></td><td>830円</td><td>1,790円</td><td>約4BOXに1枚</td></tr><tr><td>9</td><td class="nm"><span class="ev-tag">SAR</span>シンボラーex<br><small>109/078</small></td><td>770円</td><td>1,310円</td><td>約30BOXに1枚</td></tr><tr><td>10</td><td class="nm"><span class="ev-tag">SR</span>メガアブソルZex<br><small>093/078</small></td><td>640円</td><td>1,170円</td><td>約22BOXに1枚</td></tr></tbody>
   </table></div>
 
   <h2 class="ev-sec">期待値（買取）の推移<small>直近30回</small></h2>
-  <div class="ev-stat"><svg class="ev-spark" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path d="M75.0,56.0 L112.5,41.6 L150.0,42.1 L187.5,19.8 L225.0,19.0 L262.5,9.9 L300.0,4.0" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
+  <div class="ev-stat"><svg class="ev-spark" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path d="M66.7,56.0 L100.0,43.5 L133.3,43.9 L166.7,24.4 L200.0,23.8 L233.3,15.9 L266.7,10.7 L300.0,4.0" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
 
   <p style="margin-top:20px"><a href="ev.html">← ほかの弾の開封期待値を見る</a>　<a href="prices.html">BOX・シングルの相場を見る</a>　<a href="cards-m07.html">ハドウシーカーの収録カード一覧（画像と相場）</a></p>
-  <aside class="notice"><p><strong>期待値は目安です。</strong>封入率は公式に発表されておらず、開封した結果から見た推定です。価格は大手カードショップの販売価格・買取価格（12/3 18:01時点）を自動で集めたもので、同じ枠の中のカードはどれも同じくらい出やすいものとして計算しています。C・U・R は売ってもほとんど値段がつかないため入れていません。当たりカードの一覧と計算ツールのカードごとの価格は目安として幅を持たせて表示しており、実際の価格とは最大1,000円ほど違うことがあります。BOX相場はシュリンク付きBOX（1個）の最低出品価格です。実際に開けた結果とは大きく違うことがあります。<strong>開封や売買をすすめるものではありません。</strong>購入・売買の前に必ず最新の価格をご確認ください。</p></aside>
+  <aside class="notice"><p><strong>期待値は目安です。</strong>封入率は公式に発表されておらず、開封した結果から見た推定です。価格は大手カードショップの販売価格・買取価格（12/4 18:01時点）を自動で集めたもので、同じ枠の中のカードはどれも同じくらい出やすいものとして計算しています。C・U・R は売ってもほとんど値段がつかないため入れていません。当たりカードの一覧と計算ツールのカードごとの価格は目安として幅を持たせて表示しており、実際の価格とは最大1,000円ほど違うことがあります。BOX相場はシュリンク付きBOX（1個）の最低出品価格です。実際に開けた結果とは大きく違うことがあります。<strong>開封や売買をすすめるものではありません。</strong>購入・売買の前に必ず最新の価格をご確認ください。</p></aside>
 <script>
 (function(){
-var D={"evBuy": 2276, "evSell": 4784, "box": 6689, "msrp": 6000, "groups": [{"l": "MUR", "p": 0.017}, {"l": "SAR", "p": 0.2}, {"l": "SR", "p": 0.78}], "cards": [{"n": "メガルカリオZex（MUR 114/078）", "p": 0.017, "b": 42360, "s": 58910}, {"n": "メガルカリオZex（SAR 110/078）", "p": 0.03333333333333333, "b": 8910, "s": 12360}, {"n": "メガガブリアスZex（SAR 111/078）", "p": 0.03333333333333333, "b": 3260, "s": 5760}, {"n": "メガアブソルZex（SAR 108/078）", "p": 0.03333333333333333, "b": 3250, "s": 5800}, {"n": "コルニの本気（SAR 112/078）", "p": 0.03333333333333333, "b": 1990, "s": 3940}, {"n": "マキシの熱血（SAR 113/078）", "p": 0.03333333333333333, "b": 1620, "s": 2160}, {"n": "メガルカリオZex（SR 096/078）", "p": 0.04588235294117647, "b": 1030, "s": 2480}, {"n": "シンボラーex（SAR 109/078）", "p": 0.03333333333333333, "b": 770, "s": 1740}, {"n": "コルニの本気（SR 101/078）", "p": 0.04588235294117647, "b": 690, "s": 1780}, {"n": "カメックス（AR 081/078）", "p": 0.25, "b": 660, "s": 1060}, {"n": "メガアブソルZex（SR 093/078）", "p": 0.04588235294117647, "b": 560, "s": 1020}, {"n": "テレパス超エネルギー（SR 105/078）", "p": 0.04588235294117647, "b": 520, "s": 1200}, {"n": "メガガブリアスZex（SR 098/078）", "p": 0.04588235294117647, "b": 420, "s": 800}, {"n": "キュウコン（AR 080/078）", "p": 0.25, "b": 270, "s": 770}, {"n": "ジュカインex（SR 091/078）", "p": 0.04588235294117647, "b": 240, "s": 490}, {"n": "フローゼルex（SR 092/078）", "p": 0.04588235294117647, "b": 180, "s": 450}, {"n": "シンボラーex（SR 094/078）", "p": 0.04588235294117647, "b": 160, "s": 510}, {"n": "ポケギア3.0（SR 099/078）", "p": 0.04588235294117647, "b": 230, "s": 550}, {"n": "ペルシアン（AR 089/078）", "p": 0.25, "b": 210, "s": 480}, {"n": "メガキラフロルex（SR 095/078）", "p": 0.04588235294117647, "b": 180, "s": 490}, {"n": "トゲデマルex（SR 097/078）", "p": 0.04588235294117647, "b": 160, "s": 510}, {"n": "マキシの熱血（SR 102/078）", "p": 0.04588235294117647, "b": 110, "s": 490}, {"n": "レポーター（SR 103/078）", "p": 0.04588235294117647, "b": 180, "s": 450}, {"n": "マダツボミ（AR 079/078）", "p": 0.25, "b": 190, "s": 370}, {"n": "ブイゼル（AR 082/078）", "p": 0.25, "b": 170, "s": 410}, {"n": "ヤレユータン（AR 083/078）", "p": 0.25, "b": 190, "s": 340}, {"n": "ブリムオン（AR 084/078）", "p": 0.25, "b": 150, "s": 370}, {"n": "リオル（AR 085/078）", "p": 0.25, "b": 190, "s": 580}, {"n": "ルチャブル（AR 086/078）", "p": 0.25, "b": 190, "s": 350}, {"n": "タイレーツ（AR 087/078）", "p": 0.25, "b": 110, "s": 370}, {"n": "レジギガス（AR 090/078）", "p": 0.25, "b": 170, "s": 360}, {"n": "キラーメ（AR 088/078）", "p": 0.25, "b": 90, "s": 350}]};
+var D={"evBuy": 2348, "evSell": 4937, "box": 6999, "msrp": 6000, "groups": [{"l": "MUR", "p": 0.017}, {"l": "SAR", "p": 0.2}, {"l": "SR", "p": 0.78}], "cards": [{"n": "メガルカリオZex（MUR 114/078）", "p": 0.017, "b": 41500, "s": 60170}, {"n": "メガルカリオZex（SAR 110/078）", "p": 0.03333333333333333, "b": 8550, "s": 13250}, {"n": "メガガブリアスZex（SAR 111/078）", "p": 0.03333333333333333, "b": 3010, "s": 6340}, {"n": "メガアブソルZex（SAR 108/078）", "p": 0.03333333333333333, "b": 2480, "s": 6100}, {"n": "コルニの本気（SAR 112/078）", "p": 0.03333333333333333, "b": 2220, "s": 4030}, {"n": "マキシの熱血（SAR 113/078）", "p": 0.03333333333333333, "b": 1680, "s": 2140}, {"n": "メガルカリオZex（SR 096/078）", "p": 0.04588235294117647, "b": 800, "s": 2250}, {"n": "カメックス（AR 081/078）", "p": 0.25, "b": 830, "s": 1790}, {"n": "シンボラーex（SAR 109/078）", "p": 0.03333333333333333, "b": 770, "s": 1310}, {"n": "メガアブソルZex（SR 093/078）", "p": 0.04588235294117647, "b": 640, "s": 1170}, {"n": "コルニの本気（SR 101/078）", "p": 0.04588235294117647, "b": 680, "s": 1680}, {"n": "テレパス超エネルギー（SR 105/078）", "p": 0.04588235294117647, "b": 420, "s": 1060}, {"n": "メガガブリアスZex（SR 098/078）", "p": 0.04588235294117647, "b": 400, "s": 820}, {"n": "キュウコン（AR 080/078）", "p": 0.25, "b": 290, "s": 750}, {"n": "ジュカインex（SR 091/078）", "p": 0.04588235294117647, "b": 270, "s": 590}, {"n": "フローゼルex（SR 092/078）", "p": 0.04588235294117647, "b": 210, "s": 500}, {"n": "シンボラーex（SR 094/078）", "p": 0.04588235294117647, "b": 180, "s": 440}, {"n": "ポケギア3.0（SR 099/078）", "p": 0.04588235294117647, "b": 240, "s": 590}, {"n": "マダツボミ（AR 079/078）", "p": 0.25, "b": 190, "s": 490}, {"n": "ブイゼル（AR 082/078）", "p": 0.25, "b": 220, "s": 510}, {"n": "ブリムオン（AR 084/078）", "p": 0.25, "b": 160, "s": 430}, {"n": "ペルシアン（AR 089/078）", "p": 0.25, "b": 170, "s": 470}, {"n": "メガキラフロルex（SR 095/078）", "p": 0.04588235294117647, "b": 150, "s": 440}, {"n": "トゲデマルex（SR 097/078）", "p": 0.04588235294117647, "b": 160, "s": 430}, {"n": "マキシの熱血（SR 102/078）", "p": 0.04588235294117647, "b": 180, "s": 510}, {"n": "レポーター（SR 103/078）", "p": 0.04588235294117647, "b": 130, "s": 510}, {"n": "リオル（AR 085/078）", "p": 0.25, "b": 180, "s": 550}, {"n": "ルチャブル（AR 086/078）", "p": 0.25, "b": 170, "s": 360}, {"n": "タイレーツ（AR 087/078）", "p": 0.25, "b": 130, "s": 370}, {"n": "レジギガス（AR 090/078）", "p": 0.25, "b": 170, "s": 380}, {"n": "マグネット鋼エネルギー（SR 107/078）", "p": 0.04588235294117647, "b": 90, "s": 380}, {"n": "ヤレユータン（AR 083/078）", "p": 0.25, "b": 130, "s": 350}, {"n": "キラーメ（AR 088/078）", "p": 0.25, "b": 70, "s": 400}]};
 var $=function(i){return document.getElementById(i)};
 var f=function(v){return Math.round(v).toLocaleString("ja-JP")+"円"};
 var pct=function(p){return p>=0.995?"99%以上":p<0.001?"0.1%未満":(p*100).toFixed(p<0.1?1:0)+"%"};
