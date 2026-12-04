@@ -36,10 +36,10 @@
     const url = `${storeUrl(it) || `${BASE}lotteries.html`}?${UTM}`;
     const p = short(it.products);
     switch (it.status) {
-      case "plan": return `${shopName(it)}の抽選に応募予定！\n🎴${p}\n🗓締切 ${it.end ? fmt(it.end) : "未公表"}\n\n締切は「抽選マスターくん」のマイ抽選で管理中\n#ポケカ抽選 #抽選マスターくん\n${url}`;
-      case "applied": return `${shopName(it)}の抽選に応募しました🙏\n🎴${p}\n\n結果待ち…！当たりますように\n#ポケカ抽選 #抽選マスターくん\n${url}`;
-      case "won": return `🎉${shopName(it)}の抽選に当選しました！\n🎴${p}\n\n#ポケカ抽選 #抽選マスターくん\n${url}`;
-      default: return `${shopName(it)}の抽選は落選でした…😢\n🎴${p}\n\n次こそ当てたい！\n#ポケカ抽選 #抽選マスターくん\n${url}`;
+      case "plan": return `${shopName(it)}の抽選に応募予定！\n🎴${p}\n🗓締切 ${it.end ? fmt(it.end) : "未公表"}\n\n締切は「抽選マスター」のマイ抽選で管理中\n#ポケカ抽選 #抽選マスター\n${url}`;
+      case "applied": return `${shopName(it)}の抽選に応募しました🙏\n🎴${p}\n\n結果待ち…！当たりますように\n#ポケカ抽選 #抽選マスター\n${url}`;
+      case "won": return `🎉${shopName(it)}の抽選に当選しました！\n🎴${p}\n\n#ポケカ抽選 #抽選マスター\n${url}`;
+      default: return `${shopName(it)}の抽選は落選でした…😢\n🎴${p}\n\n次こそ当てたい！\n#ポケカ抽選 #抽選マスター\n${url}`;
     }
   }
 
@@ -51,7 +51,7 @@
   }
 
   function statsShare(s) {
-    return `私のポケカ抽選の記録\n📮応募 ${s.total}回\n🎉当選 ${s.won}回${s.rate != null ? `（当選率 ${s.rate}%）` : ""}\n⏳結果待ち ${s.applied}件・応募予定 ${s.plan}件\n\n「抽選マスターくん」のマイ抽選で記録中\n#ポケカ抽選 #抽選マスターくん\n${BASE}my.html?${UTM}`;
+    return `私のポケカ抽選の記録\n📮応募 ${s.total}回\n🎉当選 ${s.won}回${s.rate != null ? `（当選率 ${s.rate}%）` : ""}\n⏳結果待ち ${s.applied}件・応募予定 ${s.plan}件\n\n「抽選マスター」のマイ抽選で記録中\n#ポケカ抽選 #抽選マスター\n${BASE}my.html?${UTM}`;
   }
 
   function sortFor(status, list) {

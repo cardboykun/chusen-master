@@ -8,7 +8,7 @@
   const T = en ? { share: "Share", copy: "Copy link", copied: "Link copied", more: "More", close: "Close" }
                : { share: "共有", copy: "リンクをコピー", copied: "リンクをコピーしました", more: "その他", close: "閉じる" };
   const url = () => (document.querySelector('link[rel="canonical"]') || {}).href || location.href.split("#")[0];
-  const title = () => document.title.replace(/｜抽選マスターくん$/, "").replace(/\s*\|\s*Chusen Master$/, "");
+  const title = () => document.title.replace(/｜抽選マスター$/, "").replace(/\s*\|\s*Chusen Master$/, "");
   const enc = encodeURIComponent;
   const track = (method) => { try { window.gtag && gtag("event", "share", { method, content_type: "page", item_id: location.pathname }); } catch (e) { /* 計測できなくても動かす */ } };
 
