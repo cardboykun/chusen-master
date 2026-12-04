@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-04T23:30:00+09:00";
+window.SITE_UPDATED = "2026-12-05T01:36:00+09:00";
 window.LOTTERIES = [
   {
     "id": "heiwado-20261205-mega-brave",
@@ -3650,5 +3650,30 @@ window.LOTTERIES = [
     ],
     "url": "https://myca.dmm.com/campaign/pokeca151box-1yen",
     "verified": false
+  },
+  {
+    "id": "mintgames-shinsaibashi-20261205-30th-cardset",
+    "store": "MINT GAMES 心斎橋アメリカ村店",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-06T19:59:00+09:00",
+    "requirement": "応募フォームから申し込み、X の @mint_g_shinsaib をフォロー。受け取りは大阪の店頭で、当選メールの画面（スクリーンショット不可）と公的な身分証の提示が必要。アプリは、今回は会員でなくてよいとする記載と事前登録が必須とする記載の両方があるので、フォームで確認を",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdquxpKJJRzt8liPLlpaXQJKw5hRHK4JkzeCGHVD5J9hdfPSg/viewform",
+    "verified": true,
+    "result": "2026-12-08",
+    "result_how": "当選者にだけメールで連絡",
+    "buy_start": "2026-12-11",
+    "buy_end": "2026-12-13",
+    "note": "1人1回まで",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [
+      "set"
+    ]
   }
 ];
