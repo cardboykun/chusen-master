@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-05T21:50:00+09:00";
+window.SITE_UPDATED = "2026-12-05T22:57:00+09:00";
 window.LOTTERIES = [
   {
     "id": "fewmany-shinjuku-20261206-hadou-seeker",
@@ -4038,6 +4038,30 @@ window.LOTTERIES = [
     ],
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/va12o",
+    "verified": true
+  },
+  {
+    "id": "tokiwashobo-motoyawata-20261205",
+    "store": "ときわ書房本八幡スクエア店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-05T10:00:00+09:00",
+    "end": "2026-12-08T23:59:00+09:00",
+    "result": "2026-12-09T20:00:00+09:00",
+    "result_how": "応募結果の確認ページで会員番号と電話番号を入力して自分で確認（お店からの連絡はなし）",
+    "buy_start": "2026-12-09",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉・市川市の本八幡の書店。1BOX（税込7,200円）の購入権の抽選で、応募は1人1口。この店の会員カードが必要。当選したら本人確認書類・会員カード・当選番号の画面を持ってトレカレジで購入。支払いは現金のみ。シュリンクは全部外して渡される。当選して買わないと、以後の抽選に応募できなくなる",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=OwgZU1abqI",
     "verified": true
   }
 ];
