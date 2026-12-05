@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-05T12:29:00+09:00";
+window.SITE_UPDATED = "2026-12-05T18:08:00+09:00";
 window.LOTTERIES = [
   {
     "id": "fewmany-shinjuku-20261206-hadou-seeker",
@@ -1085,6 +1085,27 @@ window.LOTTERIES = [
       "box_noperi"
     ],
     "url": "https://x.com/nishigotsutaya/status/2126843587849859142",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-nishigotanda-20261205",
+    "store": "TSUTAYA 西五反田店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-06T23:59:00+09:00",
+    "result": "2026-12-07",
+    "result_how": "X の DM で連絡",
+    "requirement": "東京・西五反田のお店の抽選で、当たると1BOXを買える。お店の X をフォローして、抽選の案内の投稿をリポストすると応募になる。BOX はシュリンクとペリペリを外して販売される",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [
+      "box_noperi"
+    ],
+    "url": "https://x.com/nishigotsutaya/status/2129132894782370297",
     "verified": true
   },
   {
