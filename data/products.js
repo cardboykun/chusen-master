@@ -19,7 +19,7 @@ window.PRODUCTS = [
   { slug: "abyss-eye", name: "アビスアイ", kind: "拡張パック", release: null, price: "1パック200円",
     keys: ["アビスアイ"], article: null, colors: ["#0c1445", "#6366f1"] },
   { slug: "starter-set-ex-2026", name: "スターターセットex", kind: "デッキ", release: "2026-07-31", price: null,
-    keys: ["スターターセットex"], article: null, colors: ["#9f1239", "#fb7185"] },
+    keys: ["スターターセットex", "スターターセットex ゾロア＆ゾロアーク", "スターターセットex イーブイ", "スターターセットex ニャオハ＆マスカーニャ"], article: null, colors: ["#9f1239", "#fb7185"] },
   { slug: "start-deck-100-battle-collection", name: "スタートデッキ100 バトルコレクション", kind: "デッキ", release: "2025-12-19", price: null,
     keys: ["スタートデッキ100 バトルコレクション"], article: null, colors: ["#7f1d1d", "#ef4444"] },
   { slug: "starter-build-miraidon", name: "スターターデッキ＆ビルドセット 未来のミライドンex", kind: "デッキ", release: null, price: "3,600円",
