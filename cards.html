@@ -105,6 +105,20 @@
 .cl-chg{display:inline-block;align-self:flex-end;margin:4px 0 0;font-family:var(--font-num);font-weight:800;font-size:.75rem;border-radius:6px;padding:1px 6px}
 .cl-chg.up{color:#c4161c;background:#fdecec}
 .cl-chg.down{color:#1d5fbf;background:#e9f0fb}
+.cl-shop{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:8px}
+.cl-pr{grid-column:1/-1;font-size:.68rem;font-weight:700;color:var(--muted)}
+.cl-pr b{font-size:.6rem;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:4px}
+.cl-shop a{min-width:0;text-align:center;font-size:.74rem;font-weight:800;text-decoration:none;border-radius:7px;padding:6px 2px;white-space:nowrap}
+.cl-shop a[data-shop="amazon"]{background:#232329;color:#ffcf3f}
+.cl-shop a[data-shop="rakuten"]{background:#bf0000;color:#fff}
+.cl-copy{margin-top:6px;font:inherit;font-size:.74rem;font-weight:700;border:1px solid var(--line);background:var(--surface-2);color:var(--text);border-radius:7px;padding:4px 0;cursor:pointer;width:100%}
+.cl-copy.done{background:#e8f6ee;border-color:#1e8e4f;color:#16733f}
+.cl-lb .lb-shop{margin-top:10px;display:grid;gap:6px;width:min(92vw,340px);margin-left:auto;margin-right:auto}
+.cl-lb .lb-shop .cl-pr{color:#bbb;text-align:left}
+.cl-lb .lb-shop .cl-pr b{display:inline;font-size:.6rem;border-color:#777}
+.cl-lb .lb-shop a[data-shop="amazon"]{background:#ffcf3f;color:#232329}
+.cl-lb .lb-shop a{font-size:.85rem;padding:8px 4px}
+.cl-lb .lb-shop .cl-copy{background:transparent;color:#fff;border-color:#888;font-size:.82rem;padding:6px 0}
 .cl-own{margin-top:auto;font:inherit;font-size:.8rem;font-weight:800;border:1px dashed var(--line);background:var(--surface);color:var(--muted);border-radius:8px;padding:5px 0;cursor:pointer;width:100%}
 .cl-card .cl-own{margin-top:8px}
 .cl-own[aria-pressed="true"]{border:1px solid #1e8e4f;background:#e8f6ee;color:#16733f}
@@ -131,7 +145,7 @@
 .cl-lb{position:fixed;inset:0;z-index:1000;background:rgba(15,15,20,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;color:#fff;touch-action:pan-y}
 .cl-lb[hidden]{display:none}
 .cl-lb figure{margin:0;display:flex;flex-direction:column;align-items:center;max-width:100%}
-.cl-lb img{max-width:min(92vw,440px);max-height:68vh;width:auto;height:auto;border-radius:12px;display:block;background:#333}
+.cl-lb img{max-width:min(92vw,440px);max-height:58vh;width:auto;height:auto;border-radius:12px;display:block;background:#333}
 .cl-lb figcaption{text-align:center;margin-top:10px;max-width:440px}
 .cl-lb figcaption b{display:block;font-size:1.05rem}
 .cl-lb figcaption small{display:block;color:#ccc;font-size:.8rem;margin:2px 0 6px}
@@ -145,7 +159,7 @@
 .cl-lb .lb-x{top:12px;right:12px}
 .cl-lb .lb-prev{left:10px;top:50%}.cl-lb .lb-next{right:10px;top:50%}
 .cl-lb .lb-n{font-size:.75rem;color:#bbb;margin-top:6px}
-@media (max-width:600px){.cl-lb .lb-prev,.cl-lb .lb-next{top:auto;bottom:16px}}
+@media (max-width:600px){.cl-lb .lb-prev,.cl-lb .lb-next{top:auto;bottom:16px}.cl-lb img{max-height:44vh}.cl-lb{justify-content:flex-start;padding-top:60px}}
 </style>
 </head>
 <body>
@@ -160,7 +174,7 @@
 
 <main class="wrap">
   <div class="page-head"><p class="crumbs"><a href="./">ホーム</a> › 収録カード一覧</p>
-    <p class="pr-notice">このページには広告（Amazonアソシエイト・A8.net）が含まれます。Amazonのアソシエイトとして、抽選マスターは適格販売により収入を得ています。</p>
+    <p class="pr-notice">このページには広告（Amazonアソシエイト・楽天アフィリエイト・A8.net）が含まれます。Amazonのアソシエイトとして、抽選マスターは適格販売により収入を得ています。</p>
     <h1 class="page-title">収録カード一覧（画像と相場）</h1>
     <p class="page-lead">拡張パックごとの収録カードの一覧です。AR・SR・SAR・MUR などの当たりカードは、画像と毎日更新の相場（販売価格・買取価格の目安）つきで見られます。</p>
   </div>
@@ -198,7 +212,7 @@ t=setInterval(step,3000)})();</script></section>
   <p style="margin-top:20px"><a href="ev.html">BOXの開封期待値を見る →</a>　<a href="prices.html">BOX・シングルの相場を見る →</a></p>
   <aside class="notice"><p>価格は毎日自動で集計した目安です。</p><p>カードの画像・名前の著作権は、株式会社ポケモン・任天堂・株式会社クリーチャーズ・株式会社ゲームフリークにあります。このページは非公式のファンサイトで、公式とは関係ありません。©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.</p></aside>
 <script src="data/cards.js?v=5ca5617a" defer></script>
-<script src="assets/cards.js?v=7cb5023f" defer></script>
+<script src="assets/cards.js?v=33d03367" defer></script>
 <script>
 (function(){
 var q=document.getElementById("cl-q"),out=document.getElementById("cl-results"),hit=document.getElementById("cl-hit"),sets=document.getElementById("cl-sets"),base=hit.textContent;

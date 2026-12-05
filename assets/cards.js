@@ -78,6 +78,34 @@
   }
 
   // ---------------------------------------------------------------- 弾のページ
+  // カード名をコピー・Amazon／楽天で探す（2026-12-06 持ち主の希望）
+  function copyText(s) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(s).catch(function () { return oldCopy(s); });
+    return oldCopy(s);
+  }
+  function oldCopy(s) {
+    return new Promise(function (ok, ng) {
+      var t = document.createElement("textarea");
+      t.value = s; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { document.execCommand("copy") ? ok() : ng(); } catch (e) { ng(e); }
+      t.remove();
+    });
+  }
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest(".cl-copy");
+    if (b) {
+      var back = function () { b.classList.remove("done"); b.textContent = "カード名をコピー"; };
+      copyText(b.dataset.name).then(function () {
+        b.classList.add("done"); b.textContent = "コピーしました ✓";
+        setTimeout(back, 1800);
+      }, function () { b.textContent = "コピーできませんでした"; setTimeout(back, 2500); });
+      track("copy", b.dataset.name);
+      return;
+    }
+    var a = ev.target.closest(".cl-shop a");
+    if (a) track("shop_" + a.dataset.shop, code);
+  });
   var code = tools.dataset.code, own = load(), mine = {};
   (own[code] || []).forEach(function (id) { mine[id] = 1; });
   var items = $$('.cl-g li[id^="c-"]');
@@ -178,7 +206,7 @@
   lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true"); lb.setAttribute("aria-label", "カードを大きく見る");
   lb.innerHTML = '<button type="button" class="lb-x" aria-label="閉じる">×</button><button type="button" class="lb-prev" aria-label="前のカード">‹</button>'
     + '<button type="button" class="lb-next" aria-label="次のカード">›</button><figure><img alt=""><figcaption><b></b><small></small>'
-    + '<div class="lb-p"></div><div class="lb-c"></div><button type="button" class="cl-own" aria-pressed="false">＋ 持ってる</button><div class="lb-n"></div></figcaption></figure>';
+    + '<div class="lb-p"></div><div class="lb-c"></div><div class="lb-shop"></div><button type="button" class="cl-own" aria-pressed="false">＋ 持ってる</button><div class="lb-n"></div></figcaption></figure>';
   document.body.appendChild(lb);
   var list = [], at = 0, pushed = false;
   function render() {
@@ -195,6 +223,8 @@
       if (v != null && Math.abs(+v) >= 1) t.push('<span class="' + (+v > 0 ? "up" : "down") + '">' + k[1] + " " + (+v > 0 ? "↑" : "↓") + Math.abs(+v) + "%</span>");
     });
     $(".lb-c", lb).innerHTML = t.join("　");
+    var sh = $(".cl-shop", c), cp = $(".cl-copy", c);
+    $(".lb-shop", lb).innerHTML = (sh ? sh.outerHTML : "") + (cp ? cp.outerHTML.replace(" done", "").replace("コピーしました ✓", "カード名をコピー") : "");
     var on = !!mine[idOf(c)], b = $(".cl-own", lb);
     b.setAttribute("aria-pressed", on ? "true" : "false"); b.textContent = on ? "✓ 持ってる" : "＋ 持ってる";
     $(".lb-n", lb).textContent = (at + 1) + " / " + list.length;
