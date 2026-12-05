@@ -117,7 +117,10 @@
 .cl-owned{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin:0 0 16px;scroll-margin-top:80px}
 .cl-owned h2{font-size:1.05rem;margin:0 0 8px}
 .cl-owned .cl-mine{margin:0 0 10px}
-.cl-own-grid{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.cl-own-grid{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;overflow:hidden}
+.cl-own-grid li{position:relative}
+.cl-del{position:absolute;top:2px;right:2px;width:30px;height:30px;border-radius:50%;border:2px solid #fff;background:rgba(35,35,41,.85);color:#fff;font-size:1rem;font-weight:800;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.cl-more{display:block;width:100%;font:inherit;font-size:.9rem;font-weight:800;border:1px solid var(--line);background:var(--surface-2);color:var(--text);border-radius:10px;padding:9px 0;margin:0 0 10px;cursor:pointer}
 .cl-own-grid:empty{display:none}
 .cl-own-grid a{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--surface-2);border-radius:8px;padding:5px;height:100%}
 .cl-own-grid img{width:100%;height:auto;aspect-ratio:300/419;border-radius:5px;display:block}
@@ -200,7 +203,7 @@
   <section class="cl-read"><h2>あわせて読みたい記事</h2><ul><li><a href="articles/pokeca-box-guide.html">ポケカの「ボックス（BOX）」とは？パックとの違い・シュリンク・カートンをやさしく解説</a></li><li><a href="articles/card-box-storage-collector.html">ポケカの保管どうしてる？コレクターが実践するシングル3段階＋BOXの湿気対策【写真つき】</a></li><li><a href="articles/psa-grading-how-to-submit.html">ポケカをPSA鑑定に出してみた｜出し方の手順・料金・戻るまでの日数【2026年】</a></li><li><a href="articles/shrink-wrap-lottery-guide.html">シュリンク付きで届くポケカ抽選はどこ？店ごとの傾向と受付中の抽選まとめ</a></li></ul><p><a href="articles/">記事をすべて見る →</a></p></section>
   <p style="margin-top:24px"><a href="cards.html">← ほかの弾の収録カード一覧</a>　<a href="ev-m06.html">開封期待値を見る</a></p>
   <aside class="notice"><p>価格は毎日自動で集計した目安です。</p><p>カードの画像・名前の著作権は、株式会社ポケモン・任天堂・株式会社クリーチャーズ・株式会社ゲームフリークにあります。このページは非公式のファンサイトで、公式とは関係ありません。©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.</p></aside>
-<script src="assets/cards.js?v=ffef7d86" defer></script>
+<script src="assets/cards.js?v=7cb5023f" defer></script>
 </main>
 
 <footer class="site-footer">

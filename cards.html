@@ -117,7 +117,10 @@
 .cl-owned{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin:0 0 16px;scroll-margin-top:80px}
 .cl-owned h2{font-size:1.05rem;margin:0 0 8px}
 .cl-owned .cl-mine{margin:0 0 10px}
-.cl-own-grid{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.cl-own-grid{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;overflow:hidden}
+.cl-own-grid li{position:relative}
+.cl-del{position:absolute;top:2px;right:2px;width:30px;height:30px;border-radius:50%;border:2px solid #fff;background:rgba(35,35,41,.85);color:#fff;font-size:1rem;font-weight:800;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.cl-more{display:block;width:100%;font:inherit;font-size:.9rem;font-weight:800;border:1px solid var(--line);background:var(--surface-2);color:var(--text);border-radius:10px;padding:9px 0;margin:0 0 10px;cursor:pointer}
 .cl-own-grid:empty{display:none}
 .cl-own-grid a{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--surface-2);border-radius:8px;padding:5px;height:100%}
 .cl-own-grid img{width:100%;height:auto;aspect-ratio:300/419;border-radius:5px;display:block}
@@ -195,7 +198,7 @@ t=setInterval(step,3000)})();</script></section>
   <p style="margin-top:20px"><a href="ev.html">BOXの開封期待値を見る →</a>　<a href="prices.html">BOX・シングルの相場を見る →</a></p>
   <aside class="notice"><p>価格は毎日自動で集計した目安です。</p><p>カードの画像・名前の著作権は、株式会社ポケモン・任天堂・株式会社クリーチャーズ・株式会社ゲームフリークにあります。このページは非公式のファンサイトで、公式とは関係ありません。©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.</p></aside>
 <script src="data/cards.js?v=5ca5617a" defer></script>
-<script src="assets/cards.js?v=ffef7d86" defer></script>
+<script src="assets/cards.js?v=7cb5023f" defer></script>
 <script>
 (function(){
 var q=document.getElementById("cl-q"),out=document.getElementById("cl-results"),hit=document.getElementById("cl-hit"),sets=document.getElementById("cl-sets"),base=hit.textContent;

@@ -14,18 +14,37 @@
   // ---------------------------------------------------------------- 一覧（cards.html）：弾ごとの「持ってる」の数
   var tools = $("#cl-tools");
   if (!tools) {
-    var own0 = load(), total = 0, sets = 0;
-    $$(".cl-item[data-code]").forEach(function (li) {
-      var n = (own0[li.dataset.code] || []).length;
-      if (!n) return;
-      total += n; sets++;
-      var div = $("div", li);
-      if (div) div.insertAdjacentHTML("beforeend", '<span class="cl-have">✓ 持ってる ' + n + " / " + li.dataset.total + "種</span>");
-    });
     // 持ってるカードをまとめて表示（2026-12-06 持ち主の希望）。カードの情報は data/cards.js（検索と同じデータ）
-    var all = $("#cl-mine-all"), box = $("#cl-own-list"), D = window.CARDS;
-    if (all && total && D) {
-      var esc = function (s) { return String(s).replace(/[&<>"]/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]; }); };
+    // 各カードの × ですぐ外せる。2段より多いときは2段だけ見せて「すべて見る」で開く
+    var all = $("#cl-mine-all"), box = $("#cl-own-list"), D = window.CARDS, hint0 = all ? all.innerHTML : "", open = false;
+    var more = document.createElement("button");
+    more.type = "button"; more.className = "cl-more"; more.hidden = true;
+    if (box) box.after(more);
+    var esc = function (s) { return String(s).replace(/[&<>"]/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]; }); };
+    function fold() {
+      if (!box) return;
+      box.style.maxHeight = "";
+      var lis = $$("li", box), tops = [];
+      lis.forEach(function (li) { if (tops.indexOf(li.offsetTop) < 0) tops.push(li.offsetTop); });
+      tops.sort(function (a, b) { return a - b; });
+      if (tops.length <= 2) { more.hidden = true; return; }
+      more.hidden = false;
+      more.textContent = open ? "とじる ▲" : "すべて見る（全" + lis.length + "種）▼";
+      more.setAttribute("aria-expanded", open ? "true" : "false");
+      if (!open) box.style.maxHeight = (tops[2] - tops[0] - 8) + "px";
+    }
+    function render() {
+      var own0 = load(), total = 0, sets = 0;
+      $$(".cl-item[data-code]").forEach(function (li) {
+        var n = (own0[li.dataset.code] || []).length, old = $(".cl-have", li);
+        if (old) old.remove();
+        if (!n) return;
+        total += n; sets++;
+        var div = $("div", li);
+        if (div) div.insertAdjacentHTML("beforeend", '<span class="cl-have">✓ 持ってる ' + n + " / " + li.dataset.total + "種</span>");
+      });
+      if (!all || !D) return;
+      if (!total) { all.innerHTML = hint0; box.innerHTML = ""; fold(); return; }
       var setOrder = Object.keys(D.sets), money = 0;
       var got = D.cards.filter(function (c) { return (own0[c[1]] || []).indexOf(String(c[6])) >= 0; });
       got.sort(function (a, b) { return (b[4] || 0) - (a[4] || 0) || setOrder.indexOf(a[1]) - setOrder.indexOf(b[1]); });
@@ -36,8 +55,24 @@
         return '<li><a href="cards-' + c[1] + ".html#c-" + c[6] + '">'
           + (c[5] ? '<img src="' + c[5] + '" alt="" width="300" height="419" loading="lazy">' : '<span class="ni">' + esc(c[3]) + "</span>")
           + "<b>" + esc(c[0]) + "</b><small>" + esc(D.sets[c[1]]) + "・" + esc(c[3]) + "</small>"
-          + (c[4] ? "<em>" + yen(c[4]) + "円</em>" : "") + "</a></li>";
+          + (c[4] ? "<em>" + yen(c[4]) + "円</em>" : "") + "</a>"
+          + '<button type="button" class="cl-del" data-c="' + c[1] + '" data-id="' + esc(c[6]) + '" aria-label="' + esc(c[0]) + "を持ってるから外す\">×</button></li>";
       }).join("");
+      fold();
+    }
+    render();
+    if (box) {
+      box.addEventListener("click", function (ev) {
+        var b = ev.target.closest(".cl-del");
+        if (!b) return;
+        var o = load(), list = (o[b.dataset.c] || []).filter(function (id) { return id !== b.dataset.id; });
+        if (list.length) o[b.dataset.c] = list; else delete o[b.dataset.c];
+        save(o); track("own_remove", b.dataset.c);
+        render();
+      });
+      more.addEventListener("click", function () { open = !open; fold(); if (!open) $("#cl-owned").scrollIntoView({ block: "start" }); });
+      var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(fold, 150); });
+      window.addEventListener("load", fold);  // 画像が読みこまれて高さが決まってから測り直す
     }
     return;
   }
