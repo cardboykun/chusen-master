@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-05T11:49:35+09:00";
+window.SITE_UPDATED = "2026-12-05T12:03:54+09:00";
 window.LOTTERIES = [
   {
     "id": "joshin-20261208",
@@ -3073,6 +3073,30 @@ window.LOTTERIES = [
       "box_shrink"
     ],
     "url": "https://livepocket.jp/e/pdrhv",
+    "verified": true
+  },
+  {
+    "id": "pao-20261205",
+    "store": "PAO・竜星のPAO 各店",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": "2026-12-05T11:50:00+09:00",
+    "end": "2026-12-07T23:59:00+09:00",
+    "result": "2026-12-16",
+    "result_how": "LivePocketから当落の通知（12/16以降随時の予定）",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-21",
+    "requirement": "再販分の抽選。PAO青梅・堀之内、竜星のPAO八王子・立川・町田・中野・大宮・千葉中央・横浜・多摩境・池袋・秋葉原ロケット無線の12店舗から1店舗だけ選んでLivePocketで応募（1BOX 5,400円・1人1回。重複応募は全部無効）。応募が上限に達すると早めに締め切られます。当選者は12/19の開店から12/21の閉店までに選んだ店舗で、身分証を持って本人が購入（発送なし・代理不可）",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://livepocket.jp/e/z9ek8a",
     "verified": true
   },
   {
