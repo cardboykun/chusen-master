@@ -1,0 +1,191 @@
+/* 収録カード一覧（cards.html・cards-<弾>.html）の便利機能。2026-12-06 持ち主の希望。
+   ① 並べ替え・しぼりこみ ② 持っているカードの記録（この端末の localStorage「cm-own-v1」だけ。サーバーには送らない）
+   ③ 値上がり・値下がりの印（数字は cardlist.py がページに書く。ここでは並べ替えに使うだけ） ⑥ カードを大きく見る */
+(function () {
+  "use strict";
+  var KEY = "cm-own-v1";
+  function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+  function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) { /* 保存できなくても見るだけはできる */ } }
+  function track(action, value) { try { if (window.gtag) window.gtag("event", "cards", { action: action, value: value || "" }); } catch (e) { /* 計測できなくても動く */ } }
+  function yen(n) { return Number(n).toLocaleString("ja-JP"); }
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+
+  // ---------------------------------------------------------------- 一覧（cards.html）：弾ごとの「持ってる」の数
+  var tools = $("#cl-tools");
+  if (!tools) {
+    var own0 = load(), total = 0, sets = 0;
+    $$(".cl-item[data-code]").forEach(function (li) {
+      var n = (own0[li.dataset.code] || []).length;
+      if (!n) return;
+      total += n; sets++;
+      var div = $("div", li);
+      if (div) div.insertAdjacentHTML("beforeend", '<span class="cl-have">✓ 持ってる ' + n + " / " + li.dataset.total + "種</span>");
+    });
+    var all = $("#cl-mine-all");
+    if (all && total) { all.innerHTML = "あなたが持ってるカード：<b>" + total + "</b>種（" + sets + "弾）"; all.hidden = false; }
+    return;
+  }
+
+  // ---------------------------------------------------------------- 弾のページ
+  var code = tools.dataset.code, own = load(), mine = {};
+  (own[code] || []).forEach(function (id) { mine[id] = 1; });
+  var items = $$('.cl-g li[id^="c-"]');
+  var cards = $$(".cl-g-img .cl-card");
+  var home = cards.map(function (c) { return c.parentNode; });
+  var sorted = $("#cl-sorted"), empty = $("#cl-empty"), summary = $("#cl-mine"), hint = summary.innerHTML;
+  var state = { s: "no", g: "", f: "" };
+  function idOf(li) { return li.id.slice(2); }
+
+  function paint(li) {
+    var on = !!mine[idOf(li)], b = $(".cl-own", li);
+    li.classList.toggle("own", on);
+    if (b) { b.setAttribute("aria-pressed", on ? "true" : "false"); b.textContent = b.classList.contains("sm") ? (on ? "✓" : "＋") : (on ? "✓ 持ってる" : "＋ 持ってる"); }
+  }
+  function sum() {
+    var n = 0, hit = 0, money = 0;
+    items.forEach(function (li) { if (mine[idOf(li)]) n++; });
+    cards.forEach(function (c) { if (mine[idOf(c)]) { hit++; money += +c.dataset.sell || 0; } });
+    if (!n) { summary.innerHTML = hint; return; }
+    summary.innerHTML = "持ってるカード <b>" + n + "</b> / " + tools.dataset.total + "種（当たり <b>" + hit + "</b> / " + cards.length + "種）"
+      + (money ? "<br>持っている当たりカードの相場の合計 約<b>" + yen(money) + "</b>円（目安）" : "");
+  }
+  function toggle(li) {
+    var id = idOf(li);
+    if (mine[id]) delete mine[id]; else { mine[id] = 1; track("own", code); }
+    own[code] = Object.keys(mine);
+    if (!own[code].length) delete own[code];
+    save(own);
+    paint(li); sum();
+  }
+  items.forEach(paint); sum();
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest(".cl-g .cl-own, #cl-sorted .cl-own");
+    if (!b) return;
+    toggle(b.closest("li"));
+    if (state.f) apply();
+  });
+
+  // 並べ替え・しぼりこみ
+  if (cards.some(function (c) { return c.dataset.d1 || c.dataset.d7; })) $$('#cl-sort [data-s="up"], #cl-sort [data-s="dn"]').forEach(function (b) { b.hidden = false; });
+  function chg(c) { var v = c.dataset.d7 != null ? c.dataset.d7 : c.dataset.d1; return v == null ? null : +v; }
+  function by(s) {
+    return function (a, b) {
+      if (s === "hi" || s === "lo") {
+        var x = +a.dataset.sell || 0, y = +b.dataset.sell || 0;
+        if (!x || !y) return (x ? 0 : 1) - (y ? 0 : 1);
+        return s === "hi" ? y - x : x - y;
+      }
+      var p = chg(a), q = chg(b);
+      if (p == null || q == null) return (p == null ? 1 : 0) - (q == null ? 1 : 0);
+      return s === "up" ? q - p : p - q;
+    };
+  }
+  function show(li) {
+    var g = li.dataset.g || li.closest(".cl-g").dataset.g;
+    var on = !!mine[idOf(li)];
+    return (!state.g || g === state.g) && (!state.f || (state.f === "have") === on);
+  }
+  function apply() {
+    var n = 0;
+    if (state.s === "no") {
+      cards.forEach(function (c, i) { home[i].appendChild(c); });
+      sorted.hidden = true;
+      $$(".cl-g").forEach(function (sec) {
+        var k = 0;
+        $$('li[id^="c-"]', sec).forEach(function (li) { var v = show(li); li.hidden = !v; if (v) k++; });
+        sec.hidden = !k; n += k;
+      });
+    } else {
+      $$(".cl-g").forEach(function (sec) { sec.hidden = true; });
+      var list = cards.filter(show);
+      list.sort(by(state.s));
+      if (state.s === "up" || state.s === "dn") list = list.filter(function (c) { return chg(c) != null; });
+      cards.forEach(function (c) { c.hidden = true; });
+      list.forEach(function (c) { c.hidden = false; sorted.appendChild(c); });
+      sorted.hidden = !list.length; n = list.length;
+    }
+    empty.textContent = state.s !== "no" && state.g && !cards.some(function (c) { return c.dataset.g === state.g; })
+      ? "名前だけのカードは「番号順」で見られます" : "この条件のカードはありません";
+    empty.hidden = !!n;
+  }
+  function group(id, key) {
+    var box = $(id);
+    box.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button");
+      if (!b) return;
+      $$("button", box).forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      state[key] = b.dataset[key] || "";
+      track(key === "s" ? "sort" : "filter", state[key]);
+      apply();
+    });
+  }
+  group("#cl-sort", "s"); group("#cl-filter", "g"); group("#cl-ownf", "f");
+
+  // ---------------------------------------------------------------- カードを大きく見る
+  var lb = document.createElement("div");
+  lb.className = "cl-lb"; lb.hidden = true;
+  lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true"); lb.setAttribute("aria-label", "カードを大きく見る");
+  lb.innerHTML = '<button type="button" class="lb-x" aria-label="閉じる">×</button><button type="button" class="lb-prev" aria-label="前のカード">‹</button>'
+    + '<button type="button" class="lb-next" aria-label="次のカード">›</button><figure><img alt=""><figcaption><b></b><small></small>'
+    + '<div class="lb-p"></div><div class="lb-c"></div><button type="button" class="cl-own" aria-pressed="false">＋ 持ってる</button><div class="lb-n"></div></figcaption></figure>';
+  document.body.appendChild(lb);
+  var list = [], at = 0, pushed = false;
+  function render() {
+    var c = list[at], img = $("img", c);
+    $("img", lb).src = img.dataset.big || img.src;
+    $("img", lb).alt = img.alt;
+    $("b", lb).textContent = $("h3", c).textContent;
+    $("small", lb).textContent = $(".no", c).textContent;
+    var dd = $$("dd", c);
+    $(".lb-p", lb).innerHTML = "相場 <em>" + dd[0].textContent + "</em>　買取 " + dd[1].textContent;
+    var t = [];
+    [["d1", "前日比"], ["d7", "1週間"]].forEach(function (k) {
+      var v = c.dataset[k[0]];
+      if (v != null && Math.abs(+v) >= 1) t.push('<span class="' + (+v > 0 ? "up" : "down") + '">' + k[1] + " " + (+v > 0 ? "↑" : "↓") + Math.abs(+v) + "%</span>");
+    });
+    $(".lb-c", lb).innerHTML = t.join("　");
+    var on = !!mine[idOf(c)], b = $(".cl-own", lb);
+    b.setAttribute("aria-pressed", on ? "true" : "false"); b.textContent = on ? "✓ 持ってる" : "＋ 持ってる";
+    $(".lb-n", lb).textContent = (at + 1) + " / " + list.length;
+    [list[at - 1], list[at + 1]].forEach(function (n) { if (n) { var i = $("img", n); if (i) (new Image()).src = i.dataset.big || i.src; } });
+  }
+  function open(card) {
+    list = cards.filter(function (c) { return c.offsetParent !== null && $("img", c); });
+    list.sort(function (a, b) { return a.compareDocumentPosition(b) & 2 ? 1 : -1; });
+    at = Math.max(0, list.indexOf(card));
+    if (!list.length) return;
+    render(); lb.hidden = false; document.documentElement.style.overflow = "hidden";
+    try { history.pushState({ clLb: 1 }, ""); pushed = true; } catch (e) { pushed = false; }
+    $(".lb-x", lb).focus();
+    track("zoom", code);
+  }
+  function hide() { lb.hidden = true; document.documentElement.style.overflow = ""; if (state.f) apply(); }
+  function close() { if (pushed) { pushed = false; history.back(); } else hide(); }
+  window.addEventListener("popstate", function () { if (!lb.hidden) { pushed = false; hide(); } });
+  function step(d) { if (!list.length) return; at = (at + d + list.length) % list.length; render(); }
+  document.addEventListener("click", function (ev) {
+    var img = ev.target.closest(".cl-card img");
+    if (img && !lb.contains(img)) open(img.closest(".cl-card"));
+  });
+  lb.addEventListener("click", function (ev) {
+    if (ev.target.closest(".lb-x") || ev.target === lb) close();
+    else if (ev.target.closest(".lb-prev")) step(-1);
+    else if (ev.target.closest(".lb-next")) step(1);
+    else if (ev.target.closest(".cl-own")) { toggle(list[at]); render(); }
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (lb.hidden) return;
+    if (ev.key === "Escape") close();
+    else if (ev.key === "ArrowLeft") step(-1);
+    else if (ev.key === "ArrowRight") step(1);
+  });
+  var x0 = null, y0 = null;
+  lb.addEventListener("touchstart", function (ev) { x0 = ev.touches[0].clientX; y0 = ev.touches[0].clientY; }, { passive: true });
+  lb.addEventListener("touchend", function (ev) {
+    if (x0 == null) return;
+    var dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
+    x0 = null;
+  }, { passive: true });
+})();
