@@ -113,6 +113,18 @@
 .cl-names .nm{flex:1;min-width:0}
 .cl-card.own{border-color:#1e8e4f}
 .cl-item .cl-have{display:inline-block;margin-top:4px;font-size:.75rem;font-weight:800;color:#16733f;background:#e8f6ee;border-radius:6px;padding:1px 7px}
+.cl-note{margin:0;font-size:.75rem;color:var(--muted);line-height:1.6}
+.cl-owned{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin:0 0 16px;scroll-margin-top:80px}
+.cl-owned h2{font-size:1.05rem;margin:0 0 8px}
+.cl-owned .cl-mine{margin:0 0 10px}
+.cl-own-grid{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.cl-own-grid:empty{display:none}
+.cl-own-grid a{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--surface-2);border-radius:8px;padding:5px;height:100%}
+.cl-own-grid img{width:100%;height:auto;aspect-ratio:300/419;border-radius:5px;display:block}
+.cl-own-grid .ni{aspect-ratio:300/419;border-radius:5px;background:var(--surface);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--font-num);font-weight:800;font-size:.8rem;color:var(--muted)}
+.cl-own-grid b{font-size:.75rem;line-height:1.3;margin-top:4px}
+.cl-own-grid small{font-size:.65rem;color:var(--muted)}
+.cl-own-grid em{font-style:normal;font-family:var(--font-num);font-weight:800;font-size:.75rem;color:var(--accent)}
 .cl-lb{position:fixed;inset:0;z-index:1000;background:rgba(15,15,20,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;color:#fff;touch-action:pan-y}
 .cl-lb[hidden]{display:none}
 .cl-lb figure{margin:0;display:flex;flex-direction:column;align-items:center;max-width:100%}
@@ -154,7 +166,8 @@
   <div class="cl-links"><a href="ev-m01s.html">メガシンフォニアの開封期待値 →</a><a href="prices.html">BOX・シングルの相場 →</a><a href="cards.html">ほかの弾の収録カード →</a></div>
   <ul class="cl-toc"><li><a href="#r-0">MUR<small>（1）</small></a></li><li><a href="#r-1">SAR<small>（5）</small></a></li><li><a href="#r-2">SR<small>（11）</small></a></li><li><a href="#r-3">AR<small>（12）</small></a></li><li><a href="#r-4">RR<small>（5）</small></a></li><li><a href="#r-5">R<small>（6）</small></a></li><li><a href="#r-6">U<small>（21）</small></a></li><li><a href="#r-7">C<small>（31）</small></a></li></ul>
   <section class="cl-tools" id="cl-tools" data-code="m01s" data-total="92" data-name="メガシンフォニア">
-    <p class="cl-mine" id="cl-mine">「＋ 持ってる」を押すと、持っているカードを記録できます（記録はこの端末のブラウザの中だけ）</p>
+    <p class="cl-mine" id="cl-mine">「＋ 持ってる」を押すと、持っているカードを記録できます</p>
+    <p class="cl-note">※持ってるカードの記録は、いま使っているブラウザの中だけに保存されます。ほかのブラウザ・ほかの端末で開いたときや、ブラウザの履歴・データを消したときは表示されません（記録が消えます）。　<a href="cards.html#cl-owned">持ってるカードをまとめて見る →</a></p>
     <div class="cl-row"><span>並べ替え</span><div class="cl-btns" id="cl-sort"><button type="button" data-s="no" aria-pressed="true">番号順</button><button type="button" data-s="hi">相場の高い順</button><button type="button" data-s="lo">安い順</button><button type="button" data-s="up" hidden>値上がり順</button><button type="button" data-s="dn" hidden>値下がり順</button></div></div>
     <div class="cl-row"><span>しぼりこみ</span><div class="cl-btns" id="cl-filter"><button type="button" data-g="" aria-pressed="true">すべて</button><button type="button" data-g="MUR">MUR</button><button type="button" data-g="SAR">SAR</button><button type="button" data-g="SR">SR</button><button type="button" data-g="AR">AR</button><button type="button" data-g="RR">RR</button><button type="button" data-g="R">R</button><button type="button" data-g="U">U</button><button type="button" data-g="C">C</button></div></div>
     <div class="cl-row"><span>持ってる</span><div class="cl-btns" id="cl-ownf"><button type="button" data-f="" aria-pressed="true">すべて</button><button type="button" data-f="have">持ってる</button><button type="button" data-f="need">まだ持ってない</button></div></div>
@@ -187,7 +200,7 @@
   <section class="cl-read"><h2>あわせて読みたい記事</h2><ul><li><a href="articles/pokeca-box-guide.html">ポケカの「ボックス（BOX）」とは？パックとの違い・シュリンク・カートンをやさしく解説</a></li><li><a href="articles/card-box-storage-collector.html">ポケカの保管どうしてる？コレクターが実践するシングル3段階＋BOXの湿気対策【写真つき】</a></li><li><a href="articles/psa-grading-how-to-submit.html">ポケカをPSA鑑定に出してみた｜出し方の手順・料金・戻るまでの日数【2026年】</a></li><li><a href="articles/shrink-wrap-lottery-guide.html">シュリンク付きで届くポケカ抽選はどこ？店ごとの傾向と受付中の抽選まとめ</a></li></ul><p><a href="articles/">記事をすべて見る →</a></p></section>
   <p style="margin-top:24px"><a href="cards.html">← ほかの弾の収録カード一覧</a>　<a href="ev-m01s.html">開封期待値を見る</a></p>
   <aside class="notice"><p>価格は毎日自動で集計した目安です。</p><p>カードの画像・名前の著作権は、株式会社ポケモン・任天堂・株式会社クリーチャーズ・株式会社ゲームフリークにあります。このページは非公式のファンサイトで、公式とは関係ありません。©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.</p></aside>
-<script src="assets/cards.js?v=2d6df8b2" defer></script>
+<script src="assets/cards.js?v=ffef7d86" defer></script>
 </main>
 
 <footer class="site-footer">

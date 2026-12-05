@@ -22,8 +22,23 @@
       var div = $("div", li);
       if (div) div.insertAdjacentHTML("beforeend", '<span class="cl-have">✓ 持ってる ' + n + " / " + li.dataset.total + "種</span>");
     });
-    var all = $("#cl-mine-all");
-    if (all && total) { all.innerHTML = "あなたが持ってるカード：<b>" + total + "</b>種（" + sets + "弾）"; all.hidden = false; }
+    // 持ってるカードをまとめて表示（2026-12-06 持ち主の希望）。カードの情報は data/cards.js（検索と同じデータ）
+    var all = $("#cl-mine-all"), box = $("#cl-own-list"), D = window.CARDS;
+    if (all && total && D) {
+      var esc = function (s) { return String(s).replace(/[&<>"]/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]; }); };
+      var setOrder = Object.keys(D.sets), money = 0;
+      var got = D.cards.filter(function (c) { return (own0[c[1]] || []).indexOf(String(c[6])) >= 0; });
+      got.sort(function (a, b) { return (b[4] || 0) - (a[4] || 0) || setOrder.indexOf(a[1]) - setOrder.indexOf(b[1]); });
+      got.forEach(function (c) { money += c[4] || 0; });
+      all.innerHTML = "あなたが持ってるカード <b>" + total + "</b>種（" + sets + "弾）"
+        + (money ? "<br>当たりカードの相場の合計 約<b>" + yen(money) + "</b>円（目安）" : "");
+      box.innerHTML = got.map(function (c) {
+        return '<li><a href="cards-' + c[1] + ".html#c-" + c[6] + '">'
+          + (c[5] ? '<img src="' + c[5] + '" alt="" width="300" height="419" loading="lazy">' : '<span class="ni">' + esc(c[3]) + "</span>")
+          + "<b>" + esc(c[0]) + "</b><small>" + esc(D.sets[c[1]]) + "・" + esc(c[3]) + "</small>"
+          + (c[4] ? "<em>" + yen(c[4]) + "円</em>" : "") + "</a></li>";
+      }).join("");
+    }
     return;
   }
 
