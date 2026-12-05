@@ -8,8 +8,50 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-05T12:40:00+09:00";
+window.SITE_UPDATED = "2026-12-05T12:29:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "fewmany-shinjuku-20261206-hadou-seeker",
+    "store": "FEWMANY 新宿マルイアネックス店",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-06T11:00:00+09:00",
+    "end": "2026-12-06T20:00:00+09:00",
+    "result": "2026-12-08",
+    "buy_start": "2026-12-13T10:30:00+09:00",
+    "buy_end": "2026-12-13T20:00:00+09:00",
+    "requirement": "LivePocketで応募。受取は店頭のみ。マイナンバーカードでの本人確認が必須（代理購入不可）。9歳以上",
+    "note": "1人1BOXまで・応募は1商品につき1回",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [],
+    "url": "https://livepocket.jp/e/btqiy",
+    "verified": true
+  },
+  {
+    "id": "fewmany-shinjuku-20261206-storm-emeralda",
+    "store": "FEWMANY 新宿マルイアネックス店",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-12-06T11:00:00+09:00",
+    "end": "2026-12-06T20:00:00+09:00",
+    "result": "2026-12-08",
+    "buy_start": "2026-12-13T10:30:00+09:00",
+    "buy_end": "2026-12-13T20:00:00+09:00",
+    "requirement": "LivePocketで応募。受取は店頭のみ。マイナンバーカードでの本人確認が必須（代理購入不可）。9歳以上",
+    "note": "1人1BOXまで・応募は1商品につき1回",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [],
+    "url": "https://livepocket.jp/e/3snwc",
+    "verified": true
+  },
   {
     "id": "joshin-20261208",
     "store": "Joshin（アプリ必須）",
