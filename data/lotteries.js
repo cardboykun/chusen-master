@@ -8,8 +8,26 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-05T22:57:00+09:00";
+window.SITE_UPDATED = "2026-12-05T23:14:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "cardlabo-ikebukuro-20261205-30th-box",
+    "store": "カードラボ池袋店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-05T23:59:00+09:00",
+    "buy_start": "2026-12-08",
+    "buy_end": "2026-12-13",
+    "requirement": "お店のXの告知投稿から応募",
+    "note": "当選発表は12月6日〜7日",
+    "conditions": null,
+    "forms": [],
+    "url": "https://x.com/ikebukuro_labo/status/2128424524756709527",
+    "verified": true
+  },
   {
     "id": "fewmany-shinjuku-20261206-hadou-seeker",
     "store": "FEWMANY 新宿マルイアネックス店",
