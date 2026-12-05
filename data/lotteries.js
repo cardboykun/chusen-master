@@ -8,8 +8,32 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-05T10:07:24+09:00";
+window.SITE_UPDATED = "2026-12-05T11:49:35+09:00";
 window.LOTTERIES = [
+  {
+    "id": "joshin-20261208",
+    "store": "Joshin（アプリ必須）",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "app",
+    "start": "2026-12-08T00:00:00+09:00",
+    "end": "2026-12-10T23:59:00+09:00",
+    "result": "2026-12-12",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-14",
+    "requirement": "ゴールドスマイルランク以上が対象で、ジョーシンアプリのインストールが必要。1人20パックまで・シュリンクを外して販売。受付の時刻はお店の案内で確認してください",
+    "conditions": [
+      "アプリ",
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": null,
+    "verified": false
+  },
   {
     "id": "heiwado-20261205-mega-brave",
     "store": "平和堂（アプリ）",
