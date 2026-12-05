@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-05T18:08:00+09:00";
+window.SITE_UPDATED = "2026-12-05T21:50:00+09:00";
 window.LOTTERIES = [
   {
     "id": "fewmany-shinjuku-20261206-hadou-seeker",
@@ -1064,6 +1064,30 @@ window.LOTTERIES = [
     "verified": true,
     "buy_start": "2026-12-03",
     "buy_end": "2026-12-07",
+    "note": "フォームに入れる名前・住所は身分証と同じに。gmail.com からのメールを受け取れるようにしておく"
+  },
+  {
+    "id": "gameplaza-genki-20261205",
+    "store": "ゲームプラザ元気",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-05T12:00:00+09:00",
+    "end": "2026-12-08T23:59:00+09:00",
+    "result": "2026-12-09",
+    "result_how": "当選者だけにメールで連絡（12/9以降）",
+    "requirement": "滋賀県大津市のお店の抽選で、応募フォームから申し込む。1BOX（税込6,000円）・1人（1家族）1回・1BOXまで。お店での受け取りのみで、代理の購入はできない。受け取りには顔写真つきの身分証が必要で、当選メールはスクリーンショット不可。BOX はシュリンクを外して渡される",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc-qIPwCa4LC1dm1SUfc2oj4_O7t5fF5XVX2DBNLhvuMNZdaw/viewform",
+    "verified": true,
+    "buy_start": "2026-12-10",
+    "buy_end": "2026-12-14",
     "note": "フォームに入れる名前・住所は身分証と同じに。gmail.com からのメールを受け取れるようにしておく"
   },
   {
