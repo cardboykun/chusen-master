@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-05T23:14:00+09:00";
+window.SITE_UPDATED = "2026-12-06T09:43:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-ikebukuro-20261205-30th-box",
@@ -1279,6 +1279,56 @@ window.LOTTERIES = [
     "forms": [],
     "url": "https://x.com/ToyPitin/status/2126929357822431612",
     "verified": true
+  },
+  {
+    "id": "yellowsubmarine-20261206-ninja-spinner",
+    "store": "イエローサブマリン（店頭）",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "store",
+    "start": "2026-12-06T10:00:00+09:00",
+    "end": "2026-12-09T20:00:00+09:00",
+    "result": "2026-12-12",
+    "buy_start": "2026-12-13",
+    "buy_end": "2026-12-15",
+    "requirement": "12月再販分の購入権の抽選。各店に掲示された案内のQRコードから応募する。LivePocketのアカウントと、12/6〜12/9に発行された300円以上の購入レシート（予約の控えは不可）が必要。当選時はマイナンバーカードで本人確認",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "note": "購入は12/15（火）の閉店まで。同じレシートは同じ期間のほかの抽選にも使える",
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "yellowsubmarine-20261206-storm-emeralda",
+    "store": "イエローサブマリン（店頭）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "store",
+    "start": "2026-12-06T10:00:00+09:00",
+    "end": "2026-12-09T20:00:00+09:00",
+    "result": "2026-12-12",
+    "buy_start": "2026-12-13",
+    "buy_end": "2026-12-15",
+    "requirement": "12月再販分の購入権の抽選。各店に掲示された案内のQRコードから応募する。LivePocketのアカウントと、12/6〜12/9に発行された300円以上の購入レシート（予約の控えは不可）が必要。当選時はマイナンバーカードで本人確認",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "note": "購入は12/15（火）の閉店まで。同じレシートは同じ期間のほかの抽選にも使える",
+    "url": null,
+    "verified": false
   },
   {
     "id": "yellowsubmarine-20261129-munikis-zero",
