@@ -8,8 +8,28 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-06T12:40:00+09:00";
+window.SITE_UPDATED = "2026-12-07T00:15:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "trecaocean-20261206",
+    "store": "トレカオーシャン",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-06T00:00:00+09:00",
+    "end": "2026-12-09T23:59:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選者だけにLivePocketからメールで連絡",
+    "buy_start": "2026-12-13",
+    "buy_end": "2026-12-13",
+    "requirement": "LivePocketで応募。千葉県のお店での店頭受取のみ（郵送不可）。1BOX 6,000円、受取は12:00〜19:00",
+    "note": "1人1回まで",
+    "conditions": null,
+    "forms": [],
+    "url": "https://livepocket.jp/e/w942r",
+    "verified": true
+  },
   {
     "id": "bookoff-aeonmallnarita-20261206",
     "store": "BOOKOFF イオンモール成田店",
