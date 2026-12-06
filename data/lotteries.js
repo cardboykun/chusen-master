@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-06T09:43:00+09:00";
+window.SITE_UPDATED = "2026-12-06T12:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-ikebukuro-20261205-30th-box",
@@ -1401,26 +1401,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "tsutaya-stores-20260916-shinmei",
-    "store": "TSUTAYA 神明店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-11-27T23:59:00+09:00",
-    "requirement": "福井の店。LivePocketで応募する購入券の抽選。Vポイントカードとマイナンバーカードが必要。BOXはビニールを破いた状態で販売。応募方法・条件はお店の告知で確認してください",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://livepocket.jp/e/on7tx",
-    "verified": true
-  },
-  {
     "id": "tsutaya-stores-20260916-sano",
     "store": "TSUTAYA 佐野店",
     "products": [
@@ -1557,30 +1537,6 @@ window.LOTTERIES = [
     ],
     "url": "https://www.fukudaya.net/event/6925",
     "verified": true
-  },
-  {
-    "id": "furuichi-himi-20261127-30th-box",
-    "store": "ふるいちトップブックス氷見店（オープン記念）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": "2026-11-27T09:00:00+09:00",
-    "end": "2026-11-27T21:00:00+09:00",
-    "requirement": "11/27オープンの記念抽選。11/27 9時〜21時に店頭で抽選券を配り、11/28 13時ごろ発表・11/28に販売（1人1回）。ふるいちアプリ（本会員）と身分証が必要で、本人だけが購入できる。シュリンクを開け、箱は回収して販売",
-    "conditions": [
-      "会員登録",
-      "アプリ",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://www.furu1.net/news/news_campaign/news_opensale_himi",
-    "verified": true,
-    "result": "2026-11-28T13:00:00+09:00",
-    "buy_start": "2026-11-28",
-    "buy_end": "2026-11-28"
   },
   {
     "id": "furuichi-himi-20261127-30th-premium-deck",
@@ -1786,28 +1742,6 @@ window.LOTTERIES = [
     "url": "https://aeonretail.com/Page/k-lottery_sale_02.aspx",
     "verified": false,
     "result_how": "当選者だけにメールで連絡"
-  },
-  {
-    "id": "dorasuta-20261125",
-    "store": "ドラゴンスター",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "web",
-    "start": "2026-11-25T22:00:00+09:00",
-    "end": "2026-11-27T23:59:00+09:00",
-    "result": "2026-11-29",
-    "requirement": "ドラゴンスター通販の抽選（会員ページから応募）・当選発表は11/29予定・当選者は11/29〜12/5に購入手続き",
-    "conditions": [
-      "会員登録"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "url": "https://dorasuta.membercard.jp/lottery",
-    "verified": false,
-    "buy_start": "2026-11-29",
-    "buy_end": "2026-12-05"
   },
   {
     "id": "dorasuta-20261129",
@@ -2388,26 +2322,6 @@ window.LOTTERIES = [
       "box_shrink"
     ],
     "url": "https://myca.dmm.com/campaign/k29-4t-8r",
-    "verified": true
-  },
-  {
-    "id": "nojima-20261202",
-    "store": "ノジマオンライン（シークレット販売会）",
-    "products": [
-      "ポケモンカード各種"
-    ],
-    "method": "invite",
-    "start": "2026-12-02T00:00:00+09:00",
-    "end": null,
-    "requirement": "12月度のエントリー受付。ノジマオンライン会員ID（0から始まる16桁）でフォームから申込み。購入履歴（目安：税込5,000円以上）などから選ばれた人に購入案内がメールで届く（招待制）。以前エントリーした人も再エントリーが必要。締切は予告なく終了",
-    "conditions": [
-      "会員登録",
-      "購入実績"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdqsLR3xuv6demyE-y8AGk_dg_pAq3hFPkhFPe0u-iLL20MmQ/viewform",
     "verified": true
   },
   {
@@ -3027,28 +2941,6 @@ window.LOTTERIES = [
     ],
     "note": "応募ページは商品ごとに分かれています",
     "url": "https://livepocket.jp/e/c6g_k",
-    "verified": true
-  },
-  {
-    "id": "kanabell-20261127",
-    "store": "カーナベル（通販・まとめ買取の申込者向け）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-11-27T23:59:00+09:00",
-    "result": "2026-11-30",
-    "result_how": "メールとXで発表",
-    "requirement": "カーナベルの会員が、ポケカのまとめ買取（1,000枚以上）に「事前見積りを希望する」で申し込み、カードを実際に送ると応募になる抽選（1BOX 6,000円・1人1申込）。11/27 23:59の申込分まで、先着100件に達したら終了。購入方法・発送は当選メールで案内",
-    "conditions": [
-      "会員登録",
-      "その他"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "url": "https://www.ka-nabell.com/ec/sell/pokemon/topics/rv4711onx",
     "verified": true
   },
   {
@@ -4130,6 +4022,276 @@ window.LOTTERIES = [
       "box_noshrink"
     ],
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=OwgZU1abqI",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-soyoranarita-20261204-hadou-seeker",
+    "store": "TSUTAYA BOOKSTORE そよら成田ニュータウン",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-04T21:31:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選・落選をメールで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉の店。店内に掲示されたQRコードからLivePocketで応募し、応募時にQRコードの隣に掲示された数字の入力が必要です。商品ごとに1回ずつ応募できます。BOXはシュリンクを外して渡されます。購入は12/12〜12/13に店頭で、運転免許証かマイナンバーカードで本人確認があります",
+    "note": "店頭での受け取りのみ（発送なし）",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/7tg7_",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "tsutaya-soyoranarita-20261204-30th-box",
+    "store": "TSUTAYA BOOKSTORE そよら成田ニュータウン",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-04T21:31:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選・落選をメールで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉の店。店内に掲示されたQRコードからLivePocketで応募し、応募時にQRコードの隣に掲示された数字の入力が必要です。商品ごとに1回ずつ応募できます。BOXはシュリンクを外して渡されます。購入は12/12〜12/13に店頭で、運転免許証かマイナンバーカードで本人確認があります",
+    "note": "店頭での受け取りのみ（発送なし）",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/7tg7_",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "tsutaya-soyoranarita-20261204-storm-emeralda",
+    "store": "TSUTAYA BOOKSTORE そよら成田ニュータウン",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-12-04T21:31:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選・落選をメールで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉の店。店内に掲示されたQRコードからLivePocketで応募し、応募時にQRコードの隣に掲示された数字の入力が必要です。商品ごとに1回ずつ応募できます。BOXはシュリンクを外して渡されます。購入は12/12〜12/13に店頭で、運転免許証かマイナンバーカードで本人確認があります",
+    "note": "店頭での受け取りのみ（発送なし）",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/7tg7_",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "tsutaya-soyoranarita-20261204-mega-brave",
+    "store": "TSUTAYA BOOKSTORE そよら成田ニュータウン",
+    "products": [
+      "メガブレイブ"
+    ],
+    "method": "web",
+    "start": "2026-12-04T21:31:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選・落選をメールで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉の店。店内に掲示されたQRコードからLivePocketで応募し、応募時にQRコードの隣に掲示された数字の入力が必要です。商品ごとに1回ずつ応募できます。BOXはシュリンクを外して渡されます。購入は12/12〜12/13に店頭で、運転免許証かマイナンバーカードで本人確認があります",
+    "note": "店頭での受け取りのみ（発送なし）",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/7tg7_",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "tsutaya-soyoranarita-20261204-mega-symphonia",
+    "store": "TSUTAYA BOOKSTORE そよら成田ニュータウン",
+    "products": [
+      "メガシンフォニア"
+    ],
+    "method": "web",
+    "start": "2026-12-04T21:31:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選・落選をメールで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉の店。店内に掲示されたQRコードからLivePocketで応募し、応募時にQRコードの隣に掲示された数字の入力が必要です。商品ごとに1回ずつ応募できます。BOXはシュリンクを外して渡されます。購入は12/12〜12/13に店頭で、運転免許証かマイナンバーカードで本人確認があります",
+    "note": "店頭での受け取りのみ（発送なし）",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/7tg7_",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "tsutaya-soyoranarita-20261204-munikis-zero",
+    "store": "TSUTAYA BOOKSTORE そよら成田ニュータウン",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "web",
+    "start": "2026-12-04T21:31:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選・落選をメールで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉の店。店内に掲示されたQRコードからLivePocketで応募し、応募時にQRコードの隣に掲示された数字の入力が必要です。商品ごとに1回ずつ応募できます。BOXはシュリンクを外して渡されます。購入は12/12〜12/13に店頭で、運転免許証かマイナンバーカードで本人確認があります",
+    "note": "店頭での受け取りのみ（発送なし）",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/7tg7_",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "tsutaya-soyoranarita-20261204-start-deck-100",
+    "store": "TSUTAYA BOOKSTORE そよら成田ニュータウン",
+    "products": [
+      "スタートデッキ100 バトルコレクション"
+    ],
+    "method": "web",
+    "start": "2026-12-04T21:31:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選・落選をメールで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉の店。店内に掲示されたQRコードからLivePocketで応募し、応募時にQRコードの隣に掲示された数字の入力が必要です。商品ごとに1回ずつ応募できます。購入は12/12〜12/13に店頭で、運転免許証かマイナンバーカードで本人確認があります",
+    "note": "店頭での受け取りのみ（発送なし）",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://livepocket.jp/e/7tg7_",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "tsutaya-soyoranarita-20261204-starter-set-ex-eevee",
+    "store": "TSUTAYA BOOKSTORE そよら成田ニュータウン",
+    "products": [
+      "スターターセットex イーブイ"
+    ],
+    "method": "web",
+    "start": "2026-12-04T21:31:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選・落選をメールで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉の店。店内に掲示されたQRコードからLivePocketで応募し、応募時にQRコードの隣に掲示された数字の入力が必要です。商品ごとに1回ずつ応募できます。購入は12/12〜12/13に店頭で、運転免許証かマイナンバーカードで本人確認があります",
+    "note": "店頭での受け取りのみ（発送なし）",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://livepocket.jp/e/7tg7_",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "tsutaya-soyoranarita-20261204-starter-set-ex-zoroark",
+    "store": "TSUTAYA BOOKSTORE そよら成田ニュータウン",
+    "products": [
+      "スターターセットex ゾロア＆ゾロアーク"
+    ],
+    "method": "web",
+    "start": "2026-12-04T21:31:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選・落選をメールで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉の店。店内に掲示されたQRコードからLivePocketで応募し、応募時にQRコードの隣に掲示された数字の入力が必要です。商品ごとに1回ずつ応募できます。購入は12/12〜12/13に店頭で、運転免許証かマイナンバーカードで本人確認があります",
+    "note": "店頭での受け取りのみ（発送なし）",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://livepocket.jp/e/7tg7_",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "tsutaya-soyoranarita-20261204-starter-set-ex-nyaoha",
+    "store": "TSUTAYA BOOKSTORE そよら成田ニュータウン",
+    "products": [
+      "スターターセットex ニャオハ＆マスカーニャ"
+    ],
+    "method": "web",
+    "start": "2026-12-04T21:31:00+09:00",
+    "end": "2026-12-06T22:00:00+09:00",
+    "result": "2026-12-10",
+    "result_how": "当選・落選をメールで連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-13",
+    "requirement": "千葉の店。店内に掲示されたQRコードからLivePocketで応募し、応募時にQRコードの隣に掲示された数字の入力が必要です。商品ごとに1回ずつ応募できます。購入は12/12〜12/13に店頭で、運転免許証かマイナンバーカードで本人確認があります",
+    "note": "店頭での受け取りのみ（発送なし）",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://livepocket.jp/e/7tg7_",
+    "same_page": true,
     "verified": true
   }
 ];
