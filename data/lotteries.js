@@ -8,8 +8,29 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-06T12:30:00+09:00";
+window.SITE_UPDATED = "2026-12-06T12:40:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "bookoff-aeonmallnarita-20261206",
+    "store": "BOOKOFF イオンモール成田店",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-10T23:59:00+09:00",
+    "result": "2026-12-11",
+    "result_how": "当選者だけに X の DM で連絡",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-15",
+    "requirement": "お店の X の抽選の投稿から応募する。千葉県のイオンモール成田店での店頭販売",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "url": "https://x.com/bookoff_20381/status/2129386857163358528",
+    "verified": false
+  },
   {
     "id": "cardlabo-ikebukuro-20261205-30th-box",
     "store": "カードラボ池袋店",
