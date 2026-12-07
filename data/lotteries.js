@@ -8,8 +8,71 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-07T00:15:00+09:00";
+window.SITE_UPDATED = "2026-12-07T11:13:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "aeon-20261208-munikis-zero",
+    "store": "イオンスタイルオンライン",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "web",
+    "start": "2026-12-08T11:00:00+09:00",
+    "end": "2026-12-09T23:59:00+09:00",
+    "result": "2026-12-14T12:00:00+09:00",
+    "buy_start": "2026-12-14T12:00:00+09:00",
+    "buy_end": "2026-12-15T23:59:00+09:00",
+    "requirement": "イオンスタイルオンラインの抽選ページから応募。再販分で、12月28日以降に順次出荷予定",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
+    "same_page": true,
+    "verified": false
+  },
+  {
+    "id": "aeon-20261208-ninja-spinner",
+    "store": "イオンスタイルオンライン",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": "2026-12-08T11:00:00+09:00",
+    "end": "2026-12-09T23:59:00+09:00",
+    "result": "2026-12-14T12:00:00+09:00",
+    "buy_start": "2026-12-14T12:00:00+09:00",
+    "buy_end": "2026-12-15T23:59:00+09:00",
+    "requirement": "イオンスタイルオンラインの抽選ページから応募。再販分で、12月28日以降に順次出荷予定",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
+    "same_page": true,
+    "verified": false
+  },
+  {
+    "id": "aeon-20261208-hadou-seeker",
+    "store": "イオンスタイルオンライン",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-08T11:00:00+09:00",
+    "end": "2026-12-09T23:59:00+09:00",
+    "result": "2026-12-14T12:00:00+09:00",
+    "buy_start": "2026-12-14T12:00:00+09:00",
+    "buy_end": "2026-12-15T23:59:00+09:00",
+    "requirement": "イオンスタイルオンラインの抽選ページから応募。再販分で、12月28日以降に順次出荷予定",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
+    "same_page": true,
+    "verified": false
+  },
   {
     "id": "trecaocean-20261206",
     "store": "トレカオーシャン",
