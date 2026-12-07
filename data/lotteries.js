@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-07T16:57:00+09:00";
+window.SITE_UPDATED = "2026-12-07T16:59:00+09:00";
 window.LOTTERIES = [
   {
     "id": "amiami-rakuten-20261207-starter-set-ex",
@@ -2032,6 +2032,44 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "itoyokado-20261211-30th-box",
+    "store": "イトーヨーカドー・アリオ（一部店舗・店頭QR）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "store",
+    "start": "2026-12-11T00:00:00+09:00",
+    "end": "2026-12-13T23:59:00+09:00",
+    "requirement": "店頭に掲示されたQRコードを読み込み、LivePocketから応募する抽選。対象店舗と実際の受付時間は各店の掲示で確認してください",
+    "buy_start": "2027-01-02",
+    "buy_end": "2027-01-04",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "itoyokado-20261211-storm-emeralda",
+    "store": "イトーヨーカドー・アリオ（一部店舗・店頭QR）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "store",
+    "start": "2026-12-11T00:00:00+09:00",
+    "end": "2026-12-13T23:59:00+09:00",
+    "requirement": "店頭に掲示されたQRコードを読み込み、LivePocketから応募する抽選。対象店舗と実際の受付時間は各店の掲示で確認してください",
+    "buy_start": "2027-01-02",
+    "buy_end": "2027-01-04",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
     "url": null,
     "verified": false
   },
