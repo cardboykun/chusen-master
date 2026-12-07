@@ -47,5 +47,7 @@ window.PRODUCTS = [
   { slug: "hakunetsu-arcana", name: "白熱のアルカナ", kind: "強化拡張パック", release: null, price: null,
     keys: ["白熱のアルカナ"], article: null, colors: ["#1e3a8a", "#f87171"] },
   { slug: "pokemon-151", name: "ポケモンカード151", kind: "強化拡張パック", release: null, price: null,
-    keys: ["ポケモンカード151"], article: null, colors: ["#7f1d1d", "#f59e0b"] }
+    keys: ["ポケモンカード151"], article: null, colors: ["#7f1d1d", "#f59e0b"] },
+  { slug: "black-bolt", name: "ブラックボルト", kind: "拡張パック", release: null, price: null,
+    keys: ["ブラックボルト"], article: null, colors: ["#09090b", "#3b82f6"] }
 ];

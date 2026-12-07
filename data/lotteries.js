@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-07T16:59:00+09:00";
+window.SITE_UPDATED = "2026-12-07T19:39:00+09:00";
 window.LOTTERIES = [
   {
     "id": "amiami-rakuten-20261207-starter-set-ex",
@@ -3304,6 +3304,28 @@ window.LOTTERIES = [
       "box_shrink"
     ],
     "url": "https://pokemon.fukufukutoreka.com/lottery/33",
+    "verified": true
+  },
+  {
+    "id": "fukufukutoreka-20261207",
+    "store": "福福トレカ 通販店",
+    "products": [
+      "ブラックボルト"
+    ],
+    "method": "web",
+    "start": "2026-12-07T00:00:00+09:00",
+    "end": "2026-12-13T23:59:00+09:00",
+    "result": "2026-12-14",
+    "buy_end": "2026-12-17T23:59:00+09:00",
+    "requirement": "通販店の会員ログインが必要で、購入履歴が1回以上ある人が対象（初めての人は最初の注文の発送後から参加可）。ほかの商品との同時購入は不可。送料は別。同じ住所・同じ名義の重複注文はキャンセル。当選後は12/17 23:59までに購入",
+    "conditions": [
+      "会員登録",
+      "購入実績"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://pokemon.fukufukutoreka.com/lottery/34",
     "verified": true
   },
   {
