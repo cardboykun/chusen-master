@@ -875,3 +875,20 @@ body{background:var(--bg);letter-spacing:.01em}
 .amz-mini-t small{font-size:.72rem;font-weight:800;color:var(--accent)}
 .amz-mini-note{margin:4px 0 0;font-size:.7rem;color:var(--muted);line-height:1.5}
 @media (max-width:600px){.amz-mini-row a{width:160px}}
+
+/* カード一覧の見出しの欄（2026-12-07 持ち主の希望。数字が下からぴゅっと出て数え上がる＝cardlist.HERO_JS） */
+.cl-hero{text-align:center;padding:18px 0 8px}
+.cl-hero-title{font-size:clamp(1.6rem,6vw,2.6rem);font-weight:900;line-height:1.3;margin:0 0 10px;letter-spacing:.02em}
+.cl-hero-title em{font-style:normal;color:var(--brand)}
+.cl-hero-lead{margin:0 auto 18px;max-width:640px;color:var(--muted);font-size:.9rem;line-height:1.7}
+.cl-hero br.sp{display:none}
+.cl-stats{list-style:none;margin:0;padding:0;display:flex;justify-content:center;flex-wrap:wrap;gap:8px 32px}
+.cl-stats li{display:flex;flex-direction:column;align-items:center;min-width:84px}
+.cl-stats b{font-size:clamp(1.4rem,5vw,1.9rem);font-weight:900;line-height:1.2;font-variant-numeric:tabular-nums}
+.cl-stats b .cl-num{color:var(--ink,#1d1d22)}
+.cl-stats small{font-size:.72rem;color:var(--muted)}
+.cl-anim .cl-hero-title,.cl-anim .cl-hero-lead,.cl-anim .cl-stats li{opacity:0;transform:translateY(18px)}
+.cl-anim.cl-in .cl-hero-title,.cl-anim.cl-in .cl-hero-lead,.cl-anim.cl-in .cl-stats li{opacity:1;transform:none;transition:opacity .5s ease,transform .6s cubic-bezier(.2,1.4,.4,1)}
+.cl-anim.cl-in .cl-hero-lead{transition-delay:.1s}
+.cl-anim.cl-in .cl-stats li{transition-delay:calc(.25s + var(--i)*.1s)}
+@media (max-width:600px){.cl-hero br.sp{display:inline}.cl-stats{gap:10px 18px}.cl-stats li{min-width:70px}}
