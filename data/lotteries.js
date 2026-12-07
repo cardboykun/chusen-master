@@ -8,8 +8,23 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-07T15:21:00+09:00";
+window.SITE_UPDATED = "2026-12-07T16:57:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "amiami-rakuten-20261207-starter-set-ex",
+    "store": "あみあみ 楽天市場店",
+    "products": [
+      "スターターセットex イーブイ"
+    ],
+    "method": "web",
+    "start": "2026-12-07T16:53:00+09:00",
+    "end": null,
+    "requirement": "抽選ではなく先着販売（なくなり次第終了）。楽天市場の商品ページで「スターターセットex イーブイex」の再販分を購入",
+    "conditions": null,
+    "forms": [],
+    "url": "https://item.rakuten.co.jp/amiami/card-00032952-s003/",
+    "verified": false
+  },
   {
     "id": "bunkyodo-minamiosawa-20261207-30th-box",
     "store": "文教堂書店 南大沢店",
