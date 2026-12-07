@@ -8,8 +8,58 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-07T11:13:00+09:00";
+window.SITE_UPDATED = "2026-12-07T15:21:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "bunkyodo-minamiosawa-20261207-30th-box",
+    "store": "文教堂書店 南大沢店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "web",
+    "start": "2026-12-07T14:00:00+09:00",
+    "end": "2026-12-13T21:00:00+09:00",
+    "result": "2026-12-14",
+    "result_how": "12月14日〜16日に発表予定",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-20",
+    "requirement": "LivePocketで応募。店頭で配るシリアルコードが必要（1人1枚）。受取は東京都八王子市の南大沢店で本人のみ（本人確認あり・代理不可）。販売時にシュリンクを外して渡される",
+    "note": "1人1回まで・1BOX",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/ghwur",
+    "verified": true
+  },
+  {
+    "id": "bunkyodo-minamiosawa-20261207-start-deck-100",
+    "store": "文教堂書店 南大沢店",
+    "products": [
+      "スタートデッキ100 バトルコレクション"
+    ],
+    "method": "web",
+    "start": "2026-12-07T14:00:00+09:00",
+    "end": "2026-12-13T21:00:00+09:00",
+    "result": "2026-12-14",
+    "result_how": "12月14日〜16日に発表予定",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-20",
+    "requirement": "LivePocketで応募。店頭で配るシリアルコードが必要（1人1枚）。受取は東京都八王子市の南大沢店で本人のみ（本人確認あり・代理不可）。販売時にシュリンクやテープを外して渡される",
+    "note": "1人1回まで・1個",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [],
+    "url": "https://livepocket.jp/e/my4kc",
+    "verified": true
+  },
   {
     "id": "aeon-20261208-munikis-zero",
     "store": "イオンスタイルオンライン",
