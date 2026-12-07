@@ -49,5 +49,9 @@ window.PRODUCTS = [
   { slug: "pokemon-151", name: "ポケモンカード151", kind: "強化拡張パック", release: null, price: null,
     keys: ["ポケモンカード151"], article: null, colors: ["#7f1d1d", "#f59e0b"] },
   { slug: "black-bolt", name: "ブラックボルト", kind: "拡張パック", release: null, price: null,
-    keys: ["ブラックボルト"], article: null, colors: ["#09090b", "#3b82f6"] }
+    keys: ["ブラックボルト"], article: null, colors: ["#09090b", "#3b82f6"] },
+  { slug: "starter-set-mega-gengar", name: "スターターセットMEGA メガゲンガーex", kind: "デッキ", release: "2025-09-05", price: "1,800円",
+    keys: ["スターターセットMEGA メガゲンガーex"], article: null, colors: ["#3b0764", "#c084fc"] },
+  { slug: "special-card-set-mega-gallade", name: "スペシャルカードセット メガエルレイドex", kind: "カードセット", release: "2026-01-23", price: "1,980円",
+    keys: ["スペシャルカードセット メガエルレイドex"], article: null, colors: ["#064e3b", "#6ee7b7"] }
 ];

@@ -8,8 +8,42 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-07T19:39:00+09:00";
+window.SITE_UPDATED = "2026-12-08T08:32:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "rakutenbooks-20261208-starter-mega-gengar",
+    "store": "楽天ブックス",
+    "products": [
+      "スターターセットMEGA メガゲンガーex"
+    ],
+    "method": "web",
+    "start": "2026-12-08T08:26:00+09:00",
+    "end": null,
+    "requirement": "抽選ではなく先着販売（なくなり次第終了）。「スペシャルカードセット メガエルレイドex」とのセット商品（税込3,780円・送料無料）として購入",
+    "conditions": null,
+    "forms": [
+      "set"
+    ],
+    "url": "https://books.rakuten.co.jp/rb/18647529/",
+    "verified": true
+  },
+  {
+    "id": "rakutenbooks-20261208-cardset-mega-gallade",
+    "store": "楽天ブックス",
+    "products": [
+      "スペシャルカードセット メガエルレイドex"
+    ],
+    "method": "web",
+    "start": "2026-12-08T08:26:00+09:00",
+    "end": null,
+    "requirement": "抽選ではなく先着販売（なくなり次第終了）。「スターターセットMEGA メガゲンガーex」とのセット商品（税込3,780円・送料無料）として購入",
+    "conditions": null,
+    "forms": [
+      "set"
+    ],
+    "url": "https://books.rakuten.co.jp/rb/18647529/",
+    "verified": true
+  },
   {
     "id": "amiami-rakuten-20261207-starter-set-ex",
     "store": "あみあみ 楽天市場店",
