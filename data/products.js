@@ -7,7 +7,10 @@ window.PRODUCTS = [
   { slug: "hadou-seeker", name: "ハドウシーカー", kind: "拡張パック", release: "2026-11-27", price: "1パック200円",
     keys: ["ハドウシーカー"], article: "hadou-seeker", colors: ["#1e3a8a", "#0ea5e9"] },
   { slug: "30th-celebration", name: "30th CELEBRATION", kind: "拡張パック", release: "2026-09-16", price: "1パック360円",
-    keys: ["30th CELEBRATION", "30th CELEBRATION BOX", "30th CELEBRATION カードセット", "30th CELEBRATION カードセット フシギダネ・ヒトカゲ・ゼニガメ", "30th CELEBRATION カードセット チコリータ・ヒノアラシ・ワニノコ", "30th CELEBRATION カードセット キモリ・アチャモ・ミズゴロウ", "30th CELEBRATION カードセット ナエトル・ヒコザル・ポッチャマ", "30th CELEBRATION カードセット ツタージャ・ポカブ・ミジュマル", "30th CELEBRATION カードセット ハリマロン・フォッコ・ケロマツ", "30th CELEBRATION カードセット モクロー・ニャビー・アシマリ", "30th CELEBRATION カードセット サルノリ・ヒバニー・メッソン", "30th CELEBRATION カードセット ニャオハ・ホゲータ・クワッス"], article: "30th-celebration-lottery", colors: ["#7c2d12", "#f59e0b"] },
+    keys: ["30th CELEBRATION", "30th CELEBRATION BOX"], article: "30th-celebration-lottery", colors: ["#7c2d12", "#f59e0b"] },
+  // 2026-12-08 持ち主の希望で、カードセット（9種セット・1種ずつ）を BOX・パックと別の商品ページに分けた
+  { slug: "30th-cardset", name: "30th CELEBRATION カードセット", kind: "カードセット", release: "2026-10-16", price: "各1,200円（9種セット10,800円）",
+    keys: ["30th CELEBRATION カードセット", "30th CELEBRATION カードセット フシギダネ・ヒトカゲ・ゼニガメ", "30th CELEBRATION カードセット チコリータ・ヒノアラシ・ワニノコ", "30th CELEBRATION カードセット キモリ・アチャモ・ミズゴロウ", "30th CELEBRATION カードセット ナエトル・ヒコザル・ポッチャマ", "30th CELEBRATION カードセット ツタージャ・ポカブ・ミジュマル", "30th CELEBRATION カードセット ハリマロン・フォッコ・ケロマツ", "30th CELEBRATION カードセット モクロー・ニャビー・アシマリ", "30th CELEBRATION カードセット サルノリ・ヒバニー・メッソン", "30th CELEBRATION カードセット ニャオハ・ホゲータ・クワッス"], article: null, colors: ["#c2410c", "#65a30d"] },
   { slug: "30th-premium-deck-espeon-umbreon", name: "プレミアムデッキセット エーフィ・ブラッキー", kind: "30th デッキ", release: "2026-09-16", price: "6,200円",
     keys: ["30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"], article: "30th-premium-deck-lottery", colors: ["#312e81", "#c026d3"] },
   { slug: "30th-futuristic-box", name: "FUTURISTIC BOX", kind: "30th 記念BOX", release: "2026-09-16", price: "27,500円",
