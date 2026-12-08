@@ -8,8 +8,86 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-08T14:36:00+09:00";
+window.SITE_UPDATED = "2026-12-08T14:46:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "cardbox-funabashi-20261208-storm-emeralda",
+    "store": "カードボックス 船橋駅前店",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-12-08T00:00:00+09:00",
+    "end": "2026-12-11T23:59:00+09:00",
+    "result": "2026-12-12T18:00:00+09:00",
+    "result_how": "応募結果の確認ページで自分で確認（個別の連絡はなし）",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-16",
+    "requirement": "千葉・船橋のカードショップ。1BOXの購入権利の抽選で、応募は3商品のうち1つだけ。会員番号が220で始まるお店の会員カードが必要。当選番号・本人確認書類・会員カードを持って店頭で購入。支払いは現金のみ。受け渡し時にシュリンクは外される。当選して買わないと今後の抽選に応募できなくなる",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=lkbKN1mOeu",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "cardbox-funabashi-20261208-munikis-zero",
+    "store": "カードボックス 船橋駅前店",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "web",
+    "start": "2026-12-08T00:00:00+09:00",
+    "end": "2026-12-11T23:59:00+09:00",
+    "result": "2026-12-12T18:00:00+09:00",
+    "result_how": "応募結果の確認ページで自分で確認（個別の連絡はなし）",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-16",
+    "requirement": "千葉・船橋のカードショップ。1BOXの購入権利の抽選で、応募は3商品のうち1つだけ。会員番号が220で始まるお店の会員カードが必要。当選番号・本人確認書類・会員カードを持って店頭で購入。支払いは現金のみ。受け渡し時にシュリンクは外される。当選して買わないと今後の抽選に応募できなくなる",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=lkbKN1mOeu",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "cardbox-funabashi-20261208-ninja-spinner",
+    "store": "カードボックス 船橋駅前店",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": "2026-12-08T00:00:00+09:00",
+    "end": "2026-12-11T23:59:00+09:00",
+    "result": "2026-12-12T18:00:00+09:00",
+    "result_how": "応募結果の確認ページで自分で確認（個別の連絡はなし）",
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-16",
+    "requirement": "千葉・船橋のカードショップ。1BOXの購入権利の抽選で、応募は3商品のうち1つだけ。会員番号が220で始まるお店の会員カードが必要。当選番号・本人確認書類・会員カードを持って店頭で購入。支払いは現金のみ。受け渡し時にシュリンクは外される。当選して買わないと今後の抽選に応募できなくなる",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=lkbKN1mOeu",
+    "same_page": true,
+    "verified": true
+  },
   {
     "id": "rakutenbooks-20261211-special-deck-mega",
     "store": "楽天ブックス",
