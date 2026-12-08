@@ -8,8 +8,28 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-08T14:46:00+09:00";
+window.SITE_UPDATED = "2026-12-08T14:55:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "rakutenbooks-20261211-hadou-seeker",
+    "store": "楽天ブックス",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-11T10:00:00+09:00",
+    "end": "2026-12-14T09:59:00+09:00",
+    "buy_start": "2026-12-25T10:00:00+09:00",
+    "buy_end": "2026-12-29T23:59:00+09:00",
+    "result_how": "12月25日までにメールで連絡",
+    "requirement": "楽天ブックスの商品ページから応募・商品は郵送で受け取り",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://books.rakuten.co.jp/rb/18664603/",
+    "verified": false
+  },
   {
     "id": "cardbox-funabashi-20261208-storm-emeralda",
     "store": "カードボックス 船橋駅前店",
