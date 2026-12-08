@@ -875,6 +875,17 @@ body{background:var(--bg);letter-spacing:.01em}
 .amz-mini-t small{font-size:.72rem;font-weight:800;color:var(--accent)}
 .amz-mini-note{margin:4px 0 0;font-size:.7rem;color:var(--muted);line-height:1.5}
 @media (max-width:600px){.amz-mini-row a{width:160px}}
+/* 小さな欄の「👆 横にスライドできます」（2026-12-08 持ち主の希望。トップと同じ合図。パソコンでも、はみ出すときだけ出す） */
+.amz-mini .amz-hint{display:flex;align-items:center;gap:6px;margin:0 0 6px;font-size:.78rem;font-weight:700;color:var(--muted)}
+.amz-mini .amz-hint[hidden]{display:none}
+.amz-mini .amz-hand{display:inline-block;animation:amz-hand 1.6s ease-in-out infinite}
+.amz-mini .amz-pos{margin-left:auto;font-family:var(--font-num);font-variant-numeric:tabular-nums}
+.amz-mini .amz-pos b{color:var(--accent)}
+.amz-mini.is-swiped .amz-hand{animation:none;opacity:.5}
+.amz-mini-row.amz-peek>li{animation:amz-peek 1.4s ease-in-out .3s 2}
+@media (prefers-reduced-motion:reduce){.amz-mini .amz-hand,.amz-mini-row.amz-peek>li{animation:none!important}}
+/* カード一覧の「引いたカードを守る」（Amazon のサプライ）も同じ小さな横スライドの形 */
+.cl-supply{margin:18px 0}
 
 /* カード一覧の見出しの欄（2026-12-07 持ち主の希望。数字が下からぴゅっと出て数え上がる＝cardlist.HERO_JS） */
 .cl-hero{text-align:center;padding:18px 0 8px}
