@@ -8,8 +8,123 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-08T08:32:00+09:00";
+window.SITE_UPDATED = "2026-12-08T12:10:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "shimamura-20261208-30th-box",
+    "store": "しまむら（しまむらパーク）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "app",
+    "start": "2026-12-08T13:00:00+09:00",
+    "end": "2026-12-13T23:00:00+09:00",
+    "requirement": "しまむらパークアプリから応募",
+    "result": "2026-12-14",
+    "buy_start": "2026-12-14T12:00:00+09:00",
+    "buy_end": "2026-12-19T23:00:00+09:00",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.shop-shimamura.com/disp/itemlist/?q=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0",
+    "verified": false
+  },
+  {
+    "id": "shimamura-20261208-hadou-seeker",
+    "store": "しまむら（しまむらパーク）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "app",
+    "start": "2026-12-08T13:00:00+09:00",
+    "end": "2026-12-13T23:00:00+09:00",
+    "requirement": "しまむらパークアプリから応募",
+    "result": "2026-12-14",
+    "buy_start": "2026-12-14T12:00:00+09:00",
+    "buy_end": "2026-12-19T23:00:00+09:00",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.shop-shimamura.com/disp/itemlist/?q=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0",
+    "verified": false
+  },
+  {
+    "id": "shimamura-20261208-storm-emeralda",
+    "store": "しまむら（しまむらパーク）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "app",
+    "start": "2026-12-08T13:00:00+09:00",
+    "end": "2026-12-13T23:00:00+09:00",
+    "requirement": "しまむらパークアプリから応募",
+    "result": "2026-12-14",
+    "buy_start": "2026-12-14T12:00:00+09:00",
+    "buy_end": "2026-12-19T23:00:00+09:00",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.shop-shimamura.com/disp/itemlist/?q=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0",
+    "verified": false
+  },
+  {
+    "id": "shimamura-20261208-ninja-spinner",
+    "store": "しまむら（しまむらパーク）",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "app",
+    "start": "2026-12-08T13:00:00+09:00",
+    "end": "2026-12-13T23:00:00+09:00",
+    "requirement": "しまむらパークアプリから応募",
+    "result": "2026-12-14",
+    "buy_start": "2026-12-14T12:00:00+09:00",
+    "buy_end": "2026-12-19T23:00:00+09:00",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.shop-shimamura.com/disp/itemlist/?q=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0",
+    "verified": false
+  },
+  {
+    "id": "shimamura-20261208-munikis-zero",
+    "store": "しまむら（しまむらパーク）",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "app",
+    "start": "2026-12-08T13:00:00+09:00",
+    "end": "2026-12-13T23:00:00+09:00",
+    "requirement": "しまむらパークアプリから応募",
+    "result": "2026-12-14",
+    "buy_start": "2026-12-14T12:00:00+09:00",
+    "buy_end": "2026-12-19T23:00:00+09:00",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://www.shop-shimamura.com/disp/itemlist/?q=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0",
+    "verified": false
+  },
   {
     "id": "rakutenbooks-20261208-starter-mega-gengar",
     "store": "楽天ブックス",
