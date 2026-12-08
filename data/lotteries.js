@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-08T14:55:00+09:00";
+window.SITE_UPDATED = "2026-12-08T22:50:00+09:00";
 window.LOTTERIES = [
   {
     "id": "rakutenbooks-20261211-hadou-seeker",
@@ -669,6 +669,28 @@ window.LOTTERIES = [
     "conditions": null,
     "forms": [],
     "url": "https://livepocket.jp/e/w942r",
+    "verified": true
+  },
+  {
+    "id": "bookoff-ikebukurosunshine60-20261208-30th-premium-deck",
+    "store": "ブックオフ 池袋サンシャイン60通り店",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-17T23:59:00+09:00",
+    "result": "2026-12-18",
+    "result_how": "当選者に X の DM で連絡",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-20",
+    "requirement": "お店の公式 X をフォローして抽選の投稿をリポストすると応募。購入は店頭のみで、レジで X の ID と当選の DM を提示（スクリーンショット・印刷は不可）。購入期限を過ぎるとキャンセル扱い",
+    "note": "1人1つまで。重複の申し込みは無効",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "url": "https://x.com/SS60_ikebukuo/status/2130264464905970023",
     "verified": true
   },
   {
