@@ -87,7 +87,9 @@
     box.innerHTML = todayHtml(today, now);
     box.querySelectorAll("details").forEach((d) => { if (opened.has(d.dataset.k)) d.open = true; });
 
-    const tiles = allProducts(now).map((p) => tile(p, now));
+    // デッキ・セット商品・福袋はトップに出さない（2026-12-08 持ち主の希望。build_pages.on_top と**両方そろえる**）
+    const onTop = (p) => p.top !== false && !["福袋"].some((w) => (p.name || "").includes(w));
+    const tiles = allProducts(now).filter(onTop).map((p) => tile(p, now));
     tiles.sort((a, b) => (b.active > 0) - (a.active > 0));
     $("#product-grid").innerHTML = tiles.map((t) => t.html).join("");
     syncWatchButtons();
