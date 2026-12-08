@@ -43,6 +43,9 @@
         var div = $("div", li);
         if (div) div.insertAdjacentHTML("beforeend", '<span class="cl-have">✓ 持ってる ' + n + " / " + li.dataset.total + "種</span>");
       });
+      // 登録が無いときは「持ってるカード」の欄ごと隠す（2026-12-08 持ち主の希望。HTML でも最初は hidden）
+      var sec = $("#cl-owned");
+      if (sec) sec.hidden = !total || !D;
       if (!all || !D) return;
       if (!total) { all.innerHTML = hint0; box.innerHTML = ""; fold(); return; }
       var setOrder = Object.keys(D.sets), money = 0;
