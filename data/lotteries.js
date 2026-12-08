@@ -8,8 +8,123 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-08T12:40:34+09:00";
+window.SITE_UPDATED = "2026-12-08T14:27:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "rakutenbooks-20261211-30th-cardset",
+    "store": "楽天ブックス",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "web",
+    "start": "2026-12-11T10:00:00+09:00",
+    "end": "2026-12-14T09:59:00+09:00",
+    "buy_start": "2026-12-25T10:00:00+09:00",
+    "buy_end": "2026-12-29T23:59:00+09:00",
+    "result_how": "販売開始日までに当落をメールで連絡",
+    "requirement": "楽天ブックスの商品ページから応募・楽天会員限定（住所登録が必要）・1人1個まで・対象商品を過去に楽天ブックスで買った人は無効・当選はいずれか1商品のみ・支払いはクレジットカードのみ・9種セットの再販",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://books.rakuten.co.jp/rb/18595457/",
+    "verified": true
+  },
+  {
+    "id": "rakutenbooks-20261211-30th-box",
+    "store": "楽天ブックス",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-11T10:00:00+09:00",
+    "end": "2026-12-14T09:59:00+09:00",
+    "buy_start": "2026-12-25T10:00:00+09:00",
+    "buy_end": "2026-12-29T23:59:00+09:00",
+    "result_how": "販売開始日までに当落をメールで連絡",
+    "requirement": "楽天ブックスの商品ページから応募・楽天会員限定（住所登録が必要）・1人1個まで・対象商品を過去に楽天ブックスで買った人は無効・当選はいずれか1商品のみ・支払いはクレジットカードのみ・再販",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://books.rakuten.co.jp/rb/18595282/",
+    "verified": true
+  },
+  {
+    "id": "rakutenbooks-20261211-storm-emeralda",
+    "store": "楽天ブックス",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-12-11T10:00:00+09:00",
+    "end": "2026-12-14T09:59:00+09:00",
+    "buy_start": "2026-12-25T10:00:00+09:00",
+    "buy_end": "2026-12-29T23:59:00+09:00",
+    "result_how": "販売開始日までに当落をメールで連絡",
+    "requirement": "楽天ブックスの商品ページから応募・楽天会員限定（住所登録が必要）・1人1個まで・対象商品を過去に楽天ブックスで買った人は無効・当選はいずれか1商品のみ・支払いはクレジットカードのみ・再販",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://books.rakuten.co.jp/rb/18537078/",
+    "verified": true
+  },
+  {
+    "id": "rakutenbooks-20261211-ninja-spinner",
+    "store": "楽天ブックス",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": "2026-12-11T10:00:00+09:00",
+    "end": "2026-12-14T09:59:00+09:00",
+    "buy_start": "2026-12-25T10:00:00+09:00",
+    "buy_end": "2026-12-29T23:59:00+09:00",
+    "result_how": "販売開始日までに当落をメールで連絡",
+    "requirement": "楽天ブックスの商品ページから応募・楽天会員限定（住所登録が必要）・1人1個まで・対象商品を過去に楽天ブックスで買った人は無効・当選はいずれか1商品のみ・支払いはクレジットカードのみ・再販",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://books.rakuten.co.jp/rb/18460920/",
+    "verified": true
+  },
+  {
+    "id": "rakutenbooks-20261211-munikis-zero",
+    "store": "楽天ブックス",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "web",
+    "start": "2026-12-11T10:00:00+09:00",
+    "end": "2026-12-14T09:59:00+09:00",
+    "buy_start": "2026-12-25T10:00:00+09:00",
+    "buy_end": "2026-12-29T23:59:00+09:00",
+    "result_how": "販売開始日までに当落をメールで連絡",
+    "requirement": "楽天ブックスの商品ページから応募・楽天会員限定（住所登録が必要）・1人1個まで・対象商品を過去に楽天ブックスで買った人は無効・当選はいずれか1商品のみ・支払いはクレジットカードのみ・再販",
+    "conditions": [
+      "会員登録",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://books.rakuten.co.jp/rb/18401985/",
+    "verified": true
+  },
   {
     "id": "biccamera-kagoshima-20261208-30th-box",
     "store": "ビックカメラ 鹿児島中央駅店",
