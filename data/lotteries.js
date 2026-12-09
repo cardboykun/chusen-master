@@ -8,8 +8,29 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-09T12:50:00+09:00";
+window.SITE_UPDATED = "2026-12-09T14:00:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "tsutaya-fuchu-ekimae-20261209",
+    "store": "TSUTAYA 府中駅前店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-11T23:59:00+09:00",
+    "result": "2026-12-12",
+    "result_how": "DMで連絡",
+    "requirement": "東京・府中駅前のお店の抽選販売。お店のXの投稿から応募。12/11まで受付、当選連絡は12/12にDM、購入は当選発表から12/18まで",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "url": "https://x.com/ttc_fuchu/status/2130518686838685725",
+    "verified": true,
+    "buy_start": "2026-12-12",
+    "buy_end": "2026-12-18"
+  },
   {
     "id": "hokkokushorin-tatsunokuchi-20261206",
     "store": "北国書林 辰口店",
