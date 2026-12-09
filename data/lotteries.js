@@ -8,8 +8,26 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-09T23:20:00+09:00";
+window.SITE_UPDATED = "2026-12-10T01:55:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "cardstadium-shuri-20261210",
+    "store": "カードスタジアム 首里店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "web",
+    "start": "2026-12-10T01:47:00+09:00",
+    "end": "2026-12-11T23:59:00+09:00",
+    "result": "2026-12-15",
+    "requirement": "LivePocketの抽選受付ページから応募。12/18再販売分。購入は店舗で",
+    "conditions": null,
+    "forms": [],
+    "url": "https://livepocket.jp/e/1hktw",
+    "verified": true,
+    "buy_start": "2026-12-18",
+    "buy_end": "2026-12-21"
+  },
   {
     "id": "tsutaya-fuchu-ekimae-20261209",
     "store": "TSUTAYA 府中駅前店",
