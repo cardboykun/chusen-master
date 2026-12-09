@@ -106,6 +106,49 @@
     return `<details class="req-more"><summary><span class="req-short">${esc(s.slice(0, REQ_HEAD).join(""))}…</span><span class="req-btn"></span></summary><p class="req">${esc(t)}</p></details>`;
   }
 
+  // 「応募の前に確認」（build_pages.guide_html と両方そろえる。2026-12-09）。開いたものは描き直しでも開いたまま
+  const HOW = { web: "Webの応募フォームから申し込む抽選", app: "お店のアプリから申し込む抽選",
+    store: "お店で応募用紙・QRコードなどから申し込む抽選", x: "お店のXのフォロー・リポストなどで申し込む抽選",
+    invite: "招待を申し込み、招待された人だけが買える販売" };
+  const RE_DELIV = /配送|発送|郵送|宅配|お届け/;
+  const RE_SHOP = /店頭で(?:購入|受け?取|お受け?取)|店舗で(?:購入|受け?取)|来店|店頭受け?取|店舗受け?取/;
+  const receiveOf = (l) => {
+    const t = l.requirement || "", d = RE_DELIV.test(t), s = RE_SHOP.test(t);
+    if (d && s) return "店頭受け取り・配送のどちらか（告知で確認）";
+    if (d || l.method === "invite") return "配送";
+    if (s) return "お店で購入・受け取り";
+    return "告知で確認";
+  };
+  const cautionsOf = (l) => {
+    const c = l.conditions || [], out = [];
+    if (c.includes("購入実績")) out.push("決まった期間の購入実績が要ります。対象の期間と金額を告知で確かめましょう");
+    if (c.includes("本人確認")) out.push("購入のときに身分証などで本人確認があります。応募の名前と同じ身分証を用意しましょう");
+    if (l.method === "app" || c.includes("アプリ")) out.push("アプリのログインと会員番号の登録を、受付が始まる前に済ませておくと安心です");
+    if (l.method === "x" || c.includes("SNS")) out.push("フォローなどの条件と、当選の連絡（DM）を受け取れる設定かを確かめましょう");
+    if (l.method === "store") out.push("応募できるのはお店の営業時間内のことが多いので、行ける日を先に決めておきましょう");
+    if ((l.forms || []).includes("box_noshrink")) out.push("BOXはシュリンクを外して渡されます");
+    out.push("同じ人の重複応募は無効になることが多いので、1人1回にしましょう");
+    return out;
+  };
+  const HIST = PAGES.hist || {};
+  const openGuides = new Set();
+  document.addEventListener("toggle", (e) => {
+    const d = e.target;
+    if (!(d instanceof HTMLDetailsElement) || !d.classList.contains("guide-box") || !d.dataset.id) return;
+    if (d.open) openGuides.add(d.dataset.id); else openGuides.delete(d.dataset.id);
+  }, true);
+  function guideHtml(l, st) {
+    if (st === "closed") return "";
+    const c = l.conditions;
+    const member = c == null ? "告知で確認" : c.includes("会員登録") ? "必要" : c.length === 0 ? "不要（告知に記載なし）" : "告知に記載なし";
+    const s = storeOf(l), n = s ? HIST[s.slug] || 0 : 0;
+    const past = s && n ? `<a href="${BASE}stores/${s.slug}.html">この店の抽選の記録 ${n}回 →</a>` : "この店の抽選の記録はまだありません";
+    const rows = [["会員登録", esc(member)], ["抽選の方式", esc(HOW[l.method] || l.method)], ["受け取り", esc(receiveOf(l))], ["過去の抽選", past]];
+    return `<details class="guide-box" data-id="${esc(l.id)}"${openGuides.has(l.id) ? " open" : ""}><summary>応募の前に確認</summary>`
+      + `<dl class="guide-dl">${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl><p class="guide-h">応募のときの注意</p>`
+      + `<ul class="guide-ul">${cautionsOf(l).map((t) => `<li>${esc(t)}</li>`).join("")}</ul></details>`;
+  }
+
   // スマホ（幅600px以下）では抽選カードをたたんで「締切・店名・商品」だけ見せ、タップで中身を開く（2026-11-29 持ち主の希望）。
   // 開いたカードは OPEN に覚えておき、1分ごとの描き直しでも開いたままにする。見た目は style.css の「たたみ式カード」
   const OPEN = new Set();
@@ -139,7 +182,7 @@
         <div class="card-top">${opts.isNew ? `<span class="badge new">NEW</span>` : ""}<span class="badge ${st}">${stLabel}</span><span class="badge method">${METHOD[l.method] || esc(l.method)}</span></div>
         <h3>${storeHref(l) ? `<a href="${storeHref(l)}">${esc(l.store)}</a>` : esc(l.store)}</h3>
         <p class="products">${l.products.map(esc).join(" / ")}</p>
-        ${reqHtml(l.requirement)}${l.result_how ? `<p class="result-how">結果の確認：${esc(l.result_how)}</p>` : ""}        <div class="meta">${condBadge}${formBadge}${period}${resultBadge}${marketHtml(l, st)}</div>${branchesHtml(l, now)}
+        ${reqHtml(l.requirement)}${l.result_how ? `<p class="result-how">結果の確認：${esc(l.result_how)}</p>` : ""}        <div class="meta">${condBadge}${formBadge}${period}${resultBadge}${marketHtml(l, st)}</div>${branchesHtml(l, now)}${guideHtml(l, st)}
       </div>
       <div class="deadline">${dl}</div>
       <div class="card-foot">${l.url ? `<a class="go" href="${esc(l.url)}" target="_blank" rel="noopener nofollow${isAd(l.url) ? " sponsored" : ""}">${isAd(l.url) ? "Amazonの商品ページを見る（広告）→" : l.verified === false ? "お店のページを見る →" : "公式の応募ページ・告知を見る →"}</a>` : ""}${st !== "closed" ? myButton(l.id) : ""}</div>

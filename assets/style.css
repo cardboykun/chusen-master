@@ -550,7 +550,7 @@ a.badge.market:hover{text-decoration:underline}
   .list:not(.my-list)>.card .products{font-size:.85rem;color:var(--muted)}
   .list:not(.my-list)>.card .card-top{position:absolute;top:11px;right:12px;margin:0;gap:4px}
   .list:not(.my-list)>.card .card-top .badge{font-size:.68rem;padding:1px 7px}
-  .list:not(.my-list)>.card:not(.is-open):not(.is-target) :is(.req,.req-more,.result-how,.unverified-note,.meta,.branches){display:none}
+  .list:not(.my-list)>.card:not(.is-open):not(.is-target) :is(.req,.req-more,.result-how,.unverified-note,.meta,.branches,.guide-box){display:none}
   /* たたんだままでも「＋ マイ抽選に追加」を押せる（2026-11-29 持ち主の希望）。「申し込む」の右に並べる */
   .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot{flex-wrap:nowrap;gap:8px}
   .list:not(.my-list)>.card:not(.is-open):not(.is-target) .card-foot .my-btn{flex:none;margin-left:auto;padding:8px 12px;font-size:.82rem;line-height:1.2}
@@ -910,3 +910,46 @@ body{background:var(--bg);letter-spacing:.01em}
 .cl-mode-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .cl-mode-btn:hover{color:var(--text);background:var(--chip)}
 .cl-mode-btn[aria-current="page"]{background:var(--brand);color:#fff;box-shadow:0 2px 8px rgba(212,42,49,.35)}
+
+/* 記事の自作の図解・調査メモ・確認日（2026-12-09） */
+.fig{margin:18px 0;padding:14px 14px 10px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.fig-title{font-weight:700;font-size:.92rem;margin:0 0 10px}
+.fig-cap{font-size:.78rem;color:var(--muted);margin:8px 0 0}
+.fig-steps{list-style:none;margin:0;padding:0;counter-reset:fs;display:flex;flex-direction:column;gap:6px}
+.fig-steps li{counter-increment:fs;position:relative;padding:9px 12px 9px 46px;background:var(--surface-2);border-radius:10px;font-size:.9rem;line-height:1.5}
+.fig-steps li::before{content:counter(fs);position:absolute;left:10px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.fig-steps li:not(:last-child)::after{content:"";position:absolute;left:22px;bottom:-7px;border:5px solid transparent;border-top-color:var(--brand)}
+.fig-steps small{display:block;color:var(--muted);font-size:.78rem}
+.fig-bars{display:flex;flex-direction:column;gap:7px}
+.fig-bar{display:grid;grid-template-columns:7.5em 1fr 3.2em;align-items:center;gap:8px;font-size:.85rem}
+.fig-bar i{display:block;height:14px;border-radius:7px;background:var(--brand);min-width:4px}
+.fig-bar b{text-align:right;font-variant-numeric:tabular-nums}
+.fig-ox{width:100%;border-collapse:collapse;font-size:.86rem}
+.fig-ox th,.fig-ox td{border:1px solid var(--line);padding:7px 8px;text-align:center}
+.fig-ox th:first-child,.fig-ox td:first-child{text-align:left}
+.fig-ox .o{color:#1a8a4a;font-weight:700}.fig-ox .x{color:var(--hot);font-weight:700}.fig-ox .t{color:#9a5b1e;font-weight:700}
+.memo{margin:22px 0 10px;padding:12px 16px;border:1px dashed var(--muted);border-radius:12px;background:#fff;font-size:.88rem}
+.memo-title{font-weight:700;margin:0 0 6px}
+.memo ul{margin:0;padding-left:1.2em}
+.checked-on{display:inline-block;margin:4px 0 0;padding:3px 10px;border-radius:999px;background:var(--surface-2);font-size:.8rem;color:var(--ink,#232329)}
+
+/* 抽選カードの「応募の前に確認」と、抽選一覧の「今週のポケカ抽選分析」（2026-12-09） */
+.guide-box{margin-top:8px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:.84rem}
+.guide-box summary{cursor:pointer;padding:7px 10px;font-weight:800;color:var(--accent)}
+.guide-box[open] summary{border-bottom:1px solid var(--line)}
+.guide-dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:0;padding:8px 12px}
+.guide-dl dt{font-weight:800;color:var(--muted)}
+.guide-dl dd{margin:0}
+.guide-h{margin:0;padding:2px 12px 0;font-weight:800}
+.guide-ul{margin:4px 0 8px;padding:0 12px 0 2em}
+.guide-ul li{margin:2px 0}
+.weekly{margin:18px 0}
+.weekly-say{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:12px 14px}
+.weekly-say img{border-radius:50%;flex:none}
+.weekly-say p{margin:0 0 4px;font-size:.92rem;line-height:1.7}
+.weekly-say .weekly-who{font-weight:800;color:var(--brand);font-size:.85rem}
+.weekly-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.weekly-grid .fig{margin:12px 0 0}
+.weekly .facts{margin-top:12px}
+@media (max-width:600px){.weekly-grid{grid-template-columns:1fr}.guide-dl{grid-template-columns:1fr;gap:0}.guide-dl dd{margin-bottom:6px}}.weekly-more{margin-top:10px}
+.weekly-more>summary{cursor:pointer;font-weight:800;color:var(--accent);font-size:.9rem;padding:4px 0}
