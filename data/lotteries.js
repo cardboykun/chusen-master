@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-09T14:00:00+09:00";
+window.SITE_UPDATED = "2026-12-09T23:20:00+09:00";
 window.LOTTERIES = [
   {
     "id": "tsutaya-fuchu-ekimae-20261209",
@@ -2150,6 +2150,26 @@ window.LOTTERIES = [
     "result": "2026-12-06",
     "buy_start": "2026-12-06",
     "buy_end": "2026-12-12"
+  },
+  {
+    "id": "dorasuta-20261209",
+    "store": "ドラゴンスター（通販）",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-11T23:59:00+09:00",
+    "result": "2026-12-13",
+    "requirement": "ドラゴンスター通販の抽選応募ページから応募",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://dorasuta.membercard.jp/lottery",
+    "verified": false,
+    "buy_start": "2026-12-13",
+    "buy_end": "2026-12-19"
   },
   {
     "id": "edionnet-fukubukuro-20261125",
