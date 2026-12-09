@@ -213,9 +213,9 @@
   document.body.appendChild(lb);
   var list = [], at = 0, pushed = false;
   function render() {
-    var c = list[at], img = $("img", c);
-    $("img", lb).src = img.dataset.big || img.src;
-    $("img", lb).alt = img.alt;
+    var c = list[at], img = $("img", c), li = $("img", lb);
+    li.hidden = !img;  // 画像が準備中のカードも、くわしく見る画面は開ける（2026-12-09）
+    if (img) { li.src = img.dataset.big || img.src; li.alt = img.alt; } else { li.removeAttribute("src"); li.alt = ""; }
     $("b", lb).textContent = $("h3", c).textContent;
     $("small", lb).textContent = $(".no", c).textContent;
     var dd = $$("dd", c);
@@ -226,15 +226,16 @@
       if (v != null && Math.abs(+v) >= 1) t.push('<span class="' + (+v > 0 ? "up" : "down") + '">' + k[1] + " " + (+v > 0 ? "↑" : "↓") + Math.abs(+v) + "%</span>");
     });
     $(".lb-c", lb).innerHTML = t.join("　");
-    var sh = $(".cl-shop", c), cp = $(".cl-copy", c);
-    $(".lb-shop", lb).innerHTML = (sh ? sh.outerHTML : "") + (cp ? cp.outerHTML.replace(" done", "").replace("コピーしました ✓", "カード名をコピー") : "");
+    // ショップのリンクは一覧には出さず、カードの <template class="cl-shop-t"> から、この画面にだけ出す（2026-12-09 AdSense 再審査の対策）
+    var tp = $("template.cl-shop-t", c), sh = tp ? tp.innerHTML : ($(".cl-shop", c) || {}).outerHTML || "", cp = $(".cl-copy", c);
+    $(".lb-shop", lb).innerHTML = sh + (cp ? cp.outerHTML.replace(" done", "").replace("コピーしました ✓", "カード名をコピー") : "");
     var on = !!mine[idOf(c)], b = $(".cl-own", lb);
     b.setAttribute("aria-pressed", on ? "true" : "false"); b.textContent = on ? "✓ 持ってる" : "＋ 持ってる";
     $(".lb-n", lb).textContent = (at + 1) + " / " + list.length;
     [list[at - 1], list[at + 1]].forEach(function (n) { if (n) { var i = $("img", n); if (i) (new Image()).src = i.dataset.big || i.src; } });
   }
   function open(card) {
-    list = cards.filter(function (c) { return c.offsetParent !== null && $("img", c); });
+    list = cards.filter(function (c) { return c.offsetParent !== null; });
     list.sort(function (a, b) { return a.compareDocumentPosition(b) & 2 ? 1 : -1; });
     at = Math.max(0, list.indexOf(card));
     if (!list.length) return;
@@ -248,7 +249,7 @@
   window.addEventListener("popstate", function () { if (!lb.hidden) { pushed = false; hide(); } });
   function step(d) { if (!list.length) return; at = (at + d + list.length) % list.length; render(); }
   document.addEventListener("click", function (ev) {
-    var img = ev.target.closest(".cl-card img");
+    var img = ev.target.closest(".cl-card img, .cl-card .cl-more-btn");
     if (img && !lb.contains(img)) open(img.closest(".cl-card"));
   });
   lb.addEventListener("click", function (ev) {

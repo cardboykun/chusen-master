@@ -953,3 +953,11 @@ body{background:var(--bg);letter-spacing:.01em}
 .weekly .facts{margin-top:12px}
 @media (max-width:600px){.weekly-grid{grid-template-columns:1fr}.guide-dl{grid-template-columns:1fr;gap:0}.guide-dl dd{margin-bottom:6px}}.weekly-more{margin-top:10px}
 .weekly-more>summary{cursor:pointer;font-weight:800;color:var(--accent);font-size:.9rem;padding:4px 0}
+
+/* トップページの並べ替え（2026-12-09 第1回改善作業）。「店舗から探す」のお店のリンクと、下に移した相場の案内・運営者の帯 */
+.top-stores{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.top-stores a{display:inline-block;padding:7px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--text);font-size:.88rem;font-weight:700;text-decoration:none}
+.top-stores a:hover{border-color:var(--line-2);background:var(--surface-2)}
+main .hero-ev{max-width:none;margin:0 0 14px}
+.top-about{margin:28px 0 8px}
+.top-about .hero-author{margin:0}
