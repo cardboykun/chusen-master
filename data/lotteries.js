@@ -8,8 +8,28 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-10T21:50:00+09:00";
+window.SITE_UPDATED = "2026-12-10T22:35:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "oretan-20261210-30th-premium-deck",
+    "store": "オレタン（西日本）",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-20T23:59:00+09:00",
+    "requirement": "オレタンの抽選ページから応募。当選発表は12/22、当選者の購入期間は12/23〜12/27",
+    "conditions": null,
+    "forms": [
+      "set"
+    ],
+    "url": "https://oretan.membercard.jp/lottery",
+    "verified": false,
+    "result": "2026-12-22",
+    "buy_start": "2026-12-23",
+    "buy_end": "2026-12-27"
+  },
   {
     "id": "cardbox-stores-20261208-storm-emeralda",
     "store": "カードボックス 各店（店ごとの抽選）",
