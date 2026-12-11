@@ -8,8 +8,96 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-11T10:18:17+09:00";
+window.SITE_UPDATED = "2026-12-11T12:05:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "furuichi-stores-20260916-30th-box",
+    "store": "古本市場 各店（店ごとの抽選）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-07T10:00:00+09:00",
+    "end": "2026-12-13T21:00:00+09:00",
+    "requirement": "ふるいち・古本市場の店ごとのLivePocketの抽選。受付中は兵庫の名谷店（12/11 22時まで）・千葉のイオンモール船橋店（12/11 21時まで）・京都のイオンモール京都桂川店（12/13 21時まで）で、どれも1BOX（税込7,200円）。締切は店ごとに違い、早い店は12/11 21時。本人確認は住所の書かれた顔写真付きの決められた書類の現物だけで、代理購入はできません。受け取りは店頭のみで、BOXはシュリンクを外して渡されます。応募方法・条件は各店の告知で確認してください",
+    "note": "どの店も1人1回・1BOXまで",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "url": "https://livepocket.jp/e/vm6ru",
+    "verified": true,
+    "branches": [
+      {
+        "name": "名谷店（兵庫）",
+        "end": "2026-12-11T22:00:00+09:00",
+        "how": "LivePocket（当選発表12/15〜12/16）",
+        "url": "https://livepocket.jp/e/qfjql"
+      },
+      {
+        "name": "イオンモール船橋店（千葉）",
+        "end": "2026-12-11T21:00:00+09:00",
+        "how": "LivePocket（当選発表12/12〜12/14）",
+        "url": "https://livepocket.jp/e/dniyj"
+      },
+      {
+        "name": "イオンモール京都桂川店（京都）",
+        "end": "2026-12-13T21:00:00+09:00",
+        "how": "LivePocket（当選発表12/15）",
+        "url": "https://livepocket.jp/e/vm6ru"
+      }
+    ]
+  },
+  {
+    "id": "furuichi-katsuragawa-20261210-30th-premium-deck",
+    "store": "ふるいち イオンモール京都桂川店",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "web",
+    "start": "2026-12-10T08:45:00+09:00",
+    "end": "2026-12-13T21:00:00+09:00",
+    "result": "2026-12-15",
+    "buy_start": "2026-12-18",
+    "buy_end": "2026-12-20",
+    "requirement": "京都の店。LivePocketで応募する1個（税込6,200円）の抽選。購入のときに住所の書かれた本人確認書類（決められた6種類）が必要で、代理購入はできない。受け取りは店頭のみ",
+    "note": "1人1回・1個まで",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "set"
+    ],
+    "url": "https://livepocket.jp/e/dlalg",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-cocoadvanceomura-20260916",
+    "store": "TSUTAYA ココアドバンス大村店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-10T09:00:00+09:00",
+    "end": "2026-12-12T22:00:00+09:00",
+    "result": "2026-12-13T18:00:00+09:00",
+    "result_how": "当選者にメールで連絡",
+    "buy_start": "2026-12-16T09:00:00+09:00",
+    "buy_end": "2026-12-18T22:00:00+09:00",
+    "requirement": "長崎の店。LivePocketで応募する1BOX（税込7,200円）の抽選。受け取りは店頭のみで、QRチケットと本人確認書類（運転免許証・健康保険証・マイナンバーカード・在留カードのどれか。氏名・生年月日・住所が登録と一致）が必要。代理の受け取りはできず、受け取り期間の延長もない",
+    "note": "1人1回まで",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [],
+    "url": "https://livepocket.jp/e/267f0",
+    "verified": true
+  },
   {
     "id": "oretan-20261210-30th-premium-deck",
     "store": "オレタン（西日本）",
@@ -172,30 +260,6 @@ window.LOTTERIES = [
         "url": "https://x.com/bazuka_toyota/status/2113582334935208321"
       }
     ]
-  },
-  {
-    "id": "furuichi-myodani-20261207",
-    "store": "古本市場 名谷店",
-    "products": [
-      "30th CELEBRATION"
-    ],
-    "method": "web",
-    "start": "2026-12-07T10:00:00+09:00",
-    "end": "2026-12-11T22:00:00+09:00",
-    "result": "2026-12-15",
-    "buy_start": "2026-12-17",
-    "buy_end": "2026-12-18",
-    "requirement": "兵庫の店。LivePocketで応募する1BOX（7,200円）の抽選で、当選発表は12/15〜12/16。購入のときにマイページの2次元バーコードと、住所の書かれた顔写真付きの本人確認書類（決められた6種類・原本だけ）が必要。代理購入はできない。受け取りは店頭のみ",
-    "note": "1人1BOXまで",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://livepocket.jp/e/qfjql",
-    "verified": true
   },
   {
     "id": "tsutaya-kinshicho-20260916",
@@ -2015,54 +2079,6 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "hobbystation-storm-emeralda-20261201",
-    "store": "ホビーステーション 各店",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "web",
-    "start": "2026-12-01T12:00:00+09:00",
-    "end": "2026-12-03T23:59:00+09:00",
-    "result": "2026-12-10",
-    "requirement": "LivePocketで応募する再販の抽選（1BOX 6,000円、1人2BOXまで）。対象28店舗から1店舗だけ選んで応募し、当選したら店頭で購入（郵送なし）。本人確認はマイナンバーカードのみで、LivePocketの氏名と一致が必要。シュリンクは外して販売",
-    "note": "応募は1人1回・1店舗のみ",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://livepocket.jp/e/e9sf9",
-    "verified": true,
-    "buy_start": "2026-12-14",
-    "buy_end": "2026-12-20"
-  },
-  {
-    "id": "hobbystation-ninja-spinner-20261201",
-    "store": "ホビーステーション 各店",
-    "products": [
-      "ニンジャスピナー"
-    ],
-    "method": "web",
-    "start": "2026-12-01T12:00:00+09:00",
-    "end": "2026-12-03T23:59:00+09:00",
-    "result": "2026-12-11",
-    "requirement": "LivePocketで応募する再販の抽選（1BOX 5,400円、1人2BOXまで）。対象28店舗から1店舗だけ選んで応募し、当選したら店頭で購入（郵送なし）。本人確認はマイナンバーカードのみで、LivePocketの氏名と一致が必要。シュリンクは外して販売",
-    "note": "応募は1人1回・1店舗のみ",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "url": "https://livepocket.jp/e/65_8b",
-    "verified": true,
-    "buy_start": "2026-12-14",
-    "buy_end": "2026-12-20"
-  },
-  {
     "id": "gameplaza-genki-20261205",
     "store": "ゲームプラザ元気",
     "products": [
@@ -2126,27 +2142,6 @@ window.LOTTERIES = [
       "box_noperi"
     ],
     "url": "https://x.com/nishigotsutaya/status/2130105087230124292",
-    "verified": true
-  },
-  {
-    "id": "tcg193-20261129",
-    "store": "TCGショップ193",
-    "products": [
-      "30th CELEBRATION カードセット"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-12-03T23:59:00+09:00",
-    "buy_start": "2026-12-05",
-    "buy_end": "2026-12-07",
-    "requirement": "椿店・名駅店・大須店・ザザシティ浜松店・秋葉原店・日本橋店の6店で受付。2026年10月30日までに店頭で入会した193会員が対象（通販「193NET」の会員は対象外）。当選するとカードセット9種を各1個まとめて購入（9種セットで10,800円・税込）。お店での受け取りのみで、買う店はあとから変えられない。応募はお店の応募フォームから。当選者だけにメールで連絡",
-    "conditions": [
-      "会員登録"
-    ],
-    "forms": [
-      "set"
-    ],
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgHDHH6OS9j3QHDgYkPsdIGHIN9FCza9WF2AojVD_t8m_woA/viewform",
     "verified": true
   },
   {
@@ -2434,72 +2429,6 @@ window.LOTTERIES = [
       "box_shrink"
     ],
     "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
-    "verified": true
-  },
-  {
-    "id": "geo-20261130-hadou-seeker",
-    "store": "ゲオ",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": "2026-11-30T11:00:00+09:00",
-    "end": "2026-12-03T17:59:00+09:00",
-    "requirement": "ゲオ抽選販売専用サイトからGEO IDでログインして応募。レンタル機能付きPontaカードとゲオアプリの連携が必要で、購入時に本人確認書類の提示あり。1人1点1回まで。BOXは回収され、パックだけのお渡し",
-    "conditions": [
-      "会員登録",
-      "アプリ",
-      "本人確認"
-    ],
-    "forms": [
-      "pack"
-    ],
-    "url": "https://geo-online.co.jp/news/792",
-    "verified": true
-  },
-  {
-    "id": "geo-20261130-30th-cardset",
-    "store": "ゲオ",
-    "products": [
-      "30th CELEBRATION カードセット"
-    ],
-    "method": "web",
-    "start": "2026-11-30T11:00:00+09:00",
-    "end": "2026-12-03T17:59:00+09:00",
-    "requirement": "ゲオ抽選販売専用サイトからGEO IDでログインして応募。レンタル機能付きPontaカードとゲオアプリの連携が必要で、購入時に本人確認書類の提示あり。1人1点1回まで。カードセットは9種まとめての販売",
-    "conditions": [
-      "会員登録",
-      "アプリ",
-      "本人確認"
-    ],
-    "forms": [
-      "set"
-    ],
-    "url": "https://geo-online.co.jp/news/792",
-    "verified": true
-  },
-  {
-    "id": "dmmmyca-20261127",
-    "store": "DMMマイカ",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": "2026-11-27T07:00:00+09:00",
-    "end": "2026-12-03T23:59:00+09:00",
-    "result": "2026-12-07",
-    "result_how": "メールで確認",
-    "buy_end": "2026-12-14T23:59:00+09:00",
-    "requirement": "会員登録が必要。10/27〜11/26のDMMマイカでの購入金額5,000円ごとに1口（口数は自動で集計）。BOX 6,000円",
-    "note": "応募は1人1回・当選しても購入は1人1点まで。入金確認後、12/7以降に順次発送",
-    "conditions": [
-      "会員登録",
-      "購入実績"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "url": "https://myca.dmm.com/campaign/k29-4t-8r",
     "verified": true
   },
   {
