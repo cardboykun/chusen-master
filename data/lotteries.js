@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-10T22:35:00+09:00";
+window.SITE_UPDATED = "2026-12-11T10:18:17+09:00";
 window.LOTTERIES = [
   {
     "id": "oretan-20261210-30th-premium-deck",
@@ -4171,6 +4171,54 @@ window.LOTTERIES = [
     ],
     "forms": [],
     "url": "https://x.com/mito_labo/status/2130947664527388720",
+    "verified": true
+  },
+  {
+    "id": "pokemoncardlounge-20261211-storm-emeralda",
+    "store": "ポケモンカードラウンジ（SHIBUYA TSUTAYA）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-12-11T10:00:00+09:00",
+    "end": "2026-12-13T23:59:00+09:00",
+    "result": "2026-12-19T18:00:00+09:00",
+    "result_how": "当選発表は12/19 18時以降に順次",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-30",
+    "requirement": "CLOUD PASSから受取日と数量（1〜2BOX）を選んで応募。1BOX 6,000円。受け取りはSHIBUYA TSUTAYA 5階のラウンジ店頭のみで配送なし。顔写真付き本人確認書類が必要、支払いはキャッシュレスのみ",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://cloud-pass.jp/pr/79f1fb952d2c4140d78bcd116acbf3790826c9c67ef4b5d88afc50082fd67a02",
+    "verified": true
+  },
+  {
+    "id": "pokemoncardlounge-20261211-hadou-seeker",
+    "store": "ポケモンカードラウンジ（SHIBUYA TSUTAYA）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-11T10:00:00+09:00",
+    "end": "2026-12-13T23:59:00+09:00",
+    "result": "2026-12-19T18:00:00+09:00",
+    "result_how": "当選発表は12/19 18時以降に順次",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-30",
+    "requirement": "CLOUD PASSから受取日と数量（1〜2BOX）を選んで応募。1BOX 6,000円。受け取りはSHIBUYA TSUTAYA 5階のラウンジ店頭のみで配送なし。顔写真付き本人確認書類が必要、支払いはキャッシュレスのみ",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://cloud-pass.jp/pr/79f1fb952d2c4140d78bcd116acbf3790826c9c67ef4b5d88afc50082fd67a02",
     "verified": true
   }
 ];
