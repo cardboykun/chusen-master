@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-12T10:55:00+09:00";
+window.SITE_UPDATED = "2026-12-12T11:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "furuichi-stores-20260916-30th-box",
@@ -4191,6 +4191,50 @@ window.LOTTERIES = [
       "box_shrink"
     ],
     "url": "https://cloud-pass.jp/pr/79f1fb952d2c4140d78bcd116acbf3790826c9c67ef4b5d88afc50082fd67a02",
+    "verified": true
+  },
+  {
+    "id": "sanyodo-hozu-20261212-hadou-seeker",
+    "store": "三洋堂トレカ館 穂積店",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-15T23:59:00+09:00",
+    "result": "2026-12-16",
+    "result_how": "X のDMで連絡（12/16〜12/17）",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-20",
+    "requirement": "穂積店（岐阜）の公式Xの抽選告知から応募。当選者にはDMで連絡",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://x.com/sanyodoTCG_hozu/status/2131328150328189302",
+    "verified": true
+  },
+  {
+    "id": "sanyodo-hozu-20261212-start-deck-100",
+    "store": "三洋堂トレカ館 穂積店",
+    "products": [
+      "スタートデッキ100 バトルコレクション"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-15T23:59:00+09:00",
+    "result": "2026-12-16",
+    "result_how": "X のDMで連絡（12/16〜12/17）",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-20",
+    "requirement": "穂積店（岐阜）の公式Xの抽選告知から応募。当選者にはDMで連絡",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "url": "https://x.com/sanyodoTCG_hozu/status/2131328150328189302",
     "verified": true
   }
 ];
