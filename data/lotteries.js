@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-11T13:30:00+09:00";
+window.SITE_UPDATED = "2026-12-12T10:55:00+09:00";
 window.LOTTERIES = [
   {
     "id": "furuichi-stores-20260916-30th-box",
@@ -713,6 +713,32 @@ window.LOTTERIES = [
       "set"
     ],
     "url": "https://x.com/TSUTAYA_Card_ks/status/2125128930457973244",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-kitasenju-20261212-30th-box",
+    "store": "TSUTAYA Trading Card 北千住",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "web",
+    "start": "2026-12-12T10:00:00+09:00",
+    "end": "2026-12-13T20:00:00+09:00",
+    "result": "2026-12-16",
+    "result_how": "LivePocketのマイページで確認",
+    "buy_start": "2026-12-21",
+    "buy_end": "2026-12-25",
+    "requirement": "東京の店。LivePocketで応募する1BOXの購入権の抽選（再販）。会員登録が必要で、受け取りは店頭のみ・顔写真付きの身分証（運転免許証かマイナンバーカード、氏名が一致）が必要。代理不可。お店の公式Xのフォローも求められる",
+    "note": "1人1回・1BOXまで",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "SNS"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "url": "https://livepocket.jp/e/l8e--",
     "verified": true
   },
   {
