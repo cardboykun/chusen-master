@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-12T12:15:00+09:00";
+window.SITE_UPDATED = "2026-12-12T12:25:00+09:00";
 window.LOTTERIES = [
   {
     "id": "furuichi-stores-20260916-30th-box",
@@ -4122,6 +4122,27 @@ window.LOTTERIES = [
     "forms": [],
     "url": "https://x.com/mito_labo/status/2130947664527388720",
     "verified": true
+  },
+  {
+    "id": "cardlabo-utsunomiya-20261212-30th-box",
+    "store": "カードラボ 宇都宮店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-13T23:59:00+09:00",
+    "result": "2026-12-14",
+    "buy_start": "2026-12-18",
+    "buy_end": "2026-12-25",
+    "requirement": "お店のXの告知投稿から応募。栃木県の宇都宮店での抽選販売",
+    "note": "当選発表は12月14日〜17日にDMで連絡",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "url": "https://x.com/utsunomiya_labo/status/2131563060209062268",
+    "verified": false
   },
   {
     "id": "pokemoncardlounge-20261211-storm-emeralda",
