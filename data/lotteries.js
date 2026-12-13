@@ -238,7 +238,7 @@ window.LOTTERIES = [
     "id": "cardbox-jupiter-20261209-30th-box",
     "store": "カードボックス ブックスジュピター店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-09T20:30:00+09:00",
@@ -317,7 +317,7 @@ window.LOTTERIES = [
     "id": "tsutaya-kinshicho-20260916",
     "store": "TSUTAYA Trading Card 錦糸町",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-10T10:30:00+09:00",
@@ -341,7 +341,7 @@ window.LOTTERIES = [
     "id": "cardstadium-shuri-20261210",
     "store": "カードスタジアム 首里店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-09T16:18:00+09:00",
@@ -359,7 +359,7 @@ window.LOTTERIES = [
     "id": "tsutaya-fuchu-ekimae-20261209",
     "store": "TSUTAYA 府中駅前店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -450,7 +450,7 @@ window.LOTTERIES = [
     "id": "tsutaya-kitaurawa-20260916",
     "store": "TSUTAYA 17号北浦和店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-09T10:00:00+09:00",
@@ -657,7 +657,7 @@ window.LOTTERIES = [
     "id": "biccamera-kagoshima-20261208-30th-box",
     "store": "ビックカメラ 鹿児島中央駅店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "store",
     "start": "2026-12-08T00:00:00+09:00",
@@ -677,7 +677,7 @@ window.LOTTERIES = [
     "id": "tsutaya-moka-20260916",
     "store": "TSUTAYA 真岡店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-05T08:00:00+09:00",
@@ -721,7 +721,7 @@ window.LOTTERIES = [
     "id": "tsutaya-kitasenju-20261212-30th-box",
     "store": "TSUTAYA Trading Card 北千住",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-12T10:00:00+09:00",
@@ -804,7 +804,7 @@ window.LOTTERIES = [
     "id": "cardlabo-kyoto-20261206-30th-box",
     "store": "カードラボ アバンティ京都店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": "2026-12-06T00:00:00+09:00",
@@ -975,7 +975,7 @@ window.LOTTERIES = [
     "id": "bunkyodo-minamiosawa-20261207-30th-box",
     "store": "文教堂書店 南大沢店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-07T14:00:00+09:00",
@@ -1193,7 +1193,7 @@ window.LOTTERIES = [
     "id": "joshin-20261208",
     "store": "Joshin（アプリ必須）",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "app",
     "start": "2026-12-08T10:00:00+09:00",
@@ -2035,7 +2035,7 @@ window.LOTTERIES = [
     "id": "cherumo-akiba-20261202-30th-box",
     "store": "秋葉原チェルモ（BOX＋デッキのセット）",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -2054,7 +2054,7 @@ window.LOTTERIES = [
     "id": "cherumo-akiba-20261211-30th-box",
     "store": "秋葉原チェルモ（追加抽選・店頭購入）",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -2092,7 +2092,7 @@ window.LOTTERIES = [
     "id": "bookoff-nanbaebisubashi-20261202",
     "store": "ブックオフ なんば戎橋店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -2139,7 +2139,7 @@ window.LOTTERIES = [
     "id": "tsutaya-nishigotanda-20261205",
     "store": "TSUTAYA 西五反田店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -2964,7 +2964,7 @@ window.LOTTERIES = [
     "id": "fukufukutoreka-20261130",
     "store": "福福トレカ 通販店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-11-30T00:00:00+09:00",
@@ -3484,7 +3484,7 @@ window.LOTTERIES = [
     "id": "dmmmyca-20261203",
     "store": "DMMマイカ",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": null,
@@ -4065,7 +4065,7 @@ window.LOTTERIES = [
     "id": "cardlabo-mito-20261210-30th-box",
     "store": "カードラボ 水戸店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -4090,7 +4090,7 @@ window.LOTTERIES = [
     "id": "cardlabo-utsunomiya-20261212-30th-box",
     "store": "カードラボ 宇都宮店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -4111,7 +4111,7 @@ window.LOTTERIES = [
     "id": "cardlabo-koriyama-20261212-30th-box",
     "store": "カードラボ 郡山店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -4135,7 +4135,7 @@ window.LOTTERIES = [
     "id": "cardlabo-niigata-20261213-30th-box",
     "store": "カードラボ 新潟店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -4298,7 +4298,7 @@ window.LOTTERIES = [
     "id": "tsutaya-sakura-20260916",
     "store": "ビッグワンTSUTAYA さくら店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-11T09:00:00+09:00",
@@ -4323,7 +4323,7 @@ window.LOTTERIES = [
     "id": "trecaace-stores-20260916",
     "store": "トレカエース・ブックエース 各店（店ごとの抽選）",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-08T09:00:00+09:00",
@@ -4492,7 +4492,7 @@ window.LOTTERIES = [
     "id": "tsutaya-kagohara-20260916",
     "store": "TSUTAYA 籠原店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-11T09:00:00+09:00",
@@ -4540,7 +4540,7 @@ window.LOTTERIES = [
     "id": "tsutaya-tatsumidai-20260916",
     "store": "TSUTAYA 辰巳台店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-12T09:00:00+09:00",
@@ -4555,7 +4555,7 @@ window.LOTTERIES = [
     "id": "tsutaya-terafukuoka-20260916",
     "store": "フタバ図書TSUTAYA TERAイオンモール福岡店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "store",
     "start": "2026-12-12T15:00:00+09:00",
@@ -4573,7 +4573,7 @@ window.LOTTERIES = [
     "id": "cardlabo-sendai-20261212-30th-box",
     "store": "カードラボ 仙台店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -4814,7 +4814,7 @@ window.LOTTERIES = [
     "id": "maxgame-hamamatsucho-20261208",
     "store": "マックスゲーム 浜松町店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "store",
     "start": null,
