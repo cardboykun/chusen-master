@@ -7,6 +7,7 @@
 // conditions: 応募条件。[] = 条件なし、null = 不明。値は 会員登録 / アプリ / 購入実績 / 本人確認 / SNS / その他
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
+// receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
 window.SITE_UPDATED = "2026-12-13T14:42:00+09:00";
 window.LOTTERIES = [
@@ -26,6 +27,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://livepocket.jp/e/vm6ru",
     "verified": true,
     "branches": [
@@ -124,6 +126,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "C",
     "url": "https://livepocket.jp/e/dlalg",
     "verified": true
   },
@@ -147,6 +150,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://livepocket.jp/e/267f0",
     "verified": true
   },
@@ -164,6 +168,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "C",
     "url": "https://oretan.membercard.jp/lottery",
     "verified": false,
     "result": "2026-12-22",
@@ -184,6 +189,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=kjnH8RUJ6K",
     "verified": true,
     "same_page": true,
@@ -216,6 +222,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=kjnH8RUJ6K",
     "verified": true,
     "same_page": true,
@@ -254,6 +261,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "C",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=kjnH8RUJ6K",
     "same_page": true,
     "verified": true
@@ -278,6 +286,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "C",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=kjnH8RUJ6K",
     "same_page": true,
     "verified": true
@@ -296,6 +305,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://x.com/bazuka_nagoya/status/2113583740110909888",
     "verified": true,
     "branches": [
@@ -334,6 +344,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noperi"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/1ls4v",
     "verified": true
   },
@@ -350,6 +361,7 @@ window.LOTTERIES = [
     "requirement": "LivePocketの抽選受付ページから応募。12/18再販売分。購入は店舗で",
     "conditions": null,
     "forms": [],
+    "receive": "C",
     "url": "https://livepocket.jp/e/1hktw",
     "verified": true,
     "buy_start": "2026-12-18",
@@ -371,6 +383,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "B",
     "url": "https://x.com/ttc_fuchu/status/2130518686838685725",
     "verified": true,
     "buy_start": "2026-12-12",
@@ -394,6 +407,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=ERQsOczV45",
     "verified": true
   },
@@ -419,6 +433,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/o41nd",
     "verified": true
   },
@@ -443,6 +458,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": "https://livepocket.jp/e/fujv2",
     "verified": true
   },
@@ -466,6 +482,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "B",
     "url": "https://livepocket.jp/e/ckra2",
     "verified": true
   },
@@ -486,6 +503,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://books.rakuten.co.jp/rb/18664603/",
     "verified": false
   },
@@ -511,6 +529,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=lkbKN1mOeu",
     "same_page": true,
     "verified": true
@@ -535,6 +554,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "A",
     "url": "https://books.rakuten.co.jp/rb/18664602/",
     "verified": true
   },
@@ -558,6 +578,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "A",
     "url": "https://books.rakuten.co.jp/rb/18595457/",
     "verified": true
   },
@@ -581,6 +602,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://books.rakuten.co.jp/rb/18595282/",
     "verified": true
   },
@@ -604,6 +626,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://books.rakuten.co.jp/rb/18537078/",
     "verified": true
   },
@@ -627,6 +650,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://books.rakuten.co.jp/rb/18460920/",
     "verified": true
   },
@@ -650,6 +674,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://books.rakuten.co.jp/rb/18401985/",
     "verified": true
   },
@@ -670,6 +695,7 @@ window.LOTTERIES = [
     "forms": [
       "pack"
     ],
+    "receive": "C",
     "url": "https://x.com/bic_kagoshima/status/2129742690996600974",
     "verified": true
   },
@@ -692,6 +718,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://livepocket.jp/e/7ei0d",
     "verified": true
   },
@@ -714,6 +741,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "url": "https://x.com/TSUTAYA_Card_ks/status/2125128930457973244",
     "verified": true
   },
@@ -740,6 +768,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/l8e--",
     "verified": true
   },
@@ -760,6 +789,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://x.com/ftb_alfk_card/status/2129742698433405057",
     "verified": true
   },
@@ -776,6 +806,7 @@ window.LOTTERIES = [
     "requirement": "福井の店。キャンセル分の抽選で、店頭のQRコードを読み取ってGoogleフォームから応募",
     "conditions": null,
     "forms": [],
+    "receive": "C",
     "url": "https://x.com/TSUTAYA3512TCG/status/2129149077476741357",
     "verified": true
   },
@@ -797,6 +828,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "url": "https://x.com/hobbyoffaikawa/status/2129395403540099203",
     "verified": true
   },
@@ -820,6 +852,7 @@ window.LOTTERIES = [
     "forms": [
       "pack"
     ],
+    "receive": "C",
     "url": "https://www.c-labo.jp/shop/kyoto/blog/628572/",
     "verified": true
   },
@@ -843,6 +876,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "C",
     "url": "https://www.c-labo.jp/shop/kyoto/blog/627917/",
     "verified": true
   },
@@ -866,6 +900,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://www.shop-shimamura.com/item/0162100011071/",
     "verified": true,
     "result_how": "当選者だけにメールで連絡（アプリの応募済み会員特典一覧でも確認）",
@@ -891,6 +926,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://www.shop-shimamura.com/item/0162100011160/",
     "verified": true,
     "result_how": "当選者だけにメールで連絡（アプリの応募済み会員特典一覧でも確認）",
@@ -916,6 +952,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://www.shop-shimamura.com/item/0162100011070/",
     "verified": true,
     "result_how": "当選者だけにメールで連絡（アプリの応募済み会員特典一覧でも確認）",
@@ -941,6 +978,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://www.shop-shimamura.com/item/0162100011272/",
     "verified": true,
     "result_how": "当選者だけにメールで連絡（アプリの応募済み会員特典一覧でも確認）",
@@ -966,6 +1004,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://www.shop-shimamura.com/item/0162100011271/",
     "verified": true,
     "result_how": "当選者だけにメールで連絡（アプリの応募済み会員特典一覧でも確認）",
@@ -994,6 +1033,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/ghwur",
     "verified": true
   },
@@ -1018,6 +1058,7 @@ window.LOTTERIES = [
       "その他"
     ],
     "forms": [],
+    "receive": "B",
     "url": "https://livepocket.jp/e/my4kc",
     "verified": true
   },
@@ -1038,6 +1079,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
     "same_page": true,
     "verified": false
@@ -1059,6 +1101,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
     "same_page": true,
     "verified": false
@@ -1080,6 +1123,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
     "same_page": true,
     "verified": false
@@ -1101,6 +1145,7 @@ window.LOTTERIES = [
     "note": "1人1回まで",
     "conditions": null,
     "forms": [],
+    "receive": "B",
     "url": "https://livepocket.jp/e/w942r",
     "verified": true
   },
@@ -1123,6 +1168,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "B",
     "url": "https://x.com/SS60_ikebukuo/status/2130264464905970023",
     "verified": true
   },
@@ -1144,6 +1190,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "B",
     "url": "https://x.com/bookoff_20381/status/2129386857163358528",
     "verified": false
   },
@@ -1165,6 +1212,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "B",
     "url": "https://livepocket.jp/e/btqiy",
     "verified": true
   },
@@ -1186,6 +1234,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "B",
     "url": "https://livepocket.jp/e/3snwc",
     "verified": true
   },
@@ -1210,6 +1259,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "A",
     "url": null,
     "verified": false
   },
@@ -1233,6 +1283,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1256,6 +1307,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1279,6 +1331,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1302,6 +1355,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1323,6 +1377,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1346,6 +1401,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1369,6 +1425,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1392,6 +1449,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1415,6 +1473,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1438,6 +1497,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1459,6 +1519,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1482,6 +1543,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -1506,7 +1568,8 @@ window.LOTTERIES = [
     ],
     "forms": [
       "box_shrink"
-    ]
+    ],
+    "receive": "A"
   },
   {
     "id": "amiami-20261204-storm-emeralda",
@@ -1529,7 +1592,8 @@ window.LOTTERIES = [
     ],
     "forms": [
       "box_shrink"
-    ]
+    ],
+    "receive": "A"
   },
   {
     "id": "amiami-20261204-ninja-spinner",
@@ -1552,7 +1616,8 @@ window.LOTTERIES = [
     ],
     "forms": [
       "box_shrink"
-    ]
+    ],
+    "receive": "A"
   },
   {
     "id": "amiami-20261204-mega-symphonia",
@@ -1575,7 +1640,8 @@ window.LOTTERIES = [
     ],
     "forms": [
       "box_shrink"
-    ]
+    ],
+    "receive": "A"
   },
   {
     "id": "amiami-20261204-mega-brave",
@@ -1598,7 +1664,8 @@ window.LOTTERIES = [
     ],
     "forms": [
       "box_shrink"
-    ]
+    ],
+    "receive": "A"
   },
   {
     "id": "amiami-20261204-30th-cardset",
@@ -1621,7 +1688,8 @@ window.LOTTERIES = [
     ],
     "forms": [
       "set"
-    ]
+    ],
+    "receive": "A"
   },
   {
     "id": "edion-20261204-hadou-seeker",
@@ -1640,6 +1708,7 @@ window.LOTTERIES = [
       "box_noshrink",
       "pack"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122501",
     "verified": true,
     "result": "2026-12-24",
@@ -1665,6 +1734,7 @@ window.LOTTERIES = [
       "box_noshrink",
       "pack"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122501",
     "verified": true,
     "result": "2026-12-24",
@@ -1689,6 +1759,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122501",
     "verified": true,
     "result": "2026-12-24",
@@ -1714,6 +1785,7 @@ window.LOTTERIES = [
       "box_noshrink",
       "pack"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122501",
     "verified": true,
     "result": "2026-12-24",
@@ -1736,6 +1808,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122501",
     "verified": true,
     "result": "2026-12-24",
@@ -1761,6 +1834,7 @@ window.LOTTERIES = [
       "box_noshrink",
       "pack"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122501",
     "verified": true,
     "result": "2026-12-24",
@@ -1786,6 +1860,7 @@ window.LOTTERIES = [
       "box_noshrink",
       "pack"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122501",
     "verified": true,
     "result": "2026-12-24",
@@ -1811,6 +1886,7 @@ window.LOTTERIES = [
       "box_noshrink",
       "pack"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122502",
     "verified": true,
     "result": "2026-12-24",
@@ -1836,6 +1912,7 @@ window.LOTTERIES = [
       "box_noshrink",
       "pack"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122502",
     "verified": true,
     "result": "2026-12-24",
@@ -1860,6 +1937,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122502",
     "verified": true,
     "result": "2026-12-24",
@@ -1885,6 +1963,7 @@ window.LOTTERIES = [
       "box_noshrink",
       "pack"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122502",
     "verified": true,
     "result": "2026-12-24",
@@ -1907,6 +1986,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122502",
     "verified": true,
     "result": "2026-12-24",
@@ -1932,6 +2012,7 @@ window.LOTTERIES = [
       "box_noshrink",
       "pack"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122502",
     "verified": true,
     "result": "2026-12-24",
@@ -1957,6 +2038,7 @@ window.LOTTERIES = [
       "box_noshrink",
       "pack"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/poke122502",
     "verified": true,
     "result": "2026-12-24",
@@ -1977,6 +2059,7 @@ window.LOTTERIES = [
     "requirement": "神奈川・平塚のお店の抽選販売。応募の手順や条件はお店の公式X（@TTChiratsuka）の告知で確認",
     "conditions": null,
     "forms": [],
+    "receive": "B",
     "url": null,
     "verified": false
   },
@@ -1992,6 +2075,7 @@ window.LOTTERIES = [
     "requirement": "神奈川・平塚のお店の抽選販売。応募の手順や条件はお店の公式X（@TTChiratsuka）の告知で確認",
     "conditions": null,
     "forms": [],
+    "receive": "B",
     "url": null,
     "verified": false
   },
@@ -2007,6 +2091,7 @@ window.LOTTERIES = [
     "requirement": "神奈川・平塚のお店の抽選販売。応募の手順や条件はお店の公式X（@TTChiratsuka）の告知で確認",
     "conditions": null,
     "forms": [],
+    "receive": "B",
     "url": null,
     "verified": false
   },
@@ -2028,6 +2113,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "B",
     "url": null,
     "verified": false
   },
@@ -2047,6 +2133,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://x.com/cherumo2010/status/2127960685862924673",
     "verified": true
   },
@@ -2066,6 +2153,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "B",
     "url": "https://x.com/cherumo2010/status/2131195733265281154",
     "verified": true
   },
@@ -2085,6 +2173,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://x.com/cherumo2010/status/2127960685862924673",
     "verified": true
   },
@@ -2108,6 +2197,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "C",
     "url": null,
     "verified": false
   },
@@ -2129,6 +2219,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSc-qIPwCa4LC1dm1SUfc2oj4_O7t5fF5XVX2DBNLhvuMNZdaw/viewform",
     "verified": true,
     "buy_start": "2026-12-10",
@@ -2153,6 +2244,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noperi"
     ],
+    "receive": "B",
     "url": "https://x.com/nishigotsutaya/status/2129132894782370297",
     "verified": true
   },
@@ -2174,6 +2266,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noperi"
     ],
+    "receive": "B",
     "url": "https://x.com/nishigotsutaya/status/2130105087230124292",
     "verified": true
   },
@@ -2198,6 +2291,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "note": "購入は12/15（火）の閉店まで。同じレシートは同じ期間のほかの抽選にも使える",
     "url": null,
     "verified": false
@@ -2223,6 +2317,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "note": "購入は12/15（火）の閉店まで。同じレシートは同じ期間のほかの抽選にも使える",
     "url": null,
     "verified": false
@@ -2242,6 +2337,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://dorasuta.membercard.jp/lottery",
     "verified": false,
     "buy_start": "2026-12-13",
@@ -2266,6 +2362,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "A",
     "url": "https://edion-cp.com/edionnet01031",
     "verified": true
   },
@@ -2285,6 +2382,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": null,
     "verified": false
   },
@@ -2304,6 +2402,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": null,
     "verified": false
   },
@@ -2326,6 +2425,7 @@ window.LOTTERIES = [
     "forms": [
       "pack"
     ],
+    "receive": "A",
     "url": "https://livepocket.jp/e/k-9vsb8dgc",
     "verified": true,
     "result_how": "LivePocketに登録したメールに結果が届く（12月下旬）",
@@ -2350,6 +2450,7 @@ window.LOTTERIES = [
     "forms": [
       "pack"
     ],
+    "receive": "A",
     "url": "https://livepocket.jp/e/k-9vsb8dgc",
     "verified": true,
     "result_how": "LivePocketに登録したメールに結果が届く（12月下旬）",
@@ -2369,6 +2470,7 @@ window.LOTTERIES = [
     "buy_end": "2026-12-27",
     "conditions": null,
     "forms": [],
+    "receive": "A",
     "url": null,
     "verified": false
   },
@@ -2393,6 +2495,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
     "verified": true
   },
@@ -2417,6 +2520,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "A",
     "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
     "verified": true
   },
@@ -2441,6 +2545,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
     "verified": true
   },
@@ -2460,6 +2565,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://link.amazon/B02Dn5LT0",
     "verified": true
   },
@@ -2479,6 +2585,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://link.amazon/B0dly6e7a",
     "verified": true
   },
@@ -2496,6 +2603,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B0eHMaYp0",
     "verified": true
   },
@@ -2513,6 +2621,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B00Hmcg5r",
     "verified": true
   },
@@ -2532,6 +2641,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://link.amazon/B0fDRxsCp",
     "verified": true
   },
@@ -2551,6 +2661,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://link.amazon/B0dlHmFjh",
     "verified": true
   },
@@ -2570,6 +2681,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://link.amazon/B0c5p0bnY",
     "verified": true
   },
@@ -2589,6 +2701,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://link.amazon/B0gotrBGm",
     "verified": true
   },
@@ -2608,6 +2721,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://link.amazon/B001NVDTE",
     "verified": true
   },
@@ -2627,6 +2741,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://link.amazon/B0bJxFspZ",
     "verified": true
   },
@@ -2646,6 +2761,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://link.amazon/B04f4CUvm",
     "verified": true
   },
@@ -2665,6 +2781,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://link.amazon/B09eGzfDp",
     "verified": true
   },
@@ -2682,6 +2799,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B0gwjFdTh",
     "verified": true
   },
@@ -2699,6 +2817,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B05HT3qKo",
     "verified": true
   },
@@ -2716,6 +2835,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B05VMh21T",
     "verified": true
   },
@@ -2733,6 +2853,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B0gFxOFXb",
     "verified": true
   },
@@ -2750,6 +2871,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B0hqEwckv",
     "verified": true
   },
@@ -2767,6 +2889,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B02hO0K23",
     "verified": true
   },
@@ -2784,6 +2907,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B004HFjk7",
     "verified": true
   },
@@ -2801,6 +2925,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B0egC2Y7p",
     "verified": true
   },
@@ -2818,6 +2943,7 @@ window.LOTTERIES = [
       "会員登録"
     ],
     "forms": [],
+    "receive": "A",
     "url": "https://link.amazon/B0hvqrSv1",
     "verified": true
   },
@@ -2842,6 +2968,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています",
     "url": "https://livepocket.jp/e/5ac26",
     "verified": true
@@ -2867,6 +2994,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています",
     "url": "https://livepocket.jp/e/c6g_k",
     "verified": true
@@ -2888,6 +3016,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "A",
     "url": "https://livepocket.jp/e/yu8t5il",
     "verified": true,
     "branches": [
@@ -2979,6 +3108,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://pokemon.fukufukutoreka.com/lottery/33",
     "verified": true
   },
@@ -3001,6 +3131,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://pokemon.fukufukutoreka.com/lottery/34",
     "verified": true
   },
@@ -3025,6 +3156,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/z9ek8a",
     "verified": true
   },
@@ -3045,6 +3177,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "A",
     "url": "https://livepocket.jp/e/myrva",
     "verified": true,
     "branches": [
@@ -3147,6 +3280,7 @@ window.LOTTERIES = [
     "forms": [
       "pack"
     ],
+    "receive": "C",
     "url": "https://livepocket.jp/e/147_a",
     "verified": true,
     "buy_start": "2026-12-11",
@@ -3168,6 +3302,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://livepocket.jp/e/6543w",
     "verified": true,
     "buy_start": "2026-12-10",
@@ -3189,6 +3324,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://livepocket.jp/e/81q_0",
     "verified": true
   },
@@ -3210,6 +3346,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "C",
     "url": "https://livepocket.jp/e/bnvs6",
     "verified": true,
     "buy_start": "2026-12-11",
@@ -3233,6 +3370,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "C",
     "url": "https://livepocket.jp/e/4hrzo",
     "verified": true,
     "buy_start": "2026-12-11",
@@ -3255,6 +3393,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=DdSb7uhrcp",
     "verified": true,
     "branches": [
@@ -3313,6 +3452,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=DdSb7uhrcp",
     "verified": true,
     "branches": [
@@ -3371,6 +3511,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=DdSb7uhrcp",
     "verified": true,
     "branches": [
@@ -3423,6 +3564,7 @@ window.LOTTERIES = [
       "本人確認"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=DdSb7uhrcp",
     "verified": true,
     "branches": [
@@ -3477,6 +3619,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://www.gangi.co.jp/blog/drawsale-726",
     "verified": true
   },
@@ -3500,6 +3643,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://myca.dmm.com/campaign/30thbox-dec03",
     "verified": false
   },
@@ -3518,6 +3662,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://myca.dmm.com/campaign/pokeca151box-1yen",
     "verified": false
   },
@@ -3544,7 +3689,8 @@ window.LOTTERIES = [
     ],
     "forms": [
       "set"
-    ]
+    ],
+    "receive": "C"
   },
   {
     "id": "kiddyland-fujimi-20261205-hadou-seeker",
@@ -3567,6 +3713,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/3z17o",
     "verified": true
@@ -3592,6 +3739,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/q0enl",
     "verified": true
@@ -3617,6 +3765,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/wygwu",
     "verified": true
@@ -3642,6 +3791,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/km-yx",
     "verified": true
@@ -3667,6 +3817,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/pbr4s",
     "verified": true
@@ -3692,6 +3843,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/tbkuf",
     "verified": true
@@ -3717,6 +3869,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/va12o",
     "verified": true
@@ -3742,6 +3895,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=OwgZU1abqI",
     "verified": true
   },
@@ -3768,6 +3922,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/7tg7_",
     "same_page": true,
     "verified": true
@@ -3795,6 +3950,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/7tg7_",
     "same_page": true,
     "verified": true
@@ -3822,6 +3978,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/7tg7_",
     "same_page": true,
     "verified": true
@@ -3849,6 +4006,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/7tg7_",
     "same_page": true,
     "verified": true
@@ -3876,6 +4034,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/7tg7_",
     "same_page": true,
     "verified": true
@@ -3903,6 +4062,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/7tg7_",
     "same_page": true,
     "verified": true
@@ -3930,6 +4090,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/7tg7_",
     "same_page": true,
     "verified": true
@@ -3957,6 +4118,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/7tg7_",
     "same_page": true,
     "verified": true
@@ -3984,6 +4146,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/7tg7_",
     "same_page": true,
     "verified": true
@@ -4011,6 +4174,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/7tg7_",
     "same_page": true,
     "verified": true
@@ -4031,6 +4195,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": "https://x.com/BO_TATOMI_HOBBY/status/2130469567776595986",
     "verified": true,
     "result": "2026-12-18",
@@ -4058,6 +4223,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "A",
     "url": "https://www.gangi.co.jp/blog/drawsale-729",
     "verified": true
   },
@@ -4082,6 +4248,7 @@ window.LOTTERIES = [
     "forms": [
       "pack"
     ],
+    "receive": "B",
     "url": "https://x.com/mito_labo/status/2130947664527388720",
     "verified": true,
     "result_how": "当選者だけにXのチャット（DM）で連絡（12/14〜12/17）"
@@ -4104,6 +4271,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://x.com/utsunomiya_labo/status/2131563060209062268",
     "verified": false
   },
@@ -4128,6 +4296,7 @@ window.LOTTERIES = [
     "forms": [
       "pack"
     ],
+    "receive": "C",
     "url": "https://x.com/koriyama_labo/status/2131595205577216005",
     "verified": true
   },
@@ -4149,6 +4318,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://x.com/niigata_labo/status/2131327993092170217",
     "verified": true
   },
@@ -4173,6 +4343,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "B",
     "url": "https://cloud-pass.jp/pr/79f1fb952d2c4140d78bcd116acbf3790826c9c67ef4b5d88afc50082fd67a02",
     "verified": true
   },
@@ -4197,6 +4368,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "B",
     "url": "https://cloud-pass.jp/pr/79f1fb952d2c4140d78bcd116acbf3790826c9c67ef4b5d88afc50082fd67a02",
     "verified": true
   },
@@ -4220,6 +4392,7 @@ window.LOTTERIES = [
     "forms": [
       "box_shrink"
     ],
+    "receive": "C",
     "url": "https://x.com/sanyodoTCG_hozu/status/2131328150328189302",
     "verified": true
   },
@@ -4241,6 +4414,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://x.com/sanyodoTCG_hozu/status/2131328150328189302",
     "verified": true
   },
@@ -4265,6 +4439,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています",
     "url": "https://livepocket.jp/e/c9xgg",
     "verified": true
@@ -4290,6 +4465,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています",
     "url": "https://livepocket.jp/e/ajik6",
     "verified": true
@@ -4316,6 +4492,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": "https://livepocket.jp/e/ajvfo",
     "verified": true
   },
@@ -4338,6 +4515,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "A",
     "url": "https://livepocket.jp/e/vbaf0",
     "verified": true,
     "branches": [
@@ -4393,6 +4571,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "A",
     "url": "https://livepocket.jp/e/yd6es",
     "verified": true,
     "branches": [
@@ -4432,6 +4611,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/uy4h8",
     "verified": true,
     "same_page": true
@@ -4458,6 +4638,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/uy4h8",
     "verified": true,
     "same_page": true
@@ -4484,6 +4665,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/uy4h8",
     "verified": true,
     "same_page": true
@@ -4509,6 +4691,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/k26v4",
     "verified": true
   },
@@ -4533,6 +4716,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "C",
     "url": "https://livepocket.jp/e/dmed6",
     "verified": true
   },
@@ -4548,6 +4732,7 @@ window.LOTTERIES = [
     "requirement": "千葉の店（市原市）。入荷分の週末の抽選。応募方法と条件はお店の告知で確認してください",
     "conditions": null,
     "forms": [],
+    "receive": "B",
     "url": "https://x.com/TSUTAYA74558903/status/2131009263728521430",
     "verified": false
   },
@@ -4566,6 +4751,7 @@ window.LOTTERIES = [
     "requirement": "福岡の店（イオンモール福岡内）。店頭のQRコードからLivePocketで応募する再入荷分の抽選。受付は12/15の閉店まで、当選発表は12/16の営業時間中",
     "conditions": null,
     "forms": [],
+    "receive": "C",
     "url": "https://x.com/ftb_fukuoka_tcg/status/2131574851840475378",
     "verified": true
   },
@@ -4585,6 +4771,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "C",
     "url": "https://x.com/sendai_labo/status/2131675081885769809",
     "verified": true
   },
@@ -4606,6 +4793,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "C",
     "url": "https://forms.gle/BFuV4yjVkQehGAuQ8",
     "verified": true,
     "buy_start": "2026-12-17",
@@ -4633,6 +4821,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/3sunn",
     "verified": true
@@ -4658,6 +4847,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/yhm-b",
     "verified": true
@@ -4683,6 +4873,7 @@ window.LOTTERIES = [
     "forms": [
       "box_noshrink"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/r6zl_",
     "verified": true
@@ -4708,6 +4899,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/rrp0t",
     "verified": true
@@ -4733,6 +4925,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/zetgk",
     "verified": true
@@ -4758,6 +4951,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/ttlu3",
     "verified": true
@@ -4783,6 +4977,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
     "url": "https://livepocket.jp/e/omb3c",
     "verified": true
@@ -4807,6 +5002,7 @@ window.LOTTERIES = [
     "forms": [
       "set"
     ],
+    "receive": "B",
     "url": "https://livepocket.jp/e/kzwga",
     "verified": true
   },
@@ -4822,6 +5018,7 @@ window.LOTTERIES = [
     "requirement": "東京・浜松町の店。12月下旬〜2027年1月中旬に入荷予定の分の予約販売の抽選。応募方法と注意事項はお店の告知で確認してください",
     "conditions": null,
     "forms": [],
+    "receive": "B",
     "url": "https://x.com/maxgame8888/status/2130255991832969663",
     "verified": false
   },
@@ -4843,6 +5040,7 @@ window.LOTTERIES = [
       "SNS"
     ],
     "forms": [],
+    "receive": "B",
     "url": "https://x.com/Redzone_Ike/status/2131964841263018183",
     "verified": true
   }
