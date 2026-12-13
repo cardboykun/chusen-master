@@ -9,8 +9,30 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-13T23:40:00+09:00";
+window.SITE_UPDATED = "2026-12-13T23:50:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "bookoff-lalaporttokyobay-20261213-start-deck-100",
+    "store": "ブックオフ ららぽーとTOKYO-BAY店",
+    "products": [
+      "スタートデッキ100 バトルコレクション"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-15T23:59:00+09:00",
+    "result": "2026-12-16",
+    "result_how": "X のDMで連絡",
+    "buy_start": "2026-12-18",
+    "buy_end": "2026-12-20",
+    "requirement": "ららぽーとTOKYO-BAY店（千葉）の公式Xの抽選告知から応募。当選者にはDMで連絡",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/bookoff_LaLa/status/2131728352411324697",
+    "verified": false
+  },
   {
     "id": "furuichi-stores-20260916-30th-box",
     "store": "古本市場 各店（店ごとの抽選）",
