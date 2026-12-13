@@ -8,7 +8,7 @@
 // result: 当選発表日（任意）。日付だけなら "2026-11-27"、時刻もわかれば "2026-11-27T18:00:00+09:00"。不明なら書かない
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-13T12:13:00+09:00";
+window.SITE_UPDATED = "2026-12-13T14:42:00+09:00";
 window.LOTTERIES = [
   {
     "id": "furuichi-stores-20260916-30th-box",
@@ -4824,5 +4824,26 @@ window.LOTTERIES = [
     "forms": [],
     "url": "https://x.com/maxgame8888/status/2130255991832969663",
     "verified": false
+  },
+  {
+    "id": "redzone-ikebukuro-20261213",
+    "store": "レッドゾーン 池袋店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": "2026-12-13T14:37:00+09:00",
+    "end": "2026-12-23T17:00:00+09:00",
+    "result": "2026-12-25",
+    "result_how": "当選者のみX（Twitter）のDMで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2027-01-31",
+    "requirement": "東京・池袋の店。お店のXアカウントをフォローして、告知の投稿をリポストして応募する未開封BOXの定価抽選販売。当選者にだけDMで連絡が来る",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "url": "https://x.com/Redzone_Ike/status/2131964841263018183",
+    "verified": true
   }
 ];
