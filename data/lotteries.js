@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-14T19:36:00+09:00";
+window.SITE_UPDATED = "2026-12-14T19:40:00+09:00";
 window.LOTTERIES = [
   {
     "id": "bookoff-lalaporttokyobay-20261213-start-deck-100",
@@ -3190,6 +3190,31 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://x.com/sanyodoTCG_hozu/status/2131328150328189302",
+    "verified": true
+  },
+  {
+    "id": "sanyodo-nagahama-20261214-hadou-seeker",
+    "store": "三洋堂トレカ館 長浜店",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "x",
+    "start": "2026-12-14T00:00:00+09:00",
+    "end": "2026-12-16T23:59:00+09:00",
+    "result": "2026-12-17",
+    "result_how": "X のDMで連絡（12/17頃）",
+    "buy_start": "2026-12-18",
+    "buy_end": "2026-12-20",
+    "requirement": "長浜店（滋賀）の公式Xをフォローし、抽選告知の投稿をリポスト。DMを受け取れる設定が必要。当選枠12名、1BOX定価6,000円。来店時に本人確認書類とDM画面を提示",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "C",
+    "url": "https://x.com/sanyodoTCG_naga/status/2132372783804088374",
     "verified": true
   },
   {
