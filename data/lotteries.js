@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-14T19:40:00+09:00";
+window.SITE_UPDATED = "2026-12-14T21:15:00+09:00";
 window.LOTTERIES = [
   {
     "id": "bookoff-lalaporttokyobay-20261213-start-deck-100",
@@ -4077,6 +4077,31 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://x.com/sanyodoikuwa/status/2132309625974178031",
+    "verified": true
+  },
+  {
+    "id": "supportchance-otaroad-20261214",
+    "store": "サポートチャンス オタロード店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-25T20:00:00+09:00",
+    "result": "2026-12-26T19:00:00+09:00",
+    "result_how": "店舗の公式Xで発表",
+    "buy_start": null,
+    "buy_end": null,
+    "requirement": "公式X（@supportchance2）をフォローし、告知投稿をリポスト、コメント欄に「サポチャン」と書いて応募。定価での購入権の抽選。支払いは銀行振込、郵送対応も可",
+    "note": "受け取りは店舗か郵送",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://x.com/supportchance2/status/2132420033297150150",
     "verified": true
   }
 ];
