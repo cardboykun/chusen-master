@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-14T12:32:00+09:00";
+window.SITE_UPDATED = "2026-12-14T19:36:00+09:00";
 window.LOTTERIES = [
   {
     "id": "bookoff-lalaporttokyobay-20261213-start-deck-100",
@@ -2262,6 +2262,29 @@ window.LOTTERIES = [
       }
     ],
     "same_page": true
+  },
+  {
+    "id": "fukufukutoreka-20261214",
+    "store": "福福トレカ 通販店",
+    "products": [
+      "MEGAドリームex"
+    ],
+    "method": "web",
+    "start": "2026-12-14T00:00:00+09:00",
+    "end": "2026-12-20T23:59:00+09:00",
+    "result": "2026-12-21",
+    "buy_end": "2026-12-24T23:59:00+09:00",
+    "requirement": "通販店の会員ログインが必要で、購入履歴が1回以上ある人が対象（初めての人は最初の注文の発送後から参加可）。ほかの商品との同時購入は不可。送料は別。同じ住所・同じ名義の重複注文はキャンセル。当選後は12/24 23:59までに購入",
+    "conditions": [
+      "会員登録",
+      "購入実績"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://pokemon.fukufukutoreka.com/lottery/35",
+    "verified": true
   },
   {
     "id": "fukufukutoreka-20261207",
