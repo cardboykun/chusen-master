@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-14T22:10:00+09:00";
+window.SITE_UPDATED = "2026-12-14T22:55:00+09:00";
 window.LOTTERIES = [
   {
     "id": "bookoff-lalaporttokyobay-20261213-start-deck-100",
@@ -4123,6 +4123,50 @@ window.LOTTERIES = [
     ],
     "receive": "A",
     "url": "https://x.com/supportchance2/status/2132420033297150150",
+    "verified": true
+  },
+  {
+    "id": "cardlabo-namba-20261214-inferno-x",
+    "store": "カードラボ 販売買取センターNAMBA店",
+    "products": [
+      "インフェルノX"
+    ],
+    "method": "x",
+    "start": "2026-12-14T00:00:00+09:00",
+    "end": "2026-12-18T23:59:00+09:00",
+    "result": "2026-12-21",
+    "result_how": "DMで連絡（12/21〜12/24）",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-31",
+    "requirement": "店舗の X アカウントをフォローし、告知の投稿をリポストして応募。当選者にはDMで連絡",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/nanba2_labo/status/2132440254951088336",
+    "verified": true
+  },
+  {
+    "id": "cardlabo-namba-20261214-mega-dream-ex",
+    "store": "カードラボ 販売買取センターNAMBA店",
+    "products": [
+      "MEGAドリームex"
+    ],
+    "method": "x",
+    "start": "2026-12-14T00:00:00+09:00",
+    "end": "2026-12-18T23:59:00+09:00",
+    "result": "2026-12-21",
+    "result_how": "DMで連絡（12/21〜12/24）",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-31",
+    "requirement": "店舗の X アカウントをフォローし、告知の投稿をリポストして応募。当選者にはDMで連絡",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/nanba2_labo/status/2132438516701569177",
     "verified": true
   }
 ];
