@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-14T09:40:00+09:00";
+window.SITE_UPDATED = "2026-12-14T10:45:00+09:00";
 window.LOTTERIES = [
   {
     "id": "bookoff-lalaporttokyobay-20261213-start-deck-100",
@@ -5149,5 +5149,41 @@ window.LOTTERIES = [
     "url": "https://aeonretail.com/Page/k-lottery_cardgame.aspx",
     "same_page": true,
     "verified": false
+  },
+  {
+    "id": "tsutaya-hiratsuka-20261214-30th-box",
+    "store": "TSUTAYA Trading Card 平塚",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2027-01-04T23:59:00+09:00",
+    "requirement": "神奈川・平塚のお店の抽選販売。応募はお店の公式X（@TTChiratsuka）の告知投稿から",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/TTChiratsuka/status/2132273788528328707",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-hiratsuka-20261214-30th-premium-deck",
+    "store": "TSUTAYA Trading Card 平塚",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2027-01-04T23:59:00+09:00",
+    "requirement": "神奈川・平塚のお店の抽選販売。応募はお店の公式X（@TTChiratsuka）の告知投稿から",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/TTChiratsuka/status/2132273788528328707",
+    "verified": true
   }
 ];
