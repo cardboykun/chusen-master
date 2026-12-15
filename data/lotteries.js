@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-15T12:06:00+09:00";
+window.SITE_UPDATED = "2026-12-15T14:33:00+09:00";
 window.LOTTERIES = [
   {
     "id": "hobbystation-20261215",
@@ -4237,6 +4237,110 @@ window.LOTTERIES = [
     ],
     "receive": "B",
     "url": "https://x.com/ayukawa027/status/2132282564341907688",
+    "verified": true
+  },
+  {
+    "id": "teez-utazu-20261215-storm-emeralda",
+    "store": "ティーズ イオンタウン宇多津（香川）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-12-15T12:00:00+09:00",
+    "end": "2026-12-15T23:59:00+09:00",
+    "result": "2026-12-16T13:00:00+09:00",
+    "result_how": "応募結果確認ページで確認（通知なし）",
+    "buy_start": "2026-12-16",
+    "buy_end": "2026-12-20",
+    "requirement": "再販分の1BOX（6,000円）の購入権の抽選。4商品のうち1人1商品だけ応募できる。12/14までに会員登録した人だけが有効。当選したら本人確認証・会員カード・当選画面を持って来店。支払いは現金かPayPayのみ。お渡しのときにシュリンクは外される",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "C",
+    "note": "1人1商品まで",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=0d3NZqHKj8",
+    "verified": true
+  },
+  {
+    "id": "teez-utazu-20261215-hadou-seeker",
+    "store": "ティーズ イオンタウン宇多津（香川）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-15T12:00:00+09:00",
+    "end": "2026-12-15T23:59:00+09:00",
+    "result": "2026-12-16T13:00:00+09:00",
+    "result_how": "応募結果確認ページで確認（通知なし）",
+    "buy_start": "2026-12-16",
+    "buy_end": "2026-12-20",
+    "requirement": "再販分の1BOX（6,000円）の購入権の抽選。4商品のうち1人1商品だけ応募できる。12/14までに会員登録した人だけが有効。当選したら本人確認証・会員カード・当選画面を持って来店。支払いは現金かPayPayのみ。お渡しのときにシュリンクは外される",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "C",
+    "note": "1人1商品まで",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=0d3NZqHKj8",
+    "verified": true
+  },
+  {
+    "id": "teez-utazu-20261215-munikis-zero",
+    "store": "ティーズ イオンタウン宇多津（香川）",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "web",
+    "start": "2026-12-15T12:00:00+09:00",
+    "end": "2026-12-15T23:59:00+09:00",
+    "result": "2026-12-16T13:00:00+09:00",
+    "result_how": "応募結果確認ページで確認（通知なし）",
+    "buy_start": "2026-12-16",
+    "buy_end": "2026-12-20",
+    "requirement": "再販分の1BOX（6,000円）の購入権の抽選。4商品のうち1人1商品だけ応募できる。12/14までに会員登録した人だけが有効。当選したら本人確認証・会員カード・当選画面を持って来店。支払いは現金かPayPayのみ。お渡しのときにシュリンクは外される",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "C",
+    "note": "1人1商品まで",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=0d3NZqHKj8",
+    "verified": true
+  },
+  {
+    "id": "teez-utazu-20261215-ninja-spinner",
+    "store": "ティーズ イオンタウン宇多津（香川）",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": "2026-12-15T12:00:00+09:00",
+    "end": "2026-12-15T23:59:00+09:00",
+    "result": "2026-12-16T13:00:00+09:00",
+    "result_how": "応募結果確認ページで確認（通知なし）",
+    "buy_start": "2026-12-16",
+    "buy_end": "2026-12-20",
+    "requirement": "再販分の1BOX（6,000円）の購入権の抽選。4商品のうち1人1商品だけ応募できる。12/14までに会員登録した人だけが有効。当選したら本人確認証・会員カード・当選画面を持って来店。支払いは現金かPayPayのみ。お渡しのときにシュリンクは外される",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "C",
+    "note": "1人1商品まで",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=0d3NZqHKj8",
     "verified": true
   }
 ];
