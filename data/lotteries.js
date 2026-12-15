@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-15T11:40:00+09:00";
+window.SITE_UPDATED = "2026-12-15T11:58:00+09:00";
 window.LOTTERIES = [
   {
     "id": "bookoff-lalaporttokyobay-20261213-start-deck-100",
@@ -4216,6 +4216,82 @@ window.LOTTERIES = [
     ],
     "receive": "B",
     "url": "https://livepocket.jp/e/9xjhk",
+    "verified": true
+  },
+  {
+    "id": "furuichi-okayama-20261215",
+    "store": "ふるいち イオンモール岡山店（岡山）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-15T10:00:00+09:00",
+    "end": "2026-12-15T21:00:00+09:00",
+    "result": "2026-12-16",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-21",
+    "requirement": "ふるいちイオンモール岡山店がLivePocketで受け付ける抽選。箱なしの20パック（税込7,200円）で、1人1回、シュリンクは外して渡されます。当選した本人だけが店頭で購入でき、当選の二次元バーコードと現住所入りの顔写真付き本人確認書類の現物が必要。代理購入はできません。",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "pack"
+    ],
+    "receive": "C",
+    "url": "https://livepocket.jp/e/8vxjs",
+    "verified": true
+  },
+  {
+    "id": "furuichi-harayamadai-20261215-30th-box",
+    "store": "古本市場 原山台店（大阪）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-15T12:00:00+09:00",
+    "end": "2026-12-15T22:00:00+09:00",
+    "result": "2026-12-16",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-20",
+    "requirement": "古本市場原山台店がLivePocketで受け付ける1BOX（税込7,200円）の抽選で、1人1回。シュリンクは外して渡されます。当選した本人だけが店頭で購入でき、当選の二次元バーコード・現住所入りの顔写真付き本人確認書類・ふるいちアプリの提示が必要です。",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "アプリ"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "C",
+    "url": "https://livepocket.jp/e/lnmv4",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "furuichi-harayamadai-20261215-cardset",
+    "store": "古本市場 原山台店（大阪）",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "web",
+    "start": "2026-12-15T12:00:00+09:00",
+    "end": "2026-12-15T22:00:00+09:00",
+    "result": "2026-12-16",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-20",
+    "requirement": "古本市場原山台店がLivePocketで受け付ける9種セット（税込10,800円）の抽選で、1人1回。当選した本人だけが店頭で購入でき、当選の二次元バーコード・現住所入りの顔写真付き本人確認書類・ふるいちアプリの提示が必要です。",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "アプリ"
+    ],
+    "forms": [
+      "set"
+    ],
+    "receive": "C",
+    "url": "https://livepocket.jp/e/lnmv4",
+    "same_page": true,
     "verified": true
   }
 ];
