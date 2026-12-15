@@ -9,8 +9,33 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-15T11:58:00+09:00";
+window.SITE_UPDATED = "2026-12-15T12:10:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "hobbystation-20261215",
+    "store": "ホビーステーション",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-15T12:00:00+09:00",
+    "end": "2026-12-17T23:59:00+09:00",
+    "result": "2026-12-24",
+    "buy_start": "2026-12-28",
+    "buy_end": "2027-01-07",
+    "requirement": "LivePocketでの抽選で、対象店舗の中から1店舗だけ応募できます（複数店舗に応募すると無効）。1BOX 7,200円（税込）で、当選者は2BOXまで購入できます。本人確認はマイナンバーカードのみで、BOXはシュリンクを外して渡されます。LivePocketの会員登録が必要で、受け取りは応募した店舗の店頭のみ（郵送なし）です。",
+    "note": "当選者は2BOXまで・1人1店舗のみ応募可",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "A",
+    "url": "https://livepocket.jp/e/4b2ri",
+    "verified": true
+  },
   {
     "id": "bookoff-lalaporttokyobay-20261213-start-deck-100",
     "store": "ブックオフ ららぽーとTOKYO-BAY店",
