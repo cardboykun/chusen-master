@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-15T11:30:00+09:00";
+window.SITE_UPDATED = "2026-12-15T11:40:00+09:00";
 window.LOTTERIES = [
   {
     "id": "bookoff-lalaporttokyobay-20261213-start-deck-100",
@@ -4191,6 +4191,31 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://x.com/nanba2_labo/status/2132438516701569177",
+    "verified": true
+  },
+  {
+    "id": "furuichi-zama-20261215",
+    "store": "ふるいち座間店（神奈川）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-15T10:00:00+09:00",
+    "end": "2026-12-15T21:01:00+09:00",
+    "result": "2026-12-16",
+    "buy_start": "2026-12-19",
+    "buy_end": "2026-12-25",
+    "requirement": "ふるいちイオンモール座間店がLivePocketで受け付ける1BOX（税込7,200円）の抽選で、1人1回。当選した本人だけが店頭で購入でき、当選の二次元バーコードと現住所入りの顔写真付き本人確認書類が必要。お店のポイントアプリへの登録も案内されています。",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "アプリ"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "B",
+    "url": "https://livepocket.jp/e/9xjhk",
     "verified": true
   }
 ];
