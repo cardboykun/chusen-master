@@ -196,8 +196,7 @@
   const productOf = (name) => PRODUCTS.find((p) => p.keys.includes(name));
   const lotteriesFor = (p, data = window.LOTTERIES || []) => data.filter((l) => l.products.some((n) => p.keys.includes(n)));
   // 抽選の一覧がある記事があれば記事、無ければ抽選一覧をその商品にしぼって開く（build_pages.product_href とそろえる）
-  const productHref = (p) => p.article && !(PAGES.off || []).includes(p.slug) ? `${BASE}articles/${p.article}.html`
-    : `${BASE}lotteries.html?product=${p.slug || encodeURIComponent(p.keys[0])}`;
+  const productHref = (p) => `${BASE}lotteries.html?product=${p.slug || encodeURIComponent(p.keys[0])}`;
 
   // 商品ウォッチ：ウォッチした商品と「前回見た抽選」をこのブラウザの中だけに記録する（サーバーには送らない）
   const WATCH_KEY = "cm-watch-v1";
