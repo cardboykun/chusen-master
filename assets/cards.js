@@ -219,7 +219,7 @@
     $("b", lb).textContent = $("h3", c).textContent;
     $("small", lb).textContent = $(".no", c).textContent;
     var dd = $$("dd", c);
-    $(".lb-p", lb).innerHTML = "相場 <em>" + dd[0].textContent + "</em>　買取 " + dd[1].textContent;
+    $(".lb-p", lb).innerHTML = "相場 <em>" + dd[0].textContent + "</em>";
     var t = [];
     [["d1", "前日比"], ["d7", "1週間"]].forEach(function (k) {
       var v = c.dataset[k[0]];
