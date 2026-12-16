@@ -3,10 +3,12 @@
   const TZ = "Asia/Tokyo";
   // サイトのトップのURL（このファイルの場所から求める。記事・店舗ページなど、どの階層から読んでも同じ）
   const BASE = new URL("../", document.currentScript ? document.currentScript.src : location.href).href;
-  // build_articles.py が作る data/pages.js：店舗別ページ・商品ページの一覧
+  // build_articles.py が作る data/pages.js：お店の一覧など
   const PAGES = window.PAGES || { stores: [], products: [] };
   const storeOf = (l) => PAGES.stores.find((s) => s.match.some((m) => l.store.includes(m)));
-  const storeHref = (l) => { const s = storeOf(l); return s ? `${BASE}stores/${s.slug}.html` : null; };
+  // お店の抽選の行き先：お店の記事があれば記事の中の一覧、無ければ抽選一覧をそのお店にしぼって開く（build_pages.store_url とそろえる）
+  const storeUrl = (s) => (s.article ? `${BASE}articles/${s.article}.html#lottery` : `${BASE}lotteries.html?store=${s.slug}`);
+  const storeHref = (l) => { const s = storeOf(l); return s ? storeUrl(s) : null; };
   const METHOD = { web: "Web", app: "アプリ", store: "店頭", x: "X", invite: "招待制" };
   const FORM = { box_shrink: "BOX（シュリンク付き）", box_noshrink: "BOX（シュリンクなし）", box_noperi: "BOX（ペリペリなし）", pack: "パック", set: "デッキ・セット商品" };
   // Amazon のアフィリエイトリンク（link.amazon の短いリンク）か。tools/build_pages.py の is_ad() と同じ
@@ -142,7 +144,7 @@
     const c = l.conditions;
     const member = c == null ? "告知で確認" : c.includes("会員登録") ? "必要" : c.length === 0 ? "不要（告知に記載なし）" : "告知に記載なし";
     const s = storeOf(l), n = s ? HIST[s.slug] || 0 : 0;
-    const past = s && n ? `<a href="${BASE}stores/${s.slug}.html">この店の抽選の記録 ${n}回 →</a>` : "この店の抽選の記録はまだありません";
+    const past = s && n ? `<a href="${storeUrl(s)}">この店の抽選の記録 ${n}回 →</a>` : "この店の抽選の記録はまだありません";
     const rows = [["会員登録", esc(member)], ["抽選の方式", esc(HOW[l.method] || l.method)], ["受け取り", esc(receiveOf(l))], ["過去の抽選", past]];
     return `<details class="guide-box" data-id="${esc(l.id)}"${openGuides.has(l.id) ? " open" : ""}><summary>応募の前に確認</summary>`
       + `<dl class="guide-dl">${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl><p class="guide-h">応募のときの注意</p>`
@@ -193,10 +195,9 @@
   const PRODUCTS = window.PRODUCTS || [];
   const productOf = (name) => PRODUCTS.find((p) => p.keys.includes(name));
   const lotteriesFor = (p, data = window.LOTTERIES || []) => data.filter((l) => l.products.some((n) => p.keys.includes(n)));
-  // 商品ページがある商品（記事が無い、または記事が抽選の一覧を出さない＝build_pages.lottery_article）は商品ページを先に
-  const productHref = (p) => p.slug && PAGES.products.includes(p.slug) ? `${BASE}products/${p.slug}.html`
-    : p.article ? `${BASE}articles/${p.article}.html`
-    : `${BASE}lotteries.html?product=${encodeURIComponent(p.keys[0])}`;
+  // 抽選の一覧がある記事があれば記事、無ければ抽選一覧をその商品にしぼって開く（build_pages.product_href とそろえる）
+  const productHref = (p) => p.article && !(PAGES.off || []).includes(p.slug) ? `${BASE}articles/${p.article}.html`
+    : `${BASE}lotteries.html?product=${p.slug || encodeURIComponent(p.keys[0])}`;
 
   // 商品ウォッチ：ウォッチした商品と「前回見た抽選」をこのブラウザの中だけに記録する（サーバーには送らない）
   const WATCH_KEY = "cm-watch-v1";
@@ -311,5 +312,5 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => syncMyButtons());
   else syncMyButtons();
 
-  window.CM = { TZ, METHOD, FORM, esc, dayKey, fmt, fmtDate, statusOf, left, condMatch, sortLotteries, card, PRODUCTS, productOf, lotteriesFor, productHref, storeOf, BASE, productKey, watchLoad, watchSave, watchToggle, syncWatchButtons, activeIds, MY_STATUS, myLoad, mySave, myAdd, myRemove, syncMyButtons, toast, track };
+  window.CM = { TZ, METHOD, FORM, esc, dayKey, fmt, fmtDate, statusOf, left, condMatch, sortLotteries, card, PRODUCTS, productOf, lotteriesFor, productHref, storeOf, storeUrl, BASE, productKey, watchLoad, watchSave, watchToggle, syncWatchButtons, activeIds, MY_STATUS, myLoad, mySave, myAdd, myRemove, syncMyButtons, toast, track };
 })();

@@ -24,7 +24,9 @@
     return d;
   }
 
-  const storeUrl = (it) => it.storeSlug && PAGES.stores.some((s) => s.slug === it.storeSlug) ? `${BASE}stores/${it.storeSlug}.html` : null;
+  const storeUrl = (it) => { const s = it.storeSlug && PAGES.stores.find((x) => x.slug === it.storeSlug); return s ? window.CM.storeUrl(s) : null; };
+  // 共有用の URL に計測の目印を足す（?store= や #lottery が付いていても壊れないように）
+  const withUtm = (u) => { const x = new URL(u); new URLSearchParams(UTM).forEach((v, k) => x.searchParams.set(k, v)); return x.href; };
   const short = (products) => {
     const s = products.slice(0, 3).join("・") + (products.length > 3 ? "ほか" : "");
     return s.length > 60 ? s.slice(0, 58) + "…" : s;
@@ -33,7 +35,7 @@
   const intent = (text) => "https://x.com/intent/post?text=" + encodeURIComponent(text);
 
   function shareText(it) {
-    const url = `${storeUrl(it) || `${BASE}lotteries.html`}?${UTM}`;
+    const url = withUtm(storeUrl(it) || `${BASE}lotteries.html`);
     const p = short(it.products);
     switch (it.status) {
       case "plan": return `${shopName(it)}の抽選に応募予定！\n🎴${p}\n🗓締切 ${it.end ? fmt(it.end) : "未公表"}\n\n締切は「抽選マスター」のマイ抽選で管理中\n#ポケカ抽選 #抽選マスター\n${url}`;
