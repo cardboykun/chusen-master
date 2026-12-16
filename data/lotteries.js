@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-16T16:40:00+09:00";
+window.SITE_UPDATED = "2026-12-16T16:58:00+09:00";
 window.LOTTERIES = [
   {
     "id": "tsutaya-totsuka-20261216-30th-box",
@@ -4387,6 +4387,28 @@ window.LOTTERIES = [
     "receive": "C",
     "note": "1人1商品まで",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=0d3NZqHKj8",
+    "verified": true
+  },
+  {
+    "id": "cardlabo-akiba-gamers-b1-20261216-30th-box",
+    "store": "カードラボ AKIHABARAゲーマーズB1店（東京）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": "2026-12-16T16:46:00+09:00",
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-24T18:00:00+09:00",
+    "result_how": "X で画像発表",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-29",
+    "requirement": "店舗に来店できる人だけが応募できる。BOX はレジで開封し、パックのみ渡し。購入ルールを守れる人のみ",
+    "conditions": [],
+    "forms": [
+      "pack"
+    ],
+    "receive": "B",
+    "url": "https://x.com/gm_b1xxx/status/2133102728109027512",
     "verified": true
   }
 ];
