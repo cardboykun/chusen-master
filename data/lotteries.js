@@ -9,8 +9,32 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-16T13:05:00+09:00";
+window.SITE_UPDATED = "2026-12-16T14:15:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "ganryu-honatsugi-20261216-30th-box",
+    "store": "Ganryu本厚木店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": "2026-12-16T00:00:00+09:00",
+    "end": "2026-12-21T23:59:00+09:00",
+    "result": "2026-12-22",
+    "result_how": "当選者にDMで連絡",
+    "buy_start": "2026-12-26T00:00:00+09:00",
+    "buy_end": "2026-12-27T23:59:00+09:00",
+    "requirement": "お店のXをフォローして告知投稿をリポスト（神奈川・本厚木店）。1BOXが対象。当選確認はマイナンバーカードのみ対応。",
+    "note": "販売期間を過ぎた商品はキャンセル扱い",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/Ganryu_6805/status/2133049477384568864",
+    "verified": false
+  },
   {
     "id": "bookoff-kawasaki-moazu-20261216-30th-box",
     "store": "ブックオフ川崎モアーズ店",
