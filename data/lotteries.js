@@ -9,8 +9,32 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-16T16:58:00+09:00";
+window.SITE_UPDATED = "2026-12-16T22:08:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "eightman-20261216-30th-box",
+    "store": "カードショップ エイトマン通販部",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-26T23:59:00+09:00",
+    "result": "2026-12-27T13:59:00+09:00",
+    "result_how": "メールで連絡",
+    "buy_text": "当選後の案内に従う（郵送）",
+    "requirement": "通販部BASEで2026年11月15日以降に1注文2,999円以上を購入・決済済みの人が対象。注文IDを入力して応募。1BOX 7,200円（税込）、送料900円、1人1回。",
+    "note": "1人1回・1BOXまで",
+    "conditions": [
+      "購入実績"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBc_04bWO_VdA5BiHnrg0lzModOmA8GNrLjg40yHcbuAUF2w/viewform",
+    "verified": true
+  },
   {
     "id": "tsutaya-totsuka-20261216-30th-box",
     "store": "TSUTAYA 戸塚店",
