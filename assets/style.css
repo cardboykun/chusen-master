@@ -1134,3 +1134,49 @@ a:hover>.ac-eye img{transform:scale(1.04)}
 .lot-table td:first-child{width:42%}
 .prose td.nb{white-space:nowrap}
 .lot-table td:first-child small{display:block;color:var(--muted);line-height:1.5}
+
+/* ---------- 記事に埋め込むカードの画像と相場（tools/card_embed.py。2026-12-16） ---------- */
+.prose .ce-rank,.prose .ce-grid{list-style:none;margin:16px 0 10px;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 10px}
+.prose .ce-rank li,.prose .ce-grid li{margin:0;padding:0}
+.ce-rank a,.ce-grid a{color:inherit;text-decoration:none}
+.ce-rank img,.ce-grid img,.ce-one img{display:block;width:100%;height:auto;aspect-ratio:300/419;border-radius:4.5%/3.2%;background:var(--surface-2)}
+.ce-rank a{position:relative;display:block;height:100%}
+.ce-big{grid-column:span 2}
+.ce-big a{padding:14px 10px 10px;border-radius:12px;background:#fff8dc;border:1px solid #efdfa2;text-align:center}
+.ce-row{grid-column:1/-1}
+.ce-row a{display:grid;grid-template-columns:34px 62px minmax(0,1fr);gap:12px;align-items:center;padding:8px 12px 8px 8px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.ce-no{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#3a3a42;color:#fff;font:800 1rem/1 var(--font-num)}
+.ce-big .ce-no{position:absolute;left:-4px;top:-6px;width:40px;height:40px;font-size:1.2rem;box-shadow:0 2px 6px rgba(0,0,0,.25);z-index:1}
+.ce-no.n1{background:#c98f00}.ce-no.n2{background:#7d8794}.ce-no.n3{background:#a65f2d}
+.ce-tx{display:block;line-height:1.45}
+.ce-tx b,.ce-tx small,.ce-tx em,.ce-tx>span{display:block}
+.ce-big .ce-tx{margin-top:8px}
+.ce-tx small,.ce-grid small,.ce-price small{display:block;font-size:.74rem;color:var(--muted);font-weight:500;line-height:1.45}
+.ce-tx em,.ce-grid em,.ce-price b,.ce-boxp{font:800 1.12rem/1.4 var(--font-num);color:var(--brand);white-space:nowrap}
+.ce-tx>span{font-size:.76rem;font-weight:700}
+.ce-up{color:#c62828;font-weight:700}.ce-down{color:#1565c0;font-weight:700}.ce-flat{color:var(--muted)}
+.ce-row .ce-tx{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px}
+.ce-row .ce-tx em,.ce-row .ce-tx>span{text-align:right}
+.ce-row .ce-tx em{grid-column:2;grid-row:1}
+.ce-grid li{grid-column:span 2}
+.ce-grid a{display:block;line-height:1.45;text-align:center}
+.ce-grid b{display:block;margin-top:6px;font-size:.86rem}
+.ce-grid em{font-size:1rem}
+.ce-one{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;align-items:start;margin:16px 0 22px}
+.ce-one.n2,.ce-one.n3{grid-template-columns:1fr;gap:10px}
+.ce-pics{display:flex;gap:10px;justify-content:center}
+.ce-pics a{flex:1 1 0;max-width:220px}
+.prose .ce-price{width:100%;margin:0 0 8px}
+.prose .ce-price th{width:auto;text-align:left;font-weight:800;background:var(--surface-2)}
+.prose .ce-price td{text-align:right;white-space:nowrap}
+.ce-body p{margin:.5em 0!important}
+@media (max-width:600px){
+  .prose .ce-rank,.prose .ce-grid{gap:10px 8px}
+  .ce-big a{padding:12px 6px 8px}
+  .ce-big b{font-size:.84rem}
+  .ce-big em{font-size:1rem}
+  .ce-row a{grid-template-columns:30px 54px minmax(0,1fr);gap:10px}
+  .ce-no{width:30px;height:30px}
+  .ce-one{grid-template-columns:124px minmax(0,1fr);gap:12px}
+  .ce-grid b{font-size:.78rem}
+}
