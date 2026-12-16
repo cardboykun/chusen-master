@@ -92,7 +92,7 @@
       var t=e.target;t.classList.add('is-in');io.unobserve(t);
       t.addEventListener('animationend',function(){t.classList.remove('cm-reveal','is-in');t.style.removeProperty('--d')},{once:true})});
   },{rootMargin:'0px 0px -8% 0px'});
-  var SEL='main .section-head,.list>.card,.product-grid>li,.quick-card,.article-list>li,.popular-list>li,.x-cta,.faq details';
+  var SEL='main .section-head,.list>.card,.product-grid>li,.quick-card,.ac-pick>li,.ac-grid>li,.tp-themes>div,.x-cta,.faq details';
   function watch(scope){
     var els=[].slice.call((scope||document).querySelectorAll(SEL));
     if(scope&&scope.matches&&scope.matches(SEL))els.push(scope);

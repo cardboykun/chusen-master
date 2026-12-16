@@ -112,7 +112,7 @@
   const first = render();
   renderPick();
   // お店・商品にしぼって開いた人には、その抽選を先に見せる（今週の分析と Amazon の欄は下へ）
-  if (st || state.product) ["#amazon-mini", "#weekly"].forEach((id) => { if ($(id)) $("#past").after($(id)); });
+  if (st || state.product) ["#tiles", "#watch", "#today", "#amazon-mini", "#weekly"].forEach((id) => { if ($(id)) $("#past").after($(id)); });
   if (first) requestAnimationFrame(() => first.scrollIntoView({ block: "start" }));
   else if (st || state.product) requestAnimationFrame(() => $("#pick").scrollIntoView({ block: "start" }));
   setInterval(render, 60000);

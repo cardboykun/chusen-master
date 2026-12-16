@@ -1,4 +1,4 @@
-// トップページ：受付状況の数字、今日締切、商品タイル。
+// トップ（件数・マイ抽選の状況・Amazon の欄）と抽選一覧（今日締切・ウォッチ・商品タイル）。そのページにある欄だけ動かす（2026-12-16）。
 (() => {
   const { PRODUCTS, lotteriesFor, productHref, statusOf, sortLotteries, card, dayKey, fmt, fmtDate, left, esc, productKey, watchLoad, watchSave, watchToggle, syncWatchButtons } = window.CM;
   const DATA = window.LOTTERIES || [];
@@ -76,13 +76,14 @@
     const now = Date.now();
     const open = DATA.filter((l) => statusOf(l, now) === "open");
     const today = open.filter((l) => l.end && dayKey(new Date(l.end)) === dayKey(new Date(now))).sort((a, b) => new Date(a.end) - new Date(b.end));
-    const upcoming = DATA.filter((l) => statusOf(l, now) === "upcoming");
-    $("#stat-open").textContent = open.length;
-    $("#stat-today").textContent = today.length;
-    $("#stat-upcoming").textContent = upcoming.length;
-
-    $("#today").hidden = !today.length;
+    if ($("#stat-open")) {
+      $("#stat-open").textContent = open.length;
+      $("#stat-today").textContent = today.length;
+    }
+    renderMy(now);
     const box = $("#today-list");
+    if (!box) return;
+    $("#today").hidden = !today.length;
     const opened = new Set([...box.querySelectorAll("details[open]")].map((d) => d.dataset.k)); // 1分ごとの作り直しで、開いた行を閉じない
     box.innerHTML = todayHtml(today, now);
     box.querySelectorAll("details").forEach((d) => { if (opened.has(d.dataset.k)) d.open = true; });
@@ -94,7 +95,6 @@
     $("#product-grid").innerHTML = tiles.map((t) => t.html).join("");
     syncWatchButtons();
     renderWatch(now);
-    renderMy(now);
   }
 
   // マイ抽選の状況（記録があるときだけ出す）
@@ -140,7 +140,7 @@
     sec.hidden = false;
   }
 
-  $("#product-grid").addEventListener("click", (e) => {
+  if ($("#product-grid")) $("#product-grid").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-watch]");
     if (!b) return;
     e.preventDefault();
