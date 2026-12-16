@@ -9,8 +9,77 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-16T12:40:00+09:00";
+window.SITE_UPDATED = "2026-12-16T13:05:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "bookoff-kawasaki-moazu-20261216-30th-box",
+    "store": "ブックオフ川崎モアーズ店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": "2026-12-16T00:00:00+09:00",
+    "end": "2026-12-27T23:59:00+09:00",
+    "result": "2026-12-31",
+    "result_how": "当選者にだけXのDMで連絡",
+    "buy_start": "2027-01-01T00:00:00+09:00",
+    "buy_end": "2027-01-11T22:00:00+09:00",
+    "requirement": "店のXをフォローして、この告知の投稿をリポスト。拡張パック1BOX。購入は店頭のトレカレジで当選DMとXのIDを見せる（画面写真・代理受け取りは不可）。",
+    "note": "1人1アカウント。開封・テープカットされる場合あり",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/bomoazutoreka/status/2133039892011892888",
+    "verified": true
+  },
+  {
+    "id": "bookoff-kawasaki-moazu-20261216-30th-premium-deck",
+    "store": "ブックオフ川崎モアーズ店",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "x",
+    "start": "2026-12-16T00:00:00+09:00",
+    "end": "2026-12-27T23:59:00+09:00",
+    "result": "2026-12-31",
+    "result_how": "当選者にだけXのDMで連絡",
+    "buy_start": "2027-01-01T00:00:00+09:00",
+    "buy_end": "2027-01-11T22:00:00+09:00",
+    "requirement": "店のXをフォローして、この告知の投稿をリポスト。1BOX。購入は店頭のトレカレジで当選DMとXのIDを見せる（画面写真・代理受け取りは不可）。",
+    "note": "1人1アカウント。開封・テープカットされる場合あり",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/bomoazutoreka/status/2133040209738838475",
+    "verified": true
+  },
+  {
+    "id": "bookoff-kawasaki-moazu-20261216-30th-cardset",
+    "store": "ブックオフ川崎モアーズ店",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "x",
+    "start": "2026-12-16T00:00:00+09:00",
+    "end": "2026-12-27T23:59:00+09:00",
+    "result": "2026-12-31",
+    "result_how": "当選者にだけXのDMで連絡",
+    "buy_start": "2027-01-01T00:00:00+09:00",
+    "buy_end": "2027-01-11T22:00:00+09:00",
+    "requirement": "9種セット（各1BOX・計9BOX）での販売で、一部だけの購入は不可。店のXをフォローして、この告知の投稿をリポスト。購入は店頭のトレカレジで当選DMとXのIDを見せる。",
+    "note": "1人1アカウント。開封・テープカットされる場合あり",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/bomoazutoreka/status/2133040642360271048",
+    "verified": true
+  },
   {
     "id": "cardbox-fukuyama-20261214-30th-premium-deck",
     "store": "カードボックス 福山店",
