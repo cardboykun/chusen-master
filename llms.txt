@@ -6,6 +6,7 @@
 - [Where to Buy Pokémon Cards in Japan: Card Shops in Akihabara, Yokohama & Sapporo](https://chusen-master.com/en/pokemon-card-shops-japan.html): 14 trading card shops with address, nearest station, hours, payment, tax-free status and Google rating; how booster box lotteries and secondary-market prices work in Japan; tax-free refund rules from November 2026.
 
 ## Japanese
-- [抽選マスター（トップ）](https://chusen-master.com/): ポケモンカードの抽選販売情報を締切順にまとめたページ
-- [抽選一覧](https://chusen-master.com/lotteries.html)
+- [抽選マスター（トップ）](https://chusen-master.com/): ポケモンカードの抽選の応募方法・新弾・相場の記事と、受付中の抽選への案内
+- [記事一覧](https://chusen-master.com/articles/): 抽選のコツ、お店ごとの応募方法、新弾、BOXの選び方・保管の記事
+- [抽選一覧](https://chusen-master.com/lotteries.html): 受付中の抽選を締切の早い順に並べたページ
 - [札幌・横浜・秋葉原のおすすめカードショップ](https://chusen-master.com/card-shop-guide.html)
