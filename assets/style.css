@@ -981,3 +981,10 @@ main .hero-ev{max-width:none;margin:0 0 14px}
 .past .list{margin-top:12px}
 .pl-h3{margin:20px 0 8px;font-size:1.05rem}
 .article>.product-lottery:last-child{margin-top:20px}
+
+/* 記事の表：スマホで画面の外にはみ出さないように、幅が足りないときは枠（.tbl。build_articles.py が付ける）の中だけ横に動かす（2026-12-16） */
+.prose .tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:600px){
+  .prose th,.prose td{padding:8px 9px;min-width:4.5em}
+  .prose th{white-space:normal;width:auto}
+}
