@@ -9,8 +9,30 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-16T14:15:00+09:00";
+window.SITE_UPDATED = "2026-12-16T16:40:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "tsutaya-totsuka-20261216-30th-box",
+    "store": "TSUTAYA 戸塚店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-20T21:00:00+09:00",
+    "result": "2026-12-21",
+    "result_how": "DMで連絡（予定）",
+    "buy_start": "2026-12-27",
+    "buy_end": "2026-12-27",
+    "requirement": "神奈川の店。店の公式Xの告知投稿から応募する抽選販売。購入は12月27日。",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/TSUTAYA_Card_tk/status/2133072400002822295",
+    "verified": false
+  },
   {
     "id": "ganryu-honatsugi-20261216-30th-box",
     "store": "Ganryu本厚木店",
