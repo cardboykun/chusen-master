@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-17T15:40:00+09:00";
+window.SITE_UPDATED = "2026-12-17T17:10:00+09:00";
 window.LOTTERIES = [
   {
     "id": "otakarasouko-20261217-30th-box",
@@ -2439,6 +2439,29 @@ window.LOTTERIES = [
     "buy_start": "2026-12-19",
     "buy_end": "2026-12-20",
     "note": "当選1通知につき1BOX。シュリンクを外して販売。複数アカウントでの当選は無効"
+  },
+  {
+    "id": "gangi-20261217",
+    "store": "ガンギ HOBBY SHOP（通販）",
+    "products": [
+      "黒炎の支配者"
+    ],
+    "method": "web",
+    "start": "2026-12-17T00:00:00+09:00",
+    "end": "2026-12-23T23:59:00+09:00",
+    "result_how": "当選者だけにメールで連絡",
+    "requirement": "ガンギ HOBBY SHOPの会員限定。公式X（@MS_GANGI）のフォローと対象ポストのリポストをして、ページ内のエントリーフォームから応募。1人1BOXまで（5,400円＋送料）",
+    "note": "当選メールの専用ページから期日内に注文しないとキャンセル",
+    "conditions": [
+      "会員登録",
+      "SNS"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://www.gangi.co.jp/blog/drawsale-732",
+    "verified": true
   },
   {
     "id": "gangi-20261210",

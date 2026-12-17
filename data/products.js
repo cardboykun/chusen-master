@@ -51,6 +51,8 @@ window.PRODUCTS = [
     keys: ["白熱のアルカナ"], article: null, colors: ["#1e3a8a", "#f87171"] },
   { slug: "pokemon-151", name: "ポケモンカード151", kind: "強化拡張パック", release: "2023-06-16", price: "1パック290円",
     keys: ["ポケモンカード151"], article: null, colors: ["#7f1d1d", "#f59e0b"] },
+  { slug: "kokuen-no-shihaisha", name: "黒炎の支配者", kind: "拡張パック", release: "2023-07-28", price: "1パック180円",
+    keys: ["黒炎の支配者"], article: null, colors: ["#7f1d1d", "#f97316"] },
   { slug: "black-bolt", name: "ブラックボルト", kind: "拡張パック", release: "2025-06-06", price: "1パック290円",
     keys: ["ブラックボルト"], article: null, colors: ["#09090b", "#3b82f6"] },
   { slug: "white-flare", name: "ホワイトフレア", kind: "拡張パック", release: "2025-06-06", price: "1パック290円",
