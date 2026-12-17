@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-17T12:30:00+09:00";
+window.SITE_UPDATED = "2026-12-17T15:40:00+09:00";
 window.LOTTERIES = [
   {
     "id": "otakarasouko-20261217-30th-box",
@@ -2359,6 +2359,42 @@ window.LOTTERIES = [
     "receive": "A",
     "url": "https://pokemon.fukufukutoreka.com/lottery/34",
     "verified": true
+  },
+  {
+    "id": "dmmmyca-20261217-30th-box",
+    "store": "DMMマイカ",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-20T23:59:00+09:00",
+    "requirement": "DMMマイカの抽選販売。応募期限が12/20まで延長。受け取りは郵送",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://myca.dmm.com/campaign/30thbox-dec03",
+    "verified": false
+  },
+  {
+    "id": "dmmmyca-20261217-151",
+    "store": "DMMマイカ",
+    "products": [
+      "ポケモンカード151"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-20T23:59:00+09:00",
+    "requirement": "DMMマイカの抽選販売。応募期限が12/20まで延長。受け取りは郵送",
+    "conditions": null,
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://myca.dmm.com/campaign/pokeca151box-1yen",
+    "verified": false
   },
   {
     "id": "dmmmyca-20261204-151",
