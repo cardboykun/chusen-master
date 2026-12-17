@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-17T17:10:00+09:00";
+window.SITE_UPDATED = "2026-12-17T22:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "otakarasouko-20261217-30th-box",
@@ -4164,5 +4164,25 @@ window.LOTTERIES = [
     "receive": "B",
     "url": "https://livepocket.jp/e/klc-f",
     "verified": true
+  },
+  {
+    "id": "cardlabo-toyohashi-20261217",
+    "store": "カードラボ 豊橋店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-20T23:59:00+09:00",
+    "result": "2026-12-21",
+    "result_how": "12/21〜12/23にDMで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-31",
+    "requirement": "愛知県のカードラボ豊橋店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/toyohashi_labo/status/2133543610755043661",
+    "verified": false
   }
 ];
