@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-18T23:58:00+09:00";
+window.SITE_UPDATED = "2026-12-19T00:20:00+09:00";
 window.LOTTERIES = [
   {
     "id": "ganryu-akihabara-20261219-mega-symphonia",
@@ -4604,6 +4604,78 @@ window.LOTTERIES = [
     ],
     "receive": "A",
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5bkjpEUuMUVV03mqMS9jRtgCO2gnkCoYHKhdpt1LKqEXWqg/viewform",
+    "verified": true
+  },
+  {
+    "id": "mintgames-shinsaibashi-20261219-munikis-zero",
+    "store": "MINT GAMES 心斎橋アメリカ村店",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-20T19:59:00+09:00",
+    "result": "2026-12-22",
+    "result_how": "当選者のみメールで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-27",
+    "requirement": "Googleフォームから応募。ムニキスゼロ・ニンジャスピナー・ストームエメラルダの3種セットの抽選販売。店舗Xアカウント（@mint_g_shinsaib）のフォローが必要。受け取り時に本人確認書類が必要。",
+    "note": "お1人様1回まで・重複応募は対象外",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSemsBrVzrApfrHK6BNZtBRiHu0tEAykRlzKZ9xOGiRLB4x9_w/viewform",
+    "verified": true
+  },
+  {
+    "id": "mintgames-shinsaibashi-20261219-ninja-spinner",
+    "store": "MINT GAMES 心斎橋アメリカ村店",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-20T19:59:00+09:00",
+    "result": "2026-12-22",
+    "result_how": "当選者のみメールで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-27",
+    "requirement": "Googleフォームから応募。ムニキスゼロ・ニンジャスピナー・ストームエメラルダの3種セットの抽選販売。店舗Xアカウント（@mint_g_shinsaib）のフォローが必要。受け取り時に本人確認書類が必要。",
+    "note": "お1人様1回まで・重複応募は対象外",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSemsBrVzrApfrHK6BNZtBRiHu0tEAykRlzKZ9xOGiRLB4x9_w/viewform",
+    "verified": true
+  },
+  {
+    "id": "mintgames-shinsaibashi-20261219-storm-emeralda",
+    "store": "MINT GAMES 心斎橋アメリカ村店",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-20T19:59:00+09:00",
+    "result": "2026-12-22",
+    "result_how": "当選者のみメールで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-27",
+    "requirement": "Googleフォームから応募。ムニキスゼロ・ニンジャスピナー・ストームエメラルダの3種セットの抽選販売。店舗Xアカウント（@mint_g_shinsaib）のフォローが必要。受け取り時に本人確認書類が必要。",
+    "note": "お1人様1回まで・重複応募は対象外",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSemsBrVzrApfrHK6BNZtBRiHu0tEAykRlzKZ9xOGiRLB4x9_w/viewform",
     "verified": true
   }
 ];
