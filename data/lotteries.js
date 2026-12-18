@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-18T11:20:00+09:00";
+window.SITE_UPDATED = "2026-12-18T11:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "otakarasouko-20261217-30th-box",
@@ -4257,6 +4257,75 @@ window.LOTTERIES = [
     "receive": "B",
     "same_page": true,
     "url": "https://edion-cp.com/yoko0101",
+    "verified": false
+  },
+  {
+    "id": "joshin-20261218-hadou-seeker",
+    "store": "Joshin webショップ",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-18T13:00:00+09:00",
+    "end": null,
+    "result": null,
+    "requirement": "メールが届いた会員だけが対象。2026年12月3日時点でVIP・プラチナ・ゴールドスマイル会員、メルマガ配信希望、Joshinグループで同じ商品の当選・購入履歴がないこと。当選発表は12月25日午後以降・12月30日午後以降（商品ごとの日程はお店のページで確認）",
+    "conditions": [
+      "会員登録",
+      "購入実績",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "joshin-20261218-storm-emeralda",
+    "store": "Joshin webショップ",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-12-18T13:00:00+09:00",
+    "end": null,
+    "result": null,
+    "requirement": "メールが届いた会員だけが対象。2026年12月3日時点でVIP・プラチナ・ゴールドスマイル会員、メルマガ配信希望、Joshinグループで同じ商品の当選・購入履歴がないこと。当選発表は12月25日午後以降・12月30日午後以降（商品ごとの日程はお店のページで確認）",
+    "conditions": [
+      "会員登録",
+      "購入実績",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "joshin-20261218-30th-box",
+    "store": "Joshin webショップ",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-18T13:00:00+09:00",
+    "end": null,
+    "result": null,
+    "requirement": "メールが届いた会員だけが対象。2026年12月3日時点でVIP・プラチナ・ゴールドスマイル会員、メルマガ配信希望、Joshinグループで同じ商品の当選・購入履歴がないこと。当選発表は12月25日午後以降・12月30日午後以降（商品ごとの日程はお店のページで確認）",
+    "conditions": [
+      "会員登録",
+      "購入実績",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": null,
     "verified": false
   }
 ];
