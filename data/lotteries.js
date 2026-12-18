@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-18T10:25:00+09:00";
+window.SITE_UPDATED = "2026-12-18T11:20:00+09:00";
 window.LOTTERIES = [
   {
     "id": "otakarasouko-20261217-30th-box",
@@ -4209,5 +4209,54 @@ window.LOTTERIES = [
     "receive": "B",
     "url": "https://cloud-pass.jp/pr/7d2368001cf6752cf8f21a441fbba013534eb7b1cb67dbabeccf35bc14f63b5a",
     "verified": true
+  },
+  {
+    "id": "trecacapital-yokohama-20261218-shinshun-a",
+    "store": "トレカキャピタル 横浜西口本店",
+    "products": [
+      "新春セット Aセット（トレカキャピタル）"
+    ],
+    "method": "web",
+    "start": "2026-12-18T10:00:00+09:00",
+    "end": "2026-12-20T23:59:00+09:00",
+    "result": "2026-12-29",
+    "result_how": "当選者のみSMSで連絡",
+    "buy_start": "2027-01-01",
+    "buy_end": "2027-01-11",
+    "requirement": "横浜西口本店限定の新春セット（22,300円）。エディオンの各種会員（クレジット機能付エディオンカード・あんしん保証・アプリ・ID会員）限定で、おひとり様1回。AセットとBセットの同時申込OK。シュリンク外しでのお渡し。中身：ハイクラスパック MEGAドリームex・拡張パック インフェルノX・アビスアイ・メガシンフォニア 各1BOX",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "set"
+    ],
+    "receive": "B",
+    "url": "https://edion-cp.com/yoko0101",
+    "verified": false
+  },
+  {
+    "id": "trecacapital-yokohama-20261218-shinshun-b",
+    "store": "トレカキャピタル 横浜西口本店",
+    "products": [
+      "新春セット Bセット（トレカキャピタル）"
+    ],
+    "method": "web",
+    "start": "2026-12-18T10:00:00+09:00",
+    "end": "2026-12-20T23:59:00+09:00",
+    "result": "2026-12-29",
+    "result_how": "当選者のみSMSで連絡",
+    "buy_start": "2027-01-01",
+    "buy_end": "2027-01-11",
+    "requirement": "横浜西口本店限定の新春セット（22,300円）。エディオンの各種会員（クレジット機能付エディオンカード・あんしん保証・アプリ・ID会員）限定で、おひとり様1回。AセットとBセットの同時申込OK。シュリンク外しでのお渡し。中身：ハイクラスパック MEGAドリームex・拡張パック ストームエメラルダ・ニンジャスピナー・メガブレイブ 各1BOX",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "set"
+    ],
+    "receive": "B",
+    "same_page": true,
+    "url": "https://edion-cp.com/yoko0101",
+    "verified": false
   }
 ];
