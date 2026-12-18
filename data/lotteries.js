@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-18T12:10:00+09:00";
+window.SITE_UPDATED = "2026-12-18T12:45:00+09:00";
 window.LOTTERIES = [
   {
     "id": "otakarasouko-20261217-30th-box",
@@ -481,7 +481,7 @@ window.LOTTERIES = [
     "method": "web",
     "start": "2026-12-07T10:00:00+09:00",
     "end": "2026-12-21T22:00:00+09:00",
-    "requirement": "ふるいち・古本市場の店ごとのLivePocketの抽選（再販分）で、どれも1BOX（税込7,200円）・1人1回。受付中は神奈川のイオンモール大和店・長野のトップブックス上田大屋店（12/17 21時まで）、大阪の門真店・宮城のトップブックスイオンタウン仙台泉大沢店（12/17 21:59まで）、新潟のトップブックス長岡古正寺店（12/17 22時まで）、岡山の豊浜店（12/18 21:59まで）、大阪の東大阪店・南茨木店・埼玉の川口伊刈店・岡山の中仙道店（12/19 22時まで）、愛知のイオンモール東浦店（12/20 21時まで）、岡山の花の街店（12/20 22時まで）、岡山の倉敷中島店（12/21 22時まで）。購入のときは当選の二次元バーコードと顔写真付きの本人確認書類の現物が必要で、代理購入はできません。受け取りは店頭のみで、BOXはシュリンクを外して渡されます（豊浜店・イオンモール東浦店はパックだけで渡す。豊浜店・南茨木店・イオンモール東浦店はふるいちのアプリ会員だけ）。締切は店ごとに違い、早い店は12/17 21時。応募方法・条件は各店の告知で確認してください",
+    "requirement": "ふるいち・古本市場の店ごとのLivePocketの抽選（再販分）で、どれも1BOX（税込7,200円）・1人1回。受付中は兵庫の宝塚店・猪名寺店・東京の竹の塚店・岡山の豊浜店（12/18 21:59〜22時まで）、兵庫のトレカパーク三宮店（12/19 20:01まで）、大分のパークプレイス大分店・広島のイオンモール広島府中店（12/19 21時まで）、大阪の箕面店（12/19 21:59まで）、大阪の東大阪店・南茨木店・庄内店・兵庫の野口店・埼玉の川口伊刈店・岡山の中仙道店・新潟のトップブックス高田西店（12/19 22時まで）、愛知のイオンモール東浦店・福岡のイオンモール福津店（12/20 21時まで）、岡山の花の街店・埼玉の蓮田店（12/20 22時まで）、岡山の倉敷中島店（12/21 22時まで）。購入のときは当選の二次元バーコードと顔写真付きの本人確認書類の現物が必要で、代理購入はできません。受け取りは店頭のみで、BOXはシュリンクを外して渡されます（豊浜店・イオンモール東浦店・竹の塚店・庄内店はパックだけで渡す。豊浜店・南茨木店・イオンモール東浦店・トレカパーク三宮店はふるいちのアプリ会員だけ）。締切は店ごとに違い、早い店は12/18 21:59。応募方法・条件は各店の告知で確認してください",
     "note": "どの店も1人1回・1BOXまで",
     "conditions": [
       "会員登録",
@@ -673,6 +673,78 @@ window.LOTTERIES = [
         "end": "2026-12-21T22:00:00+09:00",
         "how": "LivePocket（シュリンクを外して渡す・当選発表12/22・購入12/25〜12/27）",
         "url": "https://livepocket.jp/e/eyiy0"
+      },
+      {
+        "name": "宝塚店（兵庫）",
+        "end": "2026-12-18T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/65oyv"
+      },
+      {
+        "name": "猪名寺店（兵庫）",
+        "end": "2026-12-18T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/xeyuf"
+      },
+      {
+        "name": "竹の塚店（東京）",
+        "end": "2026-12-18T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/w2q98"
+      },
+      {
+        "name": "トレカパーク三宮店（兵庫）",
+        "end": "2026-12-19T20:01:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/t720i"
+      },
+      {
+        "name": "パークプレイス大分店（大分）",
+        "end": "2026-12-19T21:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/hm5g2"
+      },
+      {
+        "name": "イオンモール広島府中店（広島）",
+        "end": "2026-12-19T21:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/ccwyw"
+      },
+      {
+        "name": "箕面店（大阪）",
+        "end": "2026-12-19T21:59:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/v55lm"
+      },
+      {
+        "name": "トップブックス高田西店（新潟）",
+        "end": "2026-12-19T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/846x8"
+      },
+      {
+        "name": "野口店（兵庫）",
+        "end": "2026-12-19T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/0cyqt"
+      },
+      {
+        "name": "庄内店（大阪）",
+        "end": "2026-12-19T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/uelav"
+      },
+      {
+        "name": "イオンモール福津店（福岡）",
+        "end": "2026-12-20T21:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/uprnw"
+      },
+      {
+        "name": "蓮田店（埼玉）",
+        "end": "2026-12-20T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/38jof"
       }
     ]
   },
@@ -1228,27 +1300,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "biccamera-kagoshima-20261208-30th-box",
-    "store": "ビックカメラ 鹿児島中央駅店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": "2026-12-08T00:00:00+09:00",
-    "end": "2026-12-10T19:00:00+09:00",
-    "result": "2026-12-11",
-    "requirement": "鹿児島のお店の1階レジで受け付ける抽選（先着順ではありません）。マイナンバーカードが必要。受付の時刻・条件はお店の告知で確認してください",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [
-      "pack"
-    ],
-    "receive": "C",
-    "url": "https://x.com/bic_kagoshima/status/2129742690996600974",
-    "verified": true
-  },
-  {
     "id": "tsutaya-moka-20260916",
     "store": "TSUTAYA 真岡店",
     "products": [
@@ -1570,53 +1621,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "bookoff-aeonmallnarita-20261206",
-    "store": "BOOKOFF イオンモール成田店",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-10T23:59:00+09:00",
-    "result": "2026-12-11",
-    "result_how": "当選者だけに X の DM で連絡",
-    "buy_start": "2026-12-12",
-    "buy_end": "2026-12-15",
-    "requirement": "お店の X の抽選の投稿から応募する。千葉県のイオンモール成田店での店頭販売",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://x.com/bookoff_20381/status/2129386857163358528",
-    "verified": false
-  },
-  {
-    "id": "joshin-20261208",
-    "store": "Joshin（アプリ必須）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "app",
-    "start": "2026-12-08T10:00:00+09:00",
-    "end": "2026-12-10T20:00:00+09:00",
-    "result": "2026-12-12",
-    "buy_start": "2026-12-12",
-    "buy_end": "2026-12-14",
-    "requirement": "ゴールドスマイルランク以上が対象で、ジョーシンアプリのインストールが必要。1人20パックまで・シュリンクを外して販売",
-    "conditions": [
-      "アプリ",
-      "会員登録",
-      "その他"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "A",
-    "url": null,
-    "verified": false
-  },
-  {
     "id": "tsutaya-hiratsuka-20261204-terastal-fes-ex",
     "store": "TSUTAYA Trading Card 平塚",
     "products": [
@@ -1722,28 +1726,6 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "A",
     "url": "https://x.com/cherumo2010/status/2127960685862924673",
-    "verified": true
-  },
-  {
-    "id": "tsutaya-nishigotanda-20261208",
-    "store": "TSUTAYA 西五反田店",
-    "products": [
-      "MEGAドリームex"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-10T23:59:00+09:00",
-    "result": "2026-12-11",
-    "result_how": "X の DM で連絡",
-    "requirement": "東京・西五反田のお店の抽選で、当たると1BOXを買える。お店の X をフォローして、抽選の案内の投稿をリポストすると応募になる。BOX はシュリンクとペリペリを外して販売される",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [
-      "box_noperi"
-    ],
-    "receive": "B",
-    "url": "https://x.com/nishigotsutaya/status/2130105087230124292",
     "verified": true
   },
   {
@@ -3911,7 +3893,7 @@ window.LOTTERIES = [
     "start": "2026-12-14T10:00:00+09:00",
     "end": "2026-12-20T23:59:00+09:00",
     "result_how": "メールで当落を連絡",
-    "requirement": "トレカエースの店ごとのLivePocketの抽選（再販分）。受付中は茨城の水戸南店（12/18 21時まで）・下館店（12/19 22時まで）・新取手店・日立鮎川店（どちらも12/20まで）。当選発表は下館店が12/22、ほかの店は12/23の予定。購入のときに本人確認（運転免許証かマイナンバーカード）が必要で、受け取りは店頭のみ。締切は店ごとに違い、早い店は12/18 21時。応募方法・条件は各店の告知で確認してください",
+    "requirement": "トレカエースの店ごとのLivePocketの抽選（再販分）。受付中は茨城の水戸南店（12/18 21時まで）・下館店（12/19 22時まで）・新取手店（12/20 22時まで。ニンジャスピナーとどちらか1つを選んで応募）・日立鮎川店（12/20 23:59まで）。当選発表は下館店が12/22、ほかの店は12/23の予定。購入のときに本人確認（運転免許証かマイナンバーカード）が必要で、受け取りは店頭のみ。締切は店ごとに違い、早い店は12/18 21時。応募方法・条件は各店の告知で確認してください",
     "conditions": [
       "会員登録",
       "本人確認"
@@ -3929,13 +3911,13 @@ window.LOTTERIES = [
       },
       {
         "name": "新取手店（茨城）",
-        "end": null,
+        "end": "2026-12-20T22:00:00+09:00",
         "how": "店頭のQRコードからLivePocket（12/20まで・結果は12/23夜からメール）",
-        "url": "https://x.com/BA_torideTA/status/2132279409096708113"
+        "url": "https://livepocket.jp/e/i8s5g"
       },
       {
         "name": "日立鮎川店（茨城）",
-        "end": null,
+        "end": "2026-12-20T23:59:00+09:00",
         "how": "店頭のQRコードからLivePocket（12/20まで・結果は12/23にメール）",
         "url": "https://x.com/ayukawa027/status/2132282564341907688"
       },
@@ -4194,7 +4176,7 @@ window.LOTTERIES = [
     "id": "cardlabo-toyohashi-20261217",
     "store": "カードラボ 豊橋店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -4214,7 +4196,7 @@ window.LOTTERIES = [
     "id": "pokemoncardlounge-20261218-30th-box",
     "store": "ポケモンカードラウンジ（SHIBUYA TSUTAYA）",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": "2026-12-18T10:00:00+09:00",
@@ -4285,72 +4267,146 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "joshin-20261218-hadou-seeker",
-    "store": "Joshin webショップ",
+    "id": "tsutaya-fujihachimancho-20260916",
+    "store": "TSUTAYA 富士八幡町店",
     "products": [
-      "ハドウシーカー"
+      "30th CELEBRATION BOX"
     ],
-    "method": "web",
-    "start": "2026-12-18T13:00:00+09:00",
-    "end": null,
-    "result": null,
-    "requirement": "メールが届いた会員だけが対象。2026年12月3日時点でVIP・プラチナ・ゴールドスマイル会員、メルマガ配信希望、Joshinグループで同じ商品の当選・購入履歴がないこと。当選発表は12月25日午後以降・12月30日午後以降（商品ごとの日程はお店のページで確認）",
+    "method": "store",
+    "start": "2026-12-18T00:00:00+09:00",
+    "end": "2026-12-19T22:00:00+09:00",
+    "requirement": "静岡の店。店頭のQRコードからLivePocketの応募画面に進み、レジで受け取ったシリアルコードを入れて申し込む抽選",
     "conditions": [
-      "会員登録",
-      "購入実績",
-      "その他"
+      "会員登録"
     ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": null,
-    "verified": false
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/TSUTAYAhachiman/status/2133726438268493975",
+    "verified": true
   },
   {
-    "id": "joshin-20261218-storm-emeralda",
-    "store": "Joshin webショップ",
+    "id": "tsutaya-kanazawa-20260916",
+    "store": "TSUTAYA 金沢店",
     "products": [
-      "ストームエメラルダ"
+      "30th CELEBRATION BOX"
     ],
-    "method": "web",
-    "start": "2026-12-18T13:00:00+09:00",
-    "end": null,
-    "result": null,
-    "requirement": "メールが届いた会員だけが対象。2026年12月3日時点でVIP・プラチナ・ゴールドスマイル会員、メルマガ配信希望、Joshinグループで同じ商品の当選・購入履歴がないこと。当選発表は12月25日午後以降・12月30日午後以降（商品ごとの日程はお店のページで確認）",
+    "method": "store",
+    "start": "2026-12-18T00:00:00+09:00",
+    "end": "2026-12-20T22:00:00+09:00",
+    "requirement": "石川の店。店頭のQRコードを読み取ってLivePocketで応募する1BOXの抽選。QRコード・URLの撮影や拡散は禁止",
     "conditions": [
-      "会員登録",
-      "購入実績",
-      "その他"
+      "会員登録"
     ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": null,
-    "verified": false
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/tsutakanaTCG/status/2133539062334279906",
+    "verified": true
   },
   {
-    "id": "joshin-20261218-30th-box",
-    "store": "Joshin webショップ",
+    "id": "tsutaya-nakatsu-20260916",
+    "store": "TSUTAYA 中津店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "store",
+    "start": "2026-12-14T00:00:00+09:00",
+    "end": "2026-12-20T23:59:00+09:00",
+    "result": "2026-12-22",
+    "buy_start": "2026-12-24",
+    "buy_end": "2026-12-27",
+    "requirement": "大分の店の補充抽選。応募用のQRコードはトレカコーナーの柱に貼ってある。当落発表は12/22、販売は12/24〜12/27",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/T_Nakatsu_TCG/status/2132409490456948774",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-karatsu-20260916",
+    "store": "TSUTAYA 唐津店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "store",
+    "start": "2026-12-18T00:00:00+09:00",
+    "end": "2026-12-21T22:00:00+09:00",
+    "requirement": "佐賀の店。店頭に貼ってある応募用のQRコードからLivePocketで申し込む抽選",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/7704karatsu/status/2133715468418715768",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-tsukidate-20260916",
+    "store": "TSUTAYA 築館店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "store",
+    "start": "2026-12-14T09:00:00+09:00",
+    "end": "2026-12-20T21:00:00+09:00",
+    "result": "2026-12-22",
+    "result_how": "LivePocketからメールで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-27",
+    "requirement": "宮城の店。店頭のQRコードからだけ申し込めるLivePocketの抽選で、1人1BOXまで。受け取りには会員情報が一致するVポイントカードと本人確認書類（運転免許証かマイナンバーカード）が必要。開封して渡される",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "C",
+    "url": "https://livepocket.jp/e/zmjah",
+    "verified": true
+  },
+  {
+    "id": "tsutaya-mitsuyoshi-20260916",
+    "store": "TSUTAYA 光吉店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "store",
+    "start": "2026-12-16T10:00:00+09:00",
+    "end": "2026-12-22T22:59:00+09:00",
+    "result": "2026-12-25T10:00:00+09:00",
+    "buy_start": "2027-01-01T12:00:00+09:00",
+    "buy_end": "2027-01-05T22:59:00+09:00",
+    "requirement": "大分の店の新春初売りの抽選（LivePocket）。1BOX（20パック・税込7,200円）で1人1回。購入は2027/1/1 12時〜1/5 22:59に店頭で、Vポイントカードの提示が必要。配送はなし",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://livepocket.jp/e/xa2l1",
+    "verified": true
+  },
+  {
+    "id": "itoyokado-20261218-30th-box",
+    "store": "イトーヨーカドー・アリオ（一部店舗）",
     "products": [
       "30th CELEBRATION BOX"
     ],
     "method": "web",
-    "start": "2026-12-18T13:00:00+09:00",
-    "end": null,
-    "result": null,
-    "requirement": "メールが届いた会員だけが対象。2026年12月3日時点でVIP・プラチナ・ゴールドスマイル会員、メルマガ配信希望、Joshinグループで同じ商品の当選・購入履歴がないこと。当選発表は12月25日午後以降・12月30日午後以降（商品ごとの日程はお店のページで確認）",
+    "start": "2026-12-18T10:00:00+09:00",
+    "end": "2026-12-20T23:59:00+09:00",
+    "buy_start": "2027-01-08",
+    "buy_end": "2027-01-10",
+    "requirement": "大和鶴間店・アリオ蘇我店・アリオ亀有店・ららぽーと横浜店・アリオ西新井店・アリオ北砂店・アリオ橋本店・あべの店・グランツリー武蔵小杉店のおもちゃ文具売り場で受け取るLivePocketの抽選。1パック税込360円で1人20パックまで・1人1回。顔写真付きの本人確認書類が必要で、LivePocketの登録名と一字でも違うと無効。結果発表は12月下旬にメールで",
     "conditions": [
       "会員登録",
-      "購入実績",
-      "その他"
+      "本人確認"
     ],
     "forms": [
       "box_shrink"
     ],
     "receive": "A",
-    "url": null,
-    "verified": false
+    "url": "https://livepocket.jp/e/n2fb2izzyk",
+    "verified": true
   }
 ];
