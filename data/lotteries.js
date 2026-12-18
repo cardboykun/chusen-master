@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-18T22:20:00+09:00";
+window.SITE_UPDATED = "2026-12-18T22:25:00+09:00";
 window.LOTTERIES = [
   {
     "id": "mintgames-shinsaibashi-20261218-30th-box",
@@ -3666,6 +3666,27 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://x.com/sanyodoikuwa/status/2132309625974178031",
+    "verified": true
+  },
+  {
+    "id": "supportchance-nipponbashi-20261218",
+    "store": "サポートチャンス 大阪日本橋本店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-25T20:00:00+09:00",
+    "result": "2026-12-26T19:00:00+09:00",
+    "result_how": "店舗の公式Xで発表",
+    "requirement": "店舗の公式X（@supportchance_）をフォローし、告知投稿をリポスト、リプ欄に「サポチャン」とコメントして応募。定価販売の抽選",
+    "note": "受け取りは店舗か郵送",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "A",
+    "url": "https://x.com/supportchance_/status/2133884779800285316",
     "verified": true
   },
   {
