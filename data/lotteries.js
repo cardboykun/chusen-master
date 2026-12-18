@@ -4194,13 +4194,14 @@ window.LOTTERIES = [
     "method": "web",
     "start": "2026-12-18T10:00:00+09:00",
     "end": "2026-12-20T23:59:00+09:00",
-    "result": null,
-    "buy_start": null,
-    "buy_end": null,
-    "requirement": "CLOUD PASSから応募。購入履歴があることが条件。受け取りはSHIBUYA TSUTAYAの店頭",
+    "result": "2026-12-28T18:00:00+09:00",
+    "result_how": "12/28(月) 18時以降、順次お知らせ",
+    "buy_start": "2027-01-07",
+    "buy_end": "2027-01-14",
+    "requirement": "CLOUD PASSから応募（1人1回・1BOXまで）。受け取りは1/7〜1/14にSHIBUYA TSUTAYA 5FのPOKÉMON CARD LOUNGEで、登録した顔写真つきの本人確認書類が必要。支払いはキャッシュレスのみ・配送なし",
     "conditions": [
       "会員登録",
-      "購入実績"
+      "本人確認"
     ],
     "forms": [
       "box_shrink"
