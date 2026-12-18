@@ -9,8 +9,35 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-18T12:45:00+09:00";
+window.SITE_UPDATED = "2026-12-18T13:40:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "fullcomp-20261218-30th-box",
+    "store": "フルコンプ 一部店舗（八王子・立川南口・町田・吉祥寺・新宿南口・仙台駅前・福岡天神・札幌駅前）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-18T00:00:00+09:00",
+    "end": "2026-12-20T23:59:00+09:00",
+    "result": "2026-12-22",
+    "result_how": "LivePocketの当選通知メール（12/22〜12/23予定）",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-28",
+    "requirement": "LivePocketアカウントとポケモンカードゲーム プレイヤーズクラブのプレイヤーIDが必要。1BOX 7,200円（税込）・1人1BOXまで、1店舗に1回だけ応募可。購入時はマイナンバーカードで本人確認、当選した店舗で本人のみ購入。",
+    "note": "1店舗に1回・1人1BOXまで",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://livepocket.jp/e/leuru",
+    "verified": false
+  },
   {
     "id": "otakarasouko-20261217-30th-box",
     "store": "お宝創庫グループ（おじゃま館・メディオ！・プレイズ含む一部店舗）",
