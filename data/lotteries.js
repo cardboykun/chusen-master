@@ -9,8 +9,31 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-18T13:40:00+09:00";
+window.SITE_UPDATED = "2026-12-18T15:45:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "mintgames-shinsaibashi-20261218-30th-box",
+    "store": "MINT GAMES 心斎橋アメリカ村店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-20T19:59:00+09:00",
+    "result": "2026-12-22",
+    "result_how": "メールで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-27",
+    "requirement": "Googleフォームから応募。店舗のXアカウント（@mint_g_shinsaib）のフォローが必要。MINTメンバーズ会員番号は任意（アプリ会員でなくても応募可）。複数回・重複応募は対象外。",
+    "note": "1BOXまで・重複応募は対象外",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhM3Ro0kBa9Pf_Me_UzXmx0wSKn8CD4OdEtt6mEWfZSKRd9w/viewform",
+    "verified": true
+  },
   {
     "id": "fullcomp-20261218-30th-box",
     "store": "フルコンプ 一部店舗（八王子・立川南口・町田・吉祥寺・新宿南口・仙台駅前・福岡天神・札幌駅前）",
