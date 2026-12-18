@@ -9,8 +9,88 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-18T22:25:00+09:00";
+window.SITE_UPDATED = "2026-12-18T23:58:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "ganryu-akihabara-20261219-mega-symphonia",
+    "store": "Ganryu秋葉原店",
+    "products": [
+      "メガシンフォニア"
+    ],
+    "method": "store",
+    "start": "2026-12-19T10:00:00+09:00",
+    "end": "2026-12-22T20:59:00+09:00",
+    "result": "2026-12-23",
+    "result_how": "当選者のみ応募時のメールアドレスに連絡（12月23日12時以降に抽選）",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-27",
+    "requirement": "秋葉原店の店頭に掲示される二次元コードから応募。お1人様1回・対象6アイテムの中から1アイテムのみ。メールで当選連絡（当選者のみ）。くわしい条件はお店で確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "B",
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "ganryu-akihabara-20261219-mega-brave",
+    "store": "Ganryu秋葉原店",
+    "products": [
+      "メガブレイブ"
+    ],
+    "method": "store",
+    "start": "2026-12-19T10:00:00+09:00",
+    "end": "2026-12-22T20:59:00+09:00",
+    "result": "2026-12-23",
+    "result_how": "当選者のみ応募時のメールアドレスに連絡（12月23日12時以降に抽選）",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-27",
+    "requirement": "秋葉原店の店頭に掲示される二次元コードから応募。お1人様1回・対象6アイテムの中から1アイテムのみ。メールで当選連絡（当選者のみ）。くわしい条件はお店で確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "B",
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "ganryu-akihabara-20261219-mega-dream-ex",
+    "store": "Ganryu秋葉原店",
+    "products": [
+      "MEGAドリームex"
+    ],
+    "method": "store",
+    "start": "2026-12-19T10:00:00+09:00",
+    "end": "2026-12-22T20:59:00+09:00",
+    "result": "2026-12-23",
+    "result_how": "当選者のみ応募時のメールアドレスに連絡（12月23日12時以降に抽選）",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-27",
+    "requirement": "秋葉原店の店頭に掲示される二次元コードから応募。お1人様1回・対象6アイテムの中から1アイテムのみ。メールで当選連絡（当選者のみ）。くわしい条件はお店で確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "B",
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "ganryu-akihabara-20261219-30th",
+    "store": "Ganryu秋葉原店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "store",
+    "start": "2026-12-19T10:00:00+09:00",
+    "end": "2026-12-22T20:59:00+09:00",
+    "result": "2026-12-23",
+    "result_how": "当選者のみ応募時のメールアドレスに連絡（12月23日12時以降に抽選）",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-27",
+    "requirement": "秋葉原店の店頭に掲示される二次元コードから応募。お1人様1回・対象6アイテムの中から1アイテムのみ。メールで当選連絡（当選者のみ）。くわしい条件はお店で確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "B",
+    "url": null,
+    "verified": false
+  },
   {
     "id": "mintgames-shinsaibashi-20261218-30th-box",
     "store": "MINT GAMES 心斎橋アメリカ村店",
