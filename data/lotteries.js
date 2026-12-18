@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-18T11:30:00+09:00";
+window.SITE_UPDATED = "2026-12-18T12:10:00+09:00";
 window.LOTTERIES = [
   {
     "id": "otakarasouko-20261217-30th-box",
@@ -398,6 +398,31 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://x.com/BOshinyashima/status/2132707892419817492",
+    "verified": true
+  },
+  {
+    "id": "hobbystation-20261218-hadou-seeker",
+    "store": "ホビーステーション",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-18T12:00:00+09:00",
+    "end": "2026-12-20T23:59:00+09:00",
+    "result": "2026-12-25",
+    "buy_start": "2026-12-28",
+    "buy_end": "2027-01-07",
+    "requirement": "LivePocketでの抽選で、対象店舗の中から1店舗だけ応募できます（複数店舗に応募すると無効）。拡張パック1BOX 6,000円（税込）で、当選者は2BOXまで購入できます。本人確認はマイナンバーカードのみで、シュリンクを外しての販売です。LivePocketの会員登録が必要で、購入は応募した店舗の店頭のみです。",
+    "note": "当選者は2BOXまで・1人1店舗のみ応募可",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "A",
+    "url": "https://livepocket.jp/e/xelyi",
     "verified": true
   },
   {
