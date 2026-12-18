@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-18T22:12:00+09:00";
+window.SITE_UPDATED = "2026-12-18T22:20:00+09:00";
 window.LOTTERIES = [
   {
     "id": "mintgames-shinsaibashi-20261218-30th-box",
@@ -1819,6 +1819,29 @@ window.LOTTERIES = [
     "verified": false,
     "buy_start": "2026-12-17",
     "buy_end": "2026-12-23"
+  },
+  {
+    "id": "dmmmyca-20261218-fukubukuro",
+    "store": "DMMマイカ",
+    "products": [
+      "2027 新春 ポケモンカード福袋"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-24T23:59:00+09:00",
+    "result": "2026-12-25",
+    "result_how": "当選者にだけ登録のメールで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-27T23:59:00+09:00",
+    "requirement": "DMMマイカの福袋の抽選販売（30名限定・税込13,000円）。中身は30th CELEBRATION BOX・ストームエメラルダBOX・逆鱗シールド3つ。DMMマイカの会員で、2026/1/1〜12/24にDMMマイカモールで税込5,000円以上買った人が対象。受け取りは郵送",
+    "conditions": [
+      "会員登録",
+      "購入実績"
+    ],
+    "forms": [],
+    "receive": "A",
+    "url": "https://myca.dmm.com/campaign/fukubukuro-pokemon2026",
+    "verified": false
   },
   {
     "id": "edionnet-fukubukuro-20261125",
