@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-19T15:40:00+09:00";
+window.SITE_UPDATED = "2026-12-19T21:15:00+09:00";
 window.LOTTERIES = [
   {
     "id": "ganryu-akihabara-20261219-mega-symphonia",
@@ -4630,6 +4630,50 @@ window.LOTTERIES = [
     ],
     "receive": "B",
     "url": "https://livepocket.jp/e/zbxfr",
+    "verified": true
+  },
+  {
+    "id": "cardlabo-namba-20261219-30th",
+    "store": "カードラボ 販売買取センターNAMBA店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": "2026-12-19T00:00:00+09:00",
+    "end": "2026-12-21T23:59:00+09:00",
+    "result": "2026-12-22",
+    "result_how": "DMで連絡（12/22〜12/24）",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-31",
+    "requirement": "店舗の X アカウントをフォローし、告知の投稿をリポストして応募。当選者にはDMで連絡",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/nanba2_labo/status/2134249353292435758",
+    "verified": true
+  },
+  {
+    "id": "cardlabo-namba-20261219-terastal-fes-ex",
+    "store": "カードラボ 販売買取センターNAMBA店",
+    "products": [
+      "テラスタルフェスex"
+    ],
+    "method": "x",
+    "start": "2026-12-19T00:00:00+09:00",
+    "end": "2026-12-21T23:59:00+09:00",
+    "result": "2026-12-22",
+    "result_how": "DMで連絡（12/22〜12/24）",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-31",
+    "requirement": "店舗の X アカウントをフォローし、告知の投稿をリポストして応募。当選者にはDMで連絡",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/nanba2_labo/status/2134249149403214194",
     "verified": true
   }
 ];
