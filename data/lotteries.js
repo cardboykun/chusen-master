@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-19T12:10:00+09:00";
+window.SITE_UPDATED = "2026-12-19T12:40:00+09:00";
 window.LOTTERIES = [
   {
     "id": "ganryu-akihabara-20261219-mega-symphonia",
@@ -75,7 +75,7 @@ window.LOTTERIES = [
     "id": "ganryu-akihabara-20261219-30th",
     "store": "Ganryu秋葉原店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "store",
     "start": "2026-12-19T10:00:00+09:00",
@@ -611,7 +611,7 @@ window.LOTTERIES = [
     "method": "web",
     "start": "2026-12-07T10:00:00+09:00",
     "end": "2026-12-21T22:00:00+09:00",
-    "requirement": "ふるいち・古本市場の店ごとのLivePocketの抽選（再販分）で、どれも1BOX（税込7,200円）・1人1回。受付中は兵庫の宝塚店・猪名寺店・東京の竹の塚店・岡山の豊浜店（12/18 21:59〜22時まで）、兵庫のトレカパーク三宮店（12/19 20:01まで）、大分のパークプレイス大分店・広島のイオンモール広島府中店（12/19 21時まで）、大阪の箕面店（12/19 21:59まで）、大阪の東大阪店・南茨木店・庄内店・兵庫の野口店・埼玉の川口伊刈店・岡山の中仙道店・新潟のトップブックス高田西店（12/19 22時まで）、愛知のイオンモール東浦店・福岡のイオンモール福津店（12/20 21時まで）、岡山の花の街店・埼玉の蓮田店（12/20 22時まで）、岡山の倉敷中島店（12/21 22時まで）。購入のときは当選の二次元バーコードと顔写真付きの本人確認書類の現物が必要で、代理購入はできません。受け取りは店頭のみで、BOXはシュリンクを外して渡されます（豊浜店・イオンモール東浦店・竹の塚店・庄内店はパックだけで渡す。豊浜店・南茨木店・イオンモール東浦店・トレカパーク三宮店はふるいちのアプリ会員だけ）。締切は店ごとに違い、早い店は12/18 21:59。応募方法・条件は各店の告知で確認してください",
+    "requirement": "ふるいち・古本市場の店ごとのLivePocketの抽選（再販分）で、どれも1BOX（税込7,200円）・1人1回。受付中は兵庫の宝塚店・猪名寺店・東京の竹の塚店・岡山の豊浜店（12/18 21:59〜22時まで）、兵庫のトレカパーク三宮店（12/19 20:01まで）、東京の西大島駅前店（12/19 20:05まで）、大分のパークプレイス大分店・広島のイオンモール広島府中店・岡山のイオンモール倉敷店（12/19 21時まで）、大阪の箕面店（12/19 21:59まで）、大阪の東大阪店・南茨木店・庄内店・兵庫の野口店・埼玉の川口伊刈店・岡山の中仙道店・新潟のトップブックス高田西店・東京の新小岩店（12/19 22時まで）、愛知のイオンモール東浦店・福岡のイオンモール福津店・愛知のイオンモール豊川店（12/20 21時まで）、岡山の花の街店・埼玉の蓮田店・与野本町店・志木店・岡山の高島店（12/20 22時まで）、京都のイオンモール高の原店（12/20 23:59まで）、岡山の倉敷中島店（12/21 22時まで）。購入のときは当選の二次元バーコードと顔写真付きの本人確認書類の現物が必要で、代理購入はできません。受け取りは店頭のみで、BOXはシュリンクを外して渡されます（豊浜店・イオンモール東浦店・竹の塚店・庄内店はパックだけで渡す。豊浜店・南茨木店・イオンモール東浦店・トレカパーク三宮店はふるいちのアプリ会員だけ）。締切は店ごとに違い、早い店は12/18 21:59。応募方法・条件は各店の告知で確認してください",
     "note": "どの店も1人1回・1BOXまで",
     "conditions": [
       "会員登録",
@@ -875,6 +875,54 @@ window.LOTTERIES = [
         "end": "2026-12-20T22:00:00+09:00",
         "how": "LivePocket",
         "url": "https://livepocket.jp/e/38jof"
+      },
+      {
+        "name": "西大島駅前店（東京）",
+        "end": "2026-12-19T20:05:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/ob4te"
+      },
+      {
+        "name": "イオンモール倉敷店（岡山）",
+        "end": "2026-12-19T21:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/0s0ge"
+      },
+      {
+        "name": "新小岩店（東京）",
+        "end": "2026-12-19T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/b8-bc"
+      },
+      {
+        "name": "イオンモール豊川店（愛知）",
+        "end": "2026-12-20T21:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/vvce2"
+      },
+      {
+        "name": "与野本町店（埼玉）",
+        "end": "2026-12-20T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/6yzcy"
+      },
+      {
+        "name": "志木店（埼玉）",
+        "end": "2026-12-20T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/ilcg6"
+      },
+      {
+        "name": "高島店（岡山）",
+        "end": "2026-12-20T22:00:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/ecl4u"
+      },
+      {
+        "name": "イオンモール高の原店（京都）",
+        "end": "2026-12-20T23:59:00+09:00",
+        "how": "LivePocket",
+        "url": "https://livepocket.jp/e/e4_v7"
       }
     ]
   },
@@ -1065,38 +1113,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "bazooka-stores-20261127",
-    "store": "トレカショップバズーカ 各店（店ごとの抽選）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-11T23:59:00+09:00",
-    "requirement": "愛知の名古屋店・豊田店の定価販売の抽選（数は少なめ）。各店のXの抽選の投稿をリポストし、名古屋店と豊田店の両方のアカウントをフォローすると応募になる。締切はどちらも12/11 23:59。応募方法・条件は各店の告知で確認してください",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/bazuka_nagoya/status/2113583740110909888",
-    "verified": true,
-    "branches": [
-      {
-        "name": "名古屋店",
-        "end": "2026-12-11T23:59:00+09:00",
-        "how": "X（リポスト＋2店のフォロー）",
-        "url": "https://x.com/bazuka_nagoya/status/2113583740110909888"
-      },
-      {
-        "name": "豊田店",
-        "end": "2026-12-11T23:59:00+09:00",
-        "how": "X（リポスト＋2店のフォロー）",
-        "url": "https://x.com/bazuka_toyota/status/2113582334935208321"
-      }
-    ]
-  },
-  {
     "id": "tsutaya-kinshicho-20260916",
     "store": "TSUTAYA Trading Card 錦糸町",
     "products": [
@@ -1120,47 +1136,6 @@ window.LOTTERIES = [
     "receive": "B",
     "url": "https://livepocket.jp/e/1ls4v",
     "verified": true
-  },
-  {
-    "id": "cardstadium-shuri-20261210",
-    "store": "カードスタジアム 首里店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-09T16:18:00+09:00",
-    "end": "2026-12-11T23:59:00+09:00",
-    "result": "2026-12-15",
-    "requirement": "LivePocketの抽選受付ページから応募。12/18再販売分。購入は店舗で",
-    "conditions": null,
-    "forms": [],
-    "receive": "C",
-    "url": "https://livepocket.jp/e/1hktw",
-    "verified": true,
-    "buy_start": "2026-12-18",
-    "buy_end": "2026-12-21"
-  },
-  {
-    "id": "tsutaya-fuchu-ekimae-20261209",
-    "store": "TSUTAYA 府中駅前店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-11T23:59:00+09:00",
-    "result": "2026-12-12",
-    "result_how": "DMで連絡",
-    "requirement": "東京・府中駅前のお店の抽選販売。お店のXの投稿から応募。12/11まで受付、当選連絡は12/12にDM、購入は当選発表から12/18まで",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://x.com/ttc_fuchu/status/2130518686838685725",
-    "verified": true,
-    "buy_start": "2026-12-12",
-    "buy_end": "2026-12-18"
   },
   {
     "id": "trecaace-shimodate-20261207",
@@ -1214,30 +1189,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "tsutaya-kitaurawa-20260916",
-    "store": "TSUTAYA 17号北浦和店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-09T10:00:00+09:00",
-    "end": "2026-12-11T22:00:00+09:00",
-    "result": "2026-12-12",
-    "result_how": "LivePocketのマイページ（申し込みNo.）で確認",
-    "buy_start": "2026-12-15",
-    "buy_end": "2026-12-17",
-    "requirement": "埼玉の店。店頭でスタッフから受け取るシリアルコードを使ってLivePocketで応募する1BOX（7,200円）の抽選。購入のときに運転免許証・マイナンバーカードなどで本人確認。受け取りは店頭のみで発送なし",
-    "note": "1人1回・1BOXまで",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://livepocket.jp/e/ckra2",
-    "verified": true
-  },
-  {
     "id": "rakutenbooks-20261211-hadou-seeker",
     "store": "楽天ブックス",
     "products": [
@@ -1257,33 +1208,6 @@ window.LOTTERIES = [
     "receive": "A",
     "url": "https://books.rakuten.co.jp/rb/18664603/",
     "verified": false
-  },
-  {
-    "id": "cardbox-funabashi-20261208-ninja-spinner",
-    "store": "カードボックス 船橋駅前店",
-    "products": [
-      "ニンジャスピナー"
-    ],
-    "method": "web",
-    "start": "2026-12-08T00:00:00+09:00",
-    "end": "2026-12-11T23:59:00+09:00",
-    "result": "2026-12-12T18:00:00+09:00",
-    "result_how": "応募結果の確認ページで自分で確認（個別の連絡はなし）",
-    "buy_start": "2026-12-12",
-    "buy_end": "2026-12-16",
-    "requirement": "千葉・船橋のカードショップ。1BOXの購入権利の抽選で、応募は3商品のうち1つだけ。会員番号が220で始まるお店の会員カードが必要。当選番号・本人確認書類・会員カードを持って店頭で購入。支払いは現金のみ。受け渡し時にシュリンクは外される。当選して買わないと今後の抽選に応募できなくなる",
-    "conditions": [
-      "会員登録",
-      "本人確認",
-      "その他"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "B",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=lkbKN1mOeu",
-    "same_page": true,
-    "verified": true
   },
   {
     "id": "rakutenbooks-20261211-special-deck-mega",
@@ -1521,28 +1445,6 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://x.com/ftb_alfk_card/status/2129742698433405057",
-    "verified": true
-  },
-  {
-    "id": "hobbyoff-aikawa-20261206-30th-cardset",
-    "store": "ホビーオフ 愛川店",
-    "products": [
-      "30th CELEBRATION カードセット"
-    ],
-    "method": "store",
-    "start": "2026-12-06T00:00:00+09:00",
-    "end": "2026-12-11T23:59:00+09:00",
-    "buy_start": "2026-12-18",
-    "buy_end": "2026-12-18",
-    "requirement": "神奈川のお店の再入荷分の抽選で、店頭で応募して抽選券を受け取る形。愛川町・厚木市・相模原市に住んでいる人が対象で、同じ住所から1回まで。受け渡しは12/18のみ（テープを切って渡されます）。受付の時刻はお店の告知で確認してください",
-    "conditions": [
-      "その他"
-    ],
-    "forms": [
-      "set"
-    ],
-    "receive": "B",
-    "url": "https://x.com/hobbyoffaikawa/status/2129395403540099203",
     "verified": true
   },
   {
@@ -1857,27 +1759,6 @@ window.LOTTERIES = [
     "receive": "A",
     "url": "https://x.com/cherumo2010/status/2127960685862924673",
     "verified": true
-  },
-  {
-    "id": "dorasuta-20261209",
-    "store": "ドラゴンスター（通販）",
-    "products": [
-      "ニンジャスピナー"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-12-11T23:59:00+09:00",
-    "result": "2026-12-13",
-    "requirement": "ドラゴンスター通販の抽選応募ページから応募",
-    "conditions": null,
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": "https://dorasuta.membercard.jp/lottery",
-    "verified": false,
-    "buy_start": "2026-12-13",
-    "buy_end": "2026-12-19"
   },
   {
     "id": "dorasuta-20261214-30th-box",
@@ -2548,25 +2429,6 @@ window.LOTTERIES = [
     "start": null,
     "end": "2026-12-20T23:59:00+09:00",
     "requirement": "DMMマイカの抽選販売。応募期限が12/20まで延長。受け取りは郵送",
-    "conditions": null,
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": "https://myca.dmm.com/campaign/pokeca151box-1yen",
-    "verified": false
-  },
-  {
-    "id": "dmmmyca-20261204-151",
-    "store": "DMMマイカ",
-    "products": [
-      "ポケモンカード151"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-12-11T23:59:00+09:00",
-    "result": "2026-12-14",
-    "requirement": "DMMマイカの抽選販売。当選発表は12/14以降順次、受け取りは郵送",
     "conditions": null,
     "forms": [
       "box_shrink"
@@ -3743,7 +3605,9 @@ window.LOTTERIES = [
     "conditions": [
       "SNS"
     ],
-    "forms": [],
+    "forms": [
+      "box_shrink"
+    ],
     "receive": "C",
     "url": "https://x.com/sanyodoikuwa/status/2132309625974178031",
     "verified": true
@@ -4682,7 +4546,7 @@ window.LOTTERIES = [
     "id": "cardlabo-shizuoka-20261219",
     "store": "カードラボ 静岡店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
