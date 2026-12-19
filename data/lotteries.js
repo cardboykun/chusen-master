@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-19T00:30:00+09:00";
+window.SITE_UPDATED = "2026-12-19T12:10:00+09:00";
 window.LOTTERIES = [
   {
     "id": "ganryu-akihabara-20261219-mega-symphonia",
@@ -4697,5 +4697,30 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://x.com/shizuoka_labo/status/2133823260030849297",
     "verified": false
+  },
+  {
+    "id": "pao-20261219",
+    "store": "PAO・竜星のPAO 各店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-19T11:50:00+09:00",
+    "end": "2026-12-20T23:59:00+09:00",
+    "result": "2026-12-24",
+    "result_how": "LivePocketから当落の通知（12/24以降の予定）",
+    "buy_start": "2026-12-27",
+    "buy_end": "2026-12-29",
+    "requirement": "再販分の抽選。PAO青梅・堀之内、竜星のPAO八王子・立川・町田・中野・大宮・千葉中央・横浜・多摩境・池袋・秋葉原ロケット無線の12店舗から1店舗だけ選んでLivePocketで応募（1BOX 7,200円・1人1回。重複応募は全部無効）。応募が上限に達すると早めに締め切られます。当選者は12/27の開店から12/29の閉店までに選んだ店舗で、身分証を持って本人が購入（発送なし・代理不可）",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "B",
+    "url": "https://livepocket.jp/e/zbxfr",
+    "verified": true
   }
 ];
