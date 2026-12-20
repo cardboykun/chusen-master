@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-19T21:15:00+09:00";
+window.SITE_UPDATED = "2026-12-20T09:40:00+09:00";
 window.LOTTERIES = [
   {
     "id": "ganryu-akihabara-20261219-mega-symphonia",
@@ -4674,6 +4674,32 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://x.com/nanba2_labo/status/2134249149403214194",
+    "verified": true
+  },
+  {
+    "id": "yellowsubmarine-20261220",
+    "store": "イエローサブマリン",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "web",
+    "start": "2026-12-20T09:00:00+09:00",
+    "end": "2026-12-23T20:00:00+09:00",
+    "result": "2026-12-28",
+    "buy_start": "2026-12-28",
+    "buy_end": "2026-12-31",
+    "note": "1人1回まで・購入は1人2BOXまで",
+    "requirement": "LivePocketから応募・1人1回まで。過去に購入権に当選して購入済みの方は応募不可。当選後はマイナンバーカードの提示が必要。新規の方は300円以上のレシートが必要",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://livepocket.jp/e/5znwl",
     "verified": true
   }
 ];
