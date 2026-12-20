@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-20T12:45:00+09:00";
+window.SITE_UPDATED = "2026-12-20T22:20:00+09:00";
 window.LOTTERIES = [
   {
     "id": "ganryu-akihabara-20261219-mega-symphonia",
@@ -4906,5 +4906,27 @@ window.LOTTERIES = [
     "forms": [],
     "url": "https://x.com/lepton_sunmall/status/2133732571213348959",
     "verified": true
+  },
+  {
+    "id": "dorasuta-20261220-30th-box",
+    "store": "ドラゴンスター",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-20T22:00:00+09:00",
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-25",
+    "buy_start": "2026-12-27",
+    "buy_end": "2026-12-29",
+    "requirement": "ドラゴンスターのモバイル会員限定。メンバーサービスの抽選申込ページから応募。1人1アカウントまで、1BOX 7,200円（税込）。店頭販売のみで発送なし。購入時に身分証明書で本人確認",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "A",
+    "url": "https://dorasuta.membercard.jp/lottery",
+    "verified": false
   }
 ];
