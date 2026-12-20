@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-20T22:20:00+09:00";
+window.SITE_UPDATED = "2026-12-20T22:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "ganryu-akihabara-20261219-mega-symphonia",
@@ -4927,6 +4927,174 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "A",
     "url": "https://dorasuta.membercard.jp/lottery",
+    "verified": false
+  },
+  {
+    "id": "tierone-20261220-30th",
+    "store": "ティアワン 渋谷・浜松",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-31T23:59:00+09:00",
+    "result": "2027-01-02",
+    "buy_start": "2027-01-03",
+    "buy_end": "2027-01-05",
+    "requirement": "東京（渋谷）・静岡（浜松）の店舗の抽選販売。応募はGoogleフォームから。当選連絡はDMで1月2日まで。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSchvIoqP3iAQK2HBqQBO8X3KhLKhgXVkCNrlXcdCT_K3DJ0wQ/viewform",
+    "verified": false
+  },
+  {
+    "id": "tierone-20261220-inferno-x",
+    "store": "ティアワン 渋谷・浜松",
+    "products": [
+      "インフェルノX"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-31T23:59:00+09:00",
+    "result": "2027-01-02",
+    "buy_start": "2027-01-03",
+    "buy_end": "2027-01-05",
+    "requirement": "東京（渋谷）・静岡（浜松）の店舗の抽選販売。応募はGoogleフォームから。当選連絡はDMで1月2日まで。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSchvIoqP3iAQK2HBqQBO8X3KhLKhgXVkCNrlXcdCT_K3DJ0wQ/viewform",
+    "verified": false
+  },
+  {
+    "id": "tierone-20261220-storm-emeralda",
+    "store": "ティアワン 渋谷・浜松",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-31T23:59:00+09:00",
+    "result": "2027-01-02",
+    "buy_start": "2027-01-03",
+    "buy_end": "2027-01-05",
+    "requirement": "東京（渋谷）・静岡（浜松）の店舗の抽選販売。応募はGoogleフォームから。当選連絡はDMで1月2日まで。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSchvIoqP3iAQK2HBqQBO8X3KhLKhgXVkCNrlXcdCT_K3DJ0wQ/viewform",
+    "verified": false
+  },
+  {
+    "id": "tierone-20261220-mega-symphonia",
+    "store": "ティアワン 渋谷・浜松",
+    "products": [
+      "メガシンフォニア"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-31T23:59:00+09:00",
+    "result": "2027-01-02",
+    "buy_start": "2027-01-03",
+    "buy_end": "2027-01-05",
+    "requirement": "東京（渋谷）・静岡（浜松）の店舗の抽選販売。応募はGoogleフォームから。当選連絡はDMで1月2日まで。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSchvIoqP3iAQK2HBqQBO8X3KhLKhgXVkCNrlXcdCT_K3DJ0wQ/viewform",
+    "verified": false
+  },
+  {
+    "id": "tierone-20261220-mega-brave",
+    "store": "ティアワン 渋谷・浜松",
+    "products": [
+      "メガブレイブ"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-31T23:59:00+09:00",
+    "result": "2027-01-02",
+    "buy_start": "2027-01-03",
+    "buy_end": "2027-01-05",
+    "requirement": "東京（渋谷）・静岡（浜松）の店舗の抽選販売。応募はGoogleフォームから。当選連絡はDMで1月2日まで。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSchvIoqP3iAQK2HBqQBO8X3KhLKhgXVkCNrlXcdCT_K3DJ0wQ/viewform",
+    "verified": false
+  },
+  {
+    "id": "tierone-20261220-munikis-zero",
+    "store": "ティアワン 渋谷・浜松",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-31T23:59:00+09:00",
+    "result": "2027-01-02",
+    "buy_start": "2027-01-03",
+    "buy_end": "2027-01-05",
+    "requirement": "東京（渋谷）・静岡（浜松）の店舗の抽選販売。応募はGoogleフォームから。当選連絡はDMで1月2日まで。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSchvIoqP3iAQK2HBqQBO8X3KhLKhgXVkCNrlXcdCT_K3DJ0wQ/viewform",
+    "verified": false
+  },
+  {
+    "id": "tierone-20261220-ninja-spinner",
+    "store": "ティアワン 渋谷・浜松",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-31T23:59:00+09:00",
+    "result": "2027-01-02",
+    "buy_start": "2027-01-03",
+    "buy_end": "2027-01-05",
+    "requirement": "東京（渋谷）・静岡（浜松）の店舗の抽選販売。応募はGoogleフォームから。当選連絡はDMで1月2日まで。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSchvIoqP3iAQK2HBqQBO8X3KhLKhgXVkCNrlXcdCT_K3DJ0wQ/viewform",
+    "verified": false
+  },
+  {
+    "id": "tierone-20261220-abyss-eye",
+    "store": "ティアワン 渋谷・浜松",
+    "products": [
+      "アビスアイ"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-31T23:59:00+09:00",
+    "result": "2027-01-02",
+    "buy_start": "2027-01-03",
+    "buy_end": "2027-01-05",
+    "requirement": "東京（渋谷）・静岡（浜松）の店舗の抽選販売。応募はGoogleフォームから。当選連絡はDMで1月2日まで。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSchvIoqP3iAQK2HBqQBO8X3KhLKhgXVkCNrlXcdCT_K3DJ0wQ/viewform",
+    "verified": false
+  },
+  {
+    "id": "tsutaya-kinshicho-20261220-inferno-x",
+    "store": "TSUTAYA Trading Card 錦糸町",
+    "products": [
+      "インフェルノX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-27T23:59:00+09:00",
+    "requirement": "東京・錦糸町の店の抽選販売。応募はお店のXの投稿から。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/t_kinshi71624/status/2134600832041771092",
     "verified": false
   }
 ];
