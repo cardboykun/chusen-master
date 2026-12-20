@@ -1020,13 +1020,14 @@ a:hover>.ac-eye img{transform:scale(1.04)}
 .ac-lead{display:block;font-size:.92rem;color:var(--muted);line-height:1.75;margin:4px 0}
 .ac-all{text-align:center;margin:26px 0 0}
 .ac-all a{display:inline-block;padding:12px 30px;border-radius:999px;background:var(--cta);color:var(--on-cta);font-weight:700;text-decoration:none}
-.tp-themes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tp-themes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .tp-themes>div{background:var(--surface);border-radius:14px;padding:14px 16px 8px;box-shadow:var(--shadow)}
 .tp-themes img{display:block;height:104px;width:100%;object-fit:contain;margin:0 0 8px}
 .tp-themes h3{font-family:var(--font-head);font-size:1rem;line-height:1.4;margin:0 0 4px;text-align:center}
 .tp-themes ul{list-style:none;margin:0;padding:0}
 .tp-themes li+li{border-top:1px solid var(--line)}
 .tp-themes a{display:block;padding:10px 0;color:var(--text);text-decoration:none;font-size:.86rem;line-height:1.5}
+.tp-themes .more a{font-weight:700;color:var(--accent)}
 .tp-themes a:hover{color:var(--accent);text-decoration:underline}
 .tp-author{display:flex;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
 .tp-author img{border-radius:50%;flex:none}

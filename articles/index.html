@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Outfit:wght@600;800&display=swap">
-<link rel="stylesheet" href="../assets/style.css?v=06c6022e">
+<link rel="stylesheet" href="../assets/style.css?v=e791b747">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TYYTECGVBV"></script>
 <script>
@@ -74,6 +74,8 @@ document.querySelectorAll('.tag-filter button').forEach(b => b.addEventListener(
   document.querySelectorAll('.tag-filter button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
   document.querySelectorAll('.ac-index li').forEach(li => { li.hidden = !!b.dataset.tag && li.dataset.tag !== b.dataset.tag; });
 }));
+const want = new URLSearchParams(location.search).get('tag');  // トップの「ほかの記事も見る」から来たとき
+if (want) document.querySelectorAll('.tag-filter button').forEach(b => { if (b.dataset.tag === want) b.click(); });
 </script>
 </body>
 </html>
