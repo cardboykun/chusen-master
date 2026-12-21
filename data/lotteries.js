@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-21T23:50:00+09:00";
+window.SITE_UPDATED = "2026-12-21T23:55:00+09:00";
 window.LOTTERIES = [
   {
     "id": "bookoff-aeonmallnarita-20261221-30th-premium-deck",
@@ -1123,6 +1123,31 @@ window.LOTTERIES = [
     ],
     "receive": "C",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=TZvg8erUKy",
+    "verified": true
+  },
+  {
+    "id": "cardbox-hiroshima-20261221-30th-box",
+    "store": "カードボックス 広島店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-21T00:00:00+09:00",
+    "end": "2026-12-24T23:59:00+09:00",
+    "result": "2026-12-25",
+    "result_how": "応募結果の確認ページで確認（お店からの通知はなし）",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-30",
+    "requirement": "1BOXを買う権利の抽選。応募にはカードボックスの会員番号・電話番号・名前が必要。購入のときは会員カードと本人確認書類が必要で、受け取りは店頭のみ",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "C",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=ywOlHsh2mz",
     "verified": true
   },
   {
