@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-21T19:50:00+09:00";
+window.SITE_UPDATED = "2026-12-21T21:20:00+09:00";
 window.LOTTERIES = [
   {
     "id": "bookoff-aeonmallnarita-20261221-30th-premium-deck",
@@ -4295,5 +4295,85 @@ window.LOTTERIES = [
     "products": [
       "テラスタルフェスex"
     ]
+  },
+  {
+    "id": "cardlabo-kokura-20261221",
+    "store": "カードラボ 小倉店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-24",
+    "result_how": "12/24〜12/25にDMで連絡",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-31",
+    "requirement": "福岡県のカードラボ小倉店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/kokuralabo/status/2134964036471324840",
+    "verified": false
+  },
+  {
+    "id": "cardlabo-kumamoto-20261221",
+    "store": "カードラボ 熊本店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-24",
+    "result_how": "12/24〜12/25にDMで連絡",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-31",
+    "requirement": "熊本県のカードラボ熊本店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/kumamoto_clabo/status/2134937529191448642",
+    "verified": false
+  },
+  {
+    "id": "cardlabo-oita-20261221",
+    "store": "カードラボ 大分店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-24",
+    "result_how": "12/24〜12/25にDMで連絡",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-31",
+    "requirement": "大分県のカードラボ大分店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/oita_labo/status/2134972764595642613",
+    "verified": false
+  },
+  {
+    "id": "cardlabo-kagoshima-20261221",
+    "store": "カードラボ 鹿児島店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-24",
+    "result_how": "12/24〜12/25にDMで連絡",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-31",
+    "requirement": "鹿児島県のカードラボ鹿児島店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/kagoshima_clabo/status/2134955462512828856",
+    "verified": false
   }
 ];
