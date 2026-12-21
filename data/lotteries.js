@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-21T14:00:00+09:00";
+window.SITE_UPDATED = "2026-12-21T17:20:00+09:00";
 window.LOTTERIES = [
   {
     "id": "ganryu-akihabara-20261219-mega-symphonia",
@@ -4173,5 +4173,105 @@ window.LOTTERIES = [
     "receive": "C",
     "url": null,
     "verified": false
+  },
+  {
+    "store": "MINT GAMES 池袋店",
+    "method": "web",
+    "start": null,
+    "end": "2026-12-28T21:00:00+09:00",
+    "result": "2026-12-29",
+    "result_how": "当選者のみメールで連絡（12/29〜12/30予定）",
+    "buy_start": "2027-01-02",
+    "buy_end": "2027-01-03",
+    "requirement": "Googleフォームから応募。池袋店のX（@MintGames_IKB）とミント公式（@MintHeadquarter）の両方のフォローが必要。店頭受け取りのみ・受け取り時に本人確認書類とメール画面の提示が必要。",
+    "note": "お1人様1回まで・いずれか1商品のみ",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc60X425Vdc-TgzZir0WtqzVQCIVs4Q4jiMWue2AnK9JRqJyg/viewform",
+    "verified": true,
+    "same_page": true,
+    "id": "mintgames-ikebukuro-20261221-30th-box",
+    "products": [
+      "30th CELEBRATION BOX"
+    ]
+  },
+  {
+    "store": "MINT GAMES 池袋店",
+    "method": "web",
+    "start": null,
+    "end": "2026-12-28T21:00:00+09:00",
+    "result": "2026-12-29",
+    "result_how": "当選者のみメールで連絡（12/29〜12/30予定）",
+    "buy_start": "2027-01-02",
+    "buy_end": "2027-01-03",
+    "requirement": "Googleフォームから応募。池袋店のX（@MintGames_IKB）とミント公式（@MintHeadquarter）の両方のフォローが必要。店頭受け取りのみ・受け取り時に本人確認書類とメール画面の提示が必要。",
+    "note": "お1人様1回まで・いずれか1商品のみ",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc60X425Vdc-TgzZir0WtqzVQCIVs4Q4jiMWue2AnK9JRqJyg/viewform",
+    "verified": true,
+    "same_page": true,
+    "id": "mintgames-ikebukuro-20261221-inferno-x",
+    "products": [
+      "インフェルノX"
+    ]
+  },
+  {
+    "store": "MINT GAMES 池袋店",
+    "method": "web",
+    "start": null,
+    "end": "2026-12-28T21:00:00+09:00",
+    "result": "2026-12-29",
+    "result_how": "当選者のみメールで連絡（12/29〜12/30予定）",
+    "buy_start": "2027-01-02",
+    "buy_end": "2027-01-03",
+    "requirement": "Googleフォームから応募。池袋店のX（@MintGames_IKB）とミント公式（@MintHeadquarter）の両方のフォローが必要。店頭受け取りのみ・受け取り時に本人確認書類とメール画面の提示が必要。",
+    "note": "お1人様1回まで・いずれか1商品のみ",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc60X425Vdc-TgzZir0WtqzVQCIVs4Q4jiMWue2AnK9JRqJyg/viewform",
+    "verified": true,
+    "same_page": true,
+    "id": "mintgames-ikebukuro-20261221-mega-dream-ex",
+    "products": [
+      "MEGAドリームex"
+    ]
+  },
+  {
+    "store": "MINT GAMES 池袋店",
+    "method": "web",
+    "start": null,
+    "end": "2026-12-28T21:00:00+09:00",
+    "result": "2026-12-29",
+    "result_how": "当選者のみメールで連絡（12/29〜12/30予定）",
+    "buy_start": "2027-01-02",
+    "buy_end": "2027-01-03",
+    "requirement": "Googleフォームから応募。池袋店のX（@MintGames_IKB）とミント公式（@MintHeadquarter）の両方のフォローが必要。店頭受け取りのみ・受け取り時に本人確認書類とメール画面の提示が必要。",
+    "note": "お1人様1回まで・いずれか1商品のみ",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc60X425Vdc-TgzZir0WtqzVQCIVs4Q4jiMWue2AnK9JRqJyg/viewform",
+    "verified": true,
+    "same_page": true,
+    "id": "mintgames-ikebukuro-20261221-terastal-fes-ex",
+    "products": [
+      "テラスタルフェスex"
+    ]
   }
 ];
