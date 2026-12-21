@@ -1,5 +1,6 @@
 // 手で編集しないファイル。受付が終わった抽選の記録。
 window.HISTORY = [
+{"id":"maxgame-hamamatsucho-20261208","store":"マックスゲーム 浜松町店","products":["30th CELEBRATION BOX"],"method":"store","end":"2026-12-21T20:00:00+09:00","requirement":"東京・浜松町の店。12月下旬〜2027年1月中旬に入荷予定の分の予約販売の抽選。応募方法と注意事項はお店の告知で確認してください","forms":[],"url":"https://x.com/maxgame8888/status/2130255991832969663"},
 {"id":"bookoff-takamatsushinyashima-20261215-30th-premium-deck","store":"ブックオフ 高松新屋島店","products":["30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"],"method":"x","end":"2026-12-20T23:59:00+09:00","result":"2026-12-21","requirement":"店の X の抽選投稿から応募します。12月20日(日)まで受付。当選者にはDMで連絡があり、12月24日〜27日に購入できます。","conditions":["SNS"],"forms":[],"url":"https://x.com/BOshinyashima/status/2132707892419817492"},
 {"id":"cardlabo-shizuoka-20261219","store":"カードラボ 静岡店","products":["30th CELEBRATION BOX"],"method":"x","end":"2026-12-20T23:59:00+09:00","result":"2026-12-21","requirement":"お店のX投稿から応募する抽選。くわしい条件はお店のページで確認","forms":[],"url":"https://x.com/shizuoka_labo/status/2133823260030849297"},
 {"id":"cardlabo-toyohashi-20261217","store":"カードラボ 豊橋店","products":["30th CELEBRATION BOX"],"method":"x","end":"2026-12-20T23:59:00+09:00","result":"2026-12-21","requirement":"愛知県のカードラボ豊橋店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡","forms":[],"url":"https://x.com/toyohashi_labo/status/2133543610755043661"},
