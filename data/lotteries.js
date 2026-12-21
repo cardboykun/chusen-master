@@ -9,8 +9,30 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-21T17:20:00+09:00";
+window.SITE_UPDATED = "2026-12-21T19:50:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "bookoff-aeonmallnarita-20261221-30th-premium-deck",
+    "store": "ブックオフ イオンモール成田店",
+    "products": [
+      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
+    ],
+    "method": "x",
+    "start": "2026-12-21T00:00:00+09:00",
+    "end": "2026-12-24T23:59:00+09:00",
+    "result": "2026-12-25",
+    "result_how": "X のDMで連絡",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-28",
+    "requirement": "店の X (@bookoff_20381) をフォローし、抽選投稿をリポストして応募します。12月21日〜24日の受付で、1人1点まで。当選者にはDMで連絡があり、12月26日10:00〜12月28日20:59に店頭で受け取ります（発送なし）。",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/bookoff_20381/status/2134938436402549234",
+    "verified": true
+  },
   {
     "id": "ganryu-akihabara-20261219-mega-symphonia",
     "store": "Ganryu秋葉原店",
