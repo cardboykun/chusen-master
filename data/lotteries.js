@@ -9,54 +9,46 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-22T12:05:00+09:00";
+window.SITE_UPDATED = "2026-12-22T12:40:00+09:00";
 window.LOTTERIES = [
   {
-    "id": "pokecen-online-20261222-30th-cardset-alola",
-    "store": "ポケモンセンターオンライン",
+    "id": "cardlabo-hiroshima-20261221",
+    "store": "カードラボ 広島店",
     "products": [
-      "30th CELEBRATION カードセット モクロー・ニャビー・アシマリ"
+      "30th CELEBRATION BOX"
     ],
-    "method": "web",
-    "start": "2026-12-22T10:00:00+09:00",
-    "end": null,
-    "requirement": "抽選ではなく先着の販売。商品ページの「カートに入れる」から購入できます。1人1点まで。在庫がなくなり次第終了",
-    "conditions": null,
-    "forms": [],
-    "receive": "A",
-    "url": "https://www.pokemoncenter-online.com/4521329462387.html",
+    "method": "x",
+    "start": "2026-12-21T00:00:00+09:00",
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-24",
+    "result_how": "X のDMで連絡（12/24〜12/25）",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-31",
+    "requirement": "店の公式Xをフォローして、対象の投稿をリポストして応募。1人20パック（1BOX分）まで、バラパックでの受け渡し。購入時に顔写真つきの本人確認書類が必要。DMを受け取れる設定にしておく",
+    "conditions": ["SNS", "本人確認"],
+    "forms": ["pack"],
+    "receive": "C",
+    "url": "https://www.c-labo.jp/blog/621589/",
     "verified": true
   },
   {
-    "id": "pokecen-online-20261222-30th-cardset-galar",
-    "store": "ポケモンセンターオンライン",
+    "id": "cardlabo-okayamanishi-20261222",
+    "store": "カードラボ 岡山西口店",
     "products": [
-      "30th CELEBRATION カードセット サルノリ・ヒバニー・メッソン"
+      "30th CELEBRATION BOX"
     ],
-    "method": "web",
-    "start": "2026-12-22T10:00:00+09:00",
-    "end": null,
-    "requirement": "抽選ではなく先着の販売。商品ページの「カートに入れる」から購入できます。1人1点まで。在庫がなくなり次第終了",
-    "conditions": null,
-    "forms": [],
-    "receive": "A",
-    "url": "https://www.pokemoncenter-online.com/4521329462394.html",
-    "verified": true
-  },
-  {
-    "id": "pokecen-online-20261222-30th-cardset-paldea",
-    "store": "ポケモンセンターオンライン",
-    "products": [
-      "30th CELEBRATION カードセット ニャオハ・ホゲータ・クワッス"
-    ],
-    "method": "web",
-    "start": "2026-12-22T10:00:00+09:00",
-    "end": null,
-    "requirement": "抽選ではなく先着の販売。商品ページの「カートに入れる」から購入できます。1人1点まで。在庫がなくなり次第終了",
-    "conditions": null,
-    "forms": [],
-    "receive": "A",
-    "url": "https://www.pokemoncenter-online.com/4521329462400.html",
+    "method": "x",
+    "start": "2026-12-22T00:00:00+09:00",
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-24",
+    "result_how": "X のDMで連絡（12/24〜12/25）",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-31",
+    "requirement": "店の公式Xをフォローして、対象の投稿をリポストして応募。1人20パック（1BOX分）まで、バラパックでの受け渡し。購入時に顔写真つきの本人確認書類が必要。DMを受け取れる設定にしておく",
+    "conditions": ["SNS", "本人確認"],
+    "forms": ["pack"],
+    "receive": "C",
+    "url": "https://www.c-labo.jp/shop/okayamanishi/blog/633662/",
     "verified": true
   },
   {
