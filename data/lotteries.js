@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-22T12:40:00+09:00";
+window.SITE_UPDATED = "2026-12-22T23:05:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-hiroshima-20261221",
@@ -4561,5 +4561,45 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://livepocket.jp/p/puf0p",
     "verified": true
+  },
+  {
+    "id": "cardlabo-namba-20261222-30th-box",
+    "store": "カードラボ なんば店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-24",
+    "result_how": "DMで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-31",
+    "requirement": "大阪府のカードラボなんば店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/namba_clabo/status/2135238090952491391",
+    "verified": false
+  },
+  {
+    "id": "cardlabo-otaroad-20261222-30th-box",
+    "store": "カードラボ オタロード本店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-24",
+    "result_how": "DMで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-31",
+    "requirement": "大阪府のカードラボ オタロード本店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/otaro_labo/status/2135309830701334551",
+    "verified": false
   }
 ];
