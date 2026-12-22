@@ -9,8 +9,40 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-21T23:55:00+09:00";
+window.SITE_UPDATED = "2026-12-22T10:10:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "pokecen-online-20261222-30th-cardset-alola",
+    "store": "ポケモンセンターオンライン",
+    "products": [
+      "30th CELEBRATION カードセット モクロー・ニャビー・アシマリ"
+    ],
+    "method": "web",
+    "start": "2026-12-22T10:00:00+09:00",
+    "end": null,
+    "requirement": "抽選ではなく先着の販売。商品ページの「カートに入れる」から購入できます。1人1点まで。在庫がなくなり次第終了",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": "https://www.pokemoncenter-online.com/4521329462387.html",
+    "verified": true
+  },
+  {
+    "id": "pokecen-online-20261222-30th-cardset-galar",
+    "store": "ポケモンセンターオンライン",
+    "products": [
+      "30th CELEBRATION カードセット サルノリ・ヒバニー・メッソン"
+    ],
+    "method": "web",
+    "start": "2026-12-22T10:00:00+09:00",
+    "end": null,
+    "requirement": "抽選ではなく先着の販売。商品ページの「カートに入れる」から購入できます。1人1点まで。在庫がなくなり次第終了",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": "https://www.pokemoncenter-online.com/4521329462394.html",
+    "verified": true
+  },
   {
     "id": "bookoff-aeonmallnarita-20261221-30th-premium-deck",
     "store": "ブックオフ イオンモール成田店",
