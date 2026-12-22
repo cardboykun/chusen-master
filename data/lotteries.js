@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-22T23:12:00+09:00";
+window.SITE_UPDATED = "2026-12-22T23:15:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-hakatamarui-20261222",
@@ -4641,5 +4641,27 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://x.com/otaro_labo/status/2135309830701334551",
     "verified": false
+  },
+  {
+    "id": "cardlabo-namba-20261222-30th-cardset",
+    "store": "カードラボ 販売買取センターNAMBA店",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "x",
+    "start": "2026-12-22T00:00:00+09:00",
+    "end": "2026-12-23T23:59:00+09:00",
+    "result": "2026-12-24",
+    "result_how": "DMで連絡（12/24〜12/25）",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-31",
+    "requirement": "9種セットの抽選販売。応募は店舗の X の告知投稿から。当選者にはDMで連絡。くわしい条件はお店の投稿で確認",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/nanba2_labo/status/2135242918218895688",
+    "verified": true
   }
 ];
