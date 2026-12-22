@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-22T10:30:00+09:00";
+window.SITE_UPDATED = "2026-12-22T10:36:00+09:00";
 window.LOTTERIES = [
   {
     "id": "pokecen-online-20261222-30th-cardset-alola",
@@ -4267,6 +4267,30 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://x.com/gifu_labo/status/2134636458006950146",
     "verified": true
+  },
+  {
+    "id": "biccamera-hiroshimaekimae-20261223",
+    "store": "ビックカメラ 広島駅前店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "store",
+    "start": "2026-12-23T00:00:00+09:00",
+    "end": "2026-12-25T23:59:00+09:00",
+    "result": "2026-12-27",
+    "buy_start": "2026-12-27T00:00:00+09:00",
+    "buy_end": "2026-12-28T23:59:00+09:00",
+    "requirement": "3Fおもちゃコーナーレジで受付。ビックカメラのポイントカード会員（アプリ可）限定で、受付時と受取時にマイナンバーカード実物が必要。2024年12月21日〜2026年12月21日に1回以上の購入履歴が必要。おひとり様1BOXまで。くわしい条件はお店のページで確認",
+    "conditions": [
+      "会員登録",
+      "アプリ",
+      "購入実績",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": null,
+    "verified": false
   },
   {
     "id": "biccamera-kagoshimachuo-20261222-30th-cardset",
