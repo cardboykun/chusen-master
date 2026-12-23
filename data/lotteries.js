@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-23T17:10:00+09:00";
+window.SITE_UPDATED = "2026-12-23T18:40:00+09:00";
 window.LOTTERIES = [
   {
     "id": "tsutaya-fuchu-ekimae-20261224",
@@ -3960,5 +3960,30 @@ window.LOTTERIES = [
     "result": "2026-12-30",
     "url": "https://myca.dmm.com/campaign/30th-celebration-box-ekyc",
     "verified": false
+  },
+  {
+    "id": "fullcomp-20261223-30th-resale",
+    "store": "フルコンプ 一部店舗（秋葉原・ラジオ会館・渋谷東口・池袋・横浜・川崎・本厚木・千葉）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-23T17:29:00+09:00",
+    "end": "2027-01-03T11:59:00+09:00",
+    "result": "2027-01-06",
+    "result_how": "LivePocketの当選・落選通知メール（1/6〜1/8）",
+    "buy_start": "2027-01-14",
+    "buy_end": "2027-01-17",
+    "requirement": "LivePocketアカウントとポケモンカードゲーム プレイヤーズクラブのプレイヤーIDが必要。1BOX 7,200円（税込）、応募は1回・1店舗のみ。購入時は当選チケットと本人のマイナンバーカード（実物のみ）を提示。",
+    "note": "1回・1店舗のみ応募可",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://livepocket.jp/e/h_s-u",
+    "verified": true
   }
 ];
