@@ -9,8 +9,28 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-23T12:20:00+09:00";
+window.SITE_UPDATED = "2026-12-23T14:05:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "tsutaya-fuchu-ekimae-20261224",
+    "store": "TSUTAYA 府中駅前店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-24T23:59:00+09:00",
+    "result": "2026-12-25",
+    "result_how": "DMで連絡",
+    "buy_start": "2026-12-25",
+    "buy_end": "2026-12-31",
+    "requirement": "東京・府中駅前のお店の抽選販売。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/TTC_fuchu/status/2135557281186251213",
+    "verified": false
+  },
   {
     "id": "cardlabo-hakatamarui-20261222",
     "store": "カードラボ 博多マルイ店",
