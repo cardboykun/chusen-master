@@ -71,8 +71,8 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&r.scrollWid
 
   <section id="weekly" class="weekly"><div class="section-head"><h2>今週のポケカ抽選分析（12/21〜12/27）</h2></div><div class="weekly-say"><img src="images/app/author.jpg" alt="" width="44" height="44" loading="lazy"><div><p class="weekly-who">じずじずの今週の見どころ</p><p>今週は、受付中の抽選が69件、これから始まる抽選が1件あります。応募方法はWebが25件でいちばん多く、次がX（22件）です。</p><p>会員登録が要る抽選が34件（49%）あるので、まだ登録していないお店は先に済ませておくと、受付が始まってからあわてずにすみます！購入実績が条件の抽選も4件あります。対象の期間に買い物をしていないと応募できないので、条件をよく見てくださいね。シュリンク付きのBOXで届く抽選は19件です。今週締切の抽選は33件で、いちばん多いのは水曜日（14件）です。前の日までに応募しておくのがおすすめです！</p></div></div><details class="weekly-more" open><summary>数字でくわしく見る</summary><script>if(matchMedia("(max-width:600px)").matches)document.currentScript.parentNode.open=false</script><div class="weekly-grid"><div class="fig"><p class="fig-title">応募方法（受付中・開始前 70件）</p><div class="fig-bars"><div class="fig-bar"><span>Web</span><i style="width:100%"></i><b>25件</b></div><div class="fig-bar"><span>X</span><i style="width:88%"></i><b>22件</b></div><div class="fig-bar"><span>招待制</span><i style="width:84%"></i><b>21件</b></div><div class="fig-bar"><span>店頭</span><i style="width:8%"></i><b>2件</b></div></div></div><div class="fig"><p class="fig-title">応募の条件</p><div class="fig-bars"><div class="fig-bar"><span>会員登録が必要</span><i style="width:100%"></i><b>34件</b></div><div class="fig-bar"><span>本人確認あり</span><i style="width:47%"></i><b>16件</b></div><div class="fig-bar"><span>購入実績が必要</span><i style="width:12%"></i><b>4件</b></div><div class="fig-bar"><span>条件の記載なし</span><i style="width:3%"></i><b>1件</b></div></div><p class="fig-cap">1つの抽選に条件がいくつかあるときは、それぞれに数えています。</p></div></div><dl class="facts"><dt>今週締切</dt><dd>33件</dd><dt>今週受付開始</dt><dd>13件</dd><dt>シュリンク付きBOX</dt><dd>19件</dd><dt>抽選の多い商品</dt><dd>30th BOX（28件）・30th プレミアムデッキ エーフィ・ブラッキー（4件）・インフェルノX（4件）</dd><dt>抽選の多いお店</dt><dd>カードラボ（12件）</dd><dt>Amazonの招待リクエストなど</dt><dd>21件（<a href="articles/amazon-invite-request-guide.html">招待リクエストとは？</a>）</dd></dl></details><p class="facts-note">当サイトに載せている抽選（12/23 17時時点）をもとにしたまとめです。各抽選のカードの「応募の前に確認」で、会員登録・受け取り方・注意点を見られます。</p></section>
 
-  <!-- i-mobile（スマホ用の枠「抽選一覧」。広告タグは無加工で template に入れ、幅767px以下のときだけ動かす。一覧 #list の中に置くと絞り込みで消えるので外に置く） -->
-  <aside id="im-list-box" class="block" style="text-align:center" hidden>
+  <!-- i-mobile（スマホ用とPC用の枠「抽選一覧」。広告タグは無加工で template に入れ、幅767px以下はスマホ用、それより広ければPC用の片方だけ動かす。一覧 #list の中に置くと絞り込みで消えるので外に置く） -->
+  <aside id="im-list-box" class="block" style="text-align:center">
     <p style="font-size:.72rem;color:var(--muted);margin:0 0 4px">広告</p>
     <template id="im-list-tag">
 <div id="im-29c2fd457e2b4c93ad1c08197647b957">
@@ -80,13 +80,18 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&r.scrollWid
   <script>(window.adsbyimobile=window.adsbyimobile||[]).push({pid:85994,mid:600047,asid:1959064,type:"banner",display:"inline",elementid:"im-29c2fd457e2b4c93ad1c08197647b957"})</script>
 </div>
     </template>
+    <template id="im-list-tag-pc">
+<div id="im-542f6fd83ae94ca985aeae7d5b6d67e0">
+  <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+  <script>(window.adsbyimobile=window.adsbyimobile||[]).push({pid:85994,mid:600046,asid:1959066,type:"banner",display:"inline",elementid:"im-542f6fd83ae94ca985aeae7d5b6d67e0"})</script>
+</div>
+    </template>
   </aside>
   <script>
-    if (window.matchMedia('(max-width:767px)').matches) {
-      var imBox = document.getElementById('im-list-box');
-      imBox.hidden = false;
-      imBox.appendChild(document.getElementById('im-list-tag').content.cloneNode(true));
-    }
+    (function () {
+      var id = window.matchMedia('(max-width:767px)').matches ? 'im-list-tag' : 'im-list-tag-pc';
+      document.getElementById('im-list-box').appendChild(document.getElementById(id).content.cloneNode(true));
+    })();
   </script>
 
   <section class="filters" aria-label="絞り込み">
