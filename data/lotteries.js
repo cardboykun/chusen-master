@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-23T22:25:00+09:00";
+window.SITE_UPDATED = "2026-12-23T22:35:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-himeji-20261223-30th",
@@ -4139,6 +4139,29 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "B",
     "url": "https://x.com/TSUTAYA_Card_tk/status/2135680615228031067",
+    "verified": true
+  },
+  {
+    "id": "bookcenter-edoya-20261223-30th-box",
+    "store": "ブックセンター江戸屋",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-23T21:00:00+09:00",
+    "end": "2026-12-25T21:00:00+09:00",
+    "result": "2026-12-25T21:00:00+09:00",
+    "result_how": "応募結果確認ページで確認（お店からの通知はなし）",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-27",
+    "requirement": "1BOX（税込7,200円）を買う権利の抽選。茨城県八千代町の店舗で受け取り。購入時は現住所の分かる身分証明書と当選画面が必要。お支払いは現金のみ。代理購入・未就学児の応募は不可",
+    "note": "お1人様（1家族）1BOXまで",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=BWLXbTlK1o",
     "verified": true
   }
 ];
