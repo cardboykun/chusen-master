@@ -1,4 +1,4 @@
-// 抽選データ。自動更新はこのファイルの配列だけを書き換える。
+﻿// 抽選データ。自動更新はこのファイルの配列だけを書き換える。
 // method: web | app | store | x | invite
 // start/end: JST の ISO 8601（不明なら null）
 // verified: お店の公式ページで日程を確認済みなら true（中の記録用。2026-11-26 から「公式未確認」の表示は出さない）
@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-23T09:42:45+09:00";
+window.SITE_UPDATED = "2026-12-23T12:20:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-hakatamarui-20261222",
@@ -65,8 +65,13 @@ window.LOTTERIES = [
     "buy_start": "2026-12-26",
     "buy_end": "2026-12-31",
     "requirement": "店の公式Xをフォローして、対象の投稿をリポストして応募。1人20パック（1BOX分）まで、バラパックでの受け渡し。購入時に顔写真つきの本人確認書類が必要。DMを受け取れる設定にしておく",
-    "conditions": ["SNS", "本人確認"],
-    "forms": ["pack"],
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [
+      "pack"
+    ],
     "receive": "C",
     "url": "https://www.c-labo.jp/blog/621589/",
     "verified": true
@@ -85,8 +90,13 @@ window.LOTTERIES = [
     "buy_start": "2026-12-26",
     "buy_end": "2026-12-31",
     "requirement": "店の公式Xをフォローして、対象の投稿をリポストして応募。1人20パック（1BOX分）まで、バラパックでの受け渡し。購入時に顔写真つきの本人確認書類が必要。DMを受け取れる設定にしておく",
-    "conditions": ["SNS", "本人確認"],
-    "forms": ["pack"],
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [
+      "pack"
+    ],
     "receive": "C",
     "url": "https://www.c-labo.jp/shop/okayamanishi/blog/633662/",
     "verified": true
@@ -682,28 +692,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "bookoff-lalaporttokyobay-20261213-start-deck-100",
-    "store": "ブックオフ ららぽーとTOKYO-BAY店",
-    "products": [
-      "スタートデッキ100 バトルコレクション"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-15T23:59:00+09:00",
-    "result": "2026-12-16",
-    "result_how": "X のDMで連絡",
-    "buy_start": "2026-12-18",
-    "buy_end": "2026-12-20",
-    "requirement": "ららぽーとTOKYO-BAY店（千葉）の公式Xの抽選告知から応募。当選者にはDMで連絡",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://x.com/bookoff_LaLa/status/2131728352411324697",
-    "verified": false
-  },
-  {
     "id": "furuichi-stores-20260916-30th-box",
     "store": "古本市場 各店（店ごとの抽選）",
     "products": [
@@ -1115,72 +1103,6 @@ window.LOTTERIES = [
     "buy_end": "2026-12-27"
   },
   {
-    "id": "cardbox-stores-20261208-storm-emeralda",
-    "store": "カードボックス 各店（店ごとの抽選）",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "web",
-    "start": "2026-12-08T00:00:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "requirement": "カードボックスの店ごとの抽選。船橋駅前店（千葉。お店の会員カードが必要）とブックスジュピター店が受付中。どちらも1BOXを買う権利の抽選で、お店が出しているほかの商品とあわせて1つだけ応募できる。受け取りは店頭のみ。締切は店ごとに違い、早い店は12/11 23:59。応募方法・条件は各店の告知で確認してください",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "A",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=kjnH8RUJ6K",
-    "verified": true,
-    "same_page": true,
-    "branches": [
-      {
-        "name": "船橋駅前店",
-        "end": "2026-12-11T23:59:00+09:00",
-        "how": "抽選フォーム（会員カードが必要・当選発表12/12 18時）",
-        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=lkbKN1mOeu"
-      },
-      {
-        "name": "ブックスジュピター店",
-        "end": "2026-12-14T23:59:00+09:00",
-        "how": "抽選フォーム（当選発表12/16）",
-        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=kjnH8RUJ6K"
-      }
-    ]
-  },
-  {
-    "id": "cardbox-stores-20261208-munikis-zero",
-    "store": "カードボックス 各店（店ごとの抽選）",
-    "products": [
-      "ムニキスゼロ"
-    ],
-    "method": "web",
-    "start": "2026-12-08T00:00:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "requirement": "カードボックスの店ごとの抽選。船橋駅前店（千葉。お店の会員カードが必要）とブックスジュピター店が受付中。どちらも1BOXを買う権利の抽選で、お店が出しているほかの商品とあわせて1つだけ応募できる。受け取りは店頭のみ。締切は店ごとに違い、早い店は12/11 23:59。応募方法・条件は各店の告知で確認してください",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "A",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=kjnH8RUJ6K",
-    "verified": true,
-    "same_page": true,
-    "branches": [
-      {
-        "name": "船橋駅前店",
-        "end": "2026-12-11T23:59:00+09:00",
-        "how": "抽選フォーム（会員カードが必要・当選発表12/12 18時）",
-        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=lkbKN1mOeu"
-      },
-      {
-        "name": "ブックスジュピター店",
-        "end": "2026-12-14T23:59:00+09:00",
-        "how": "抽選フォーム（当選発表12/16）",
-        "url": "https://shoplottery.e-starbox.com/lottery/entry?code=kjnH8RUJ6K"
-      }
-    ]
-  },
-  {
     "id": "cardbox-osaka-20261221-30th-box",
     "store": "カードボックス オーサカ店",
     "products": [
@@ -1231,56 +1153,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "cardbox-jupiter-20261209-30th-box",
-    "store": "カードボックス ブックスジュピター店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-09T20:30:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "result": "2026-12-16",
-    "result_how": "応募結果の確認ページで生年月日と電話番号を入れて確認（お店からの連絡はなし）",
-    "buy_start": "2026-12-16",
-    "buy_end": "2026-12-20",
-    "requirement": "1BOXを買う権利の抽選。応募はムニキスゼロ・ストームエメラルダ・30th CELEBRATION・ハドウシーカーのうち1つだけで、電話番号1つにつき1回。購入のときは生年月日の分かる本人確認書類と当選の確認画面（スクリーンショットは不可）が必要。代理購入はできない。受け取りは店頭のみで、購入期間はいつもより短め",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "C",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=kjnH8RUJ6K",
-    "same_page": true,
-    "verified": true
-  },
-  {
-    "id": "cardbox-jupiter-20261209-hadou-seeker",
-    "store": "カードボックス ブックスジュピター店",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": "2026-12-09T20:30:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "result": "2026-12-16",
-    "result_how": "応募結果の確認ページで生年月日と電話番号を入れて確認（お店からの連絡はなし）",
-    "buy_start": "2026-12-16",
-    "buy_end": "2026-12-20",
-    "requirement": "1BOXを買う権利の抽選。応募はムニキスゼロ・ストームエメラルダ・30th CELEBRATION・ハドウシーカーのうち1つだけで、電話番号1つにつき1回。購入のときは生年月日の分かる本人確認書類と当選の確認画面（スクリーンショットは不可）が必要。代理購入はできない。受け取りは店頭のみで、購入期間はいつもより短め",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "C",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=kjnH8RUJ6K",
-    "same_page": true,
-    "verified": true
-  },
-  {
     "id": "bookoff-ikebukurosunshine60-20261208-30th-premium-deck",
     "store": "ブックオフ 池袋サンシャイン60通り店",
     "products": [
@@ -1302,54 +1174,6 @@ window.LOTTERIES = [
     "receive": "B",
     "url": "https://x.com/SS60_ikebukuo/status/2130264464905970023",
     "verified": true
-  },
-  {
-    "id": "tsutaya-hiratsuka-20261204-terastal-fes-ex",
-    "store": "TSUTAYA Trading Card 平塚",
-    "products": [
-      "テラスタルフェスex"
-    ],
-    "method": "store",
-    "start": null,
-    "end": "2026-12-14T23:59:00+09:00",
-    "requirement": "神奈川・平塚のお店の抽選販売。応募の手順や条件はお店の公式X（@TTChiratsuka）の告知で確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "B",
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "tsutaya-hiratsuka-20261204-hakunetsu-arcana",
-    "store": "TSUTAYA Trading Card 平塚",
-    "products": [
-      "白熱のアルカナ"
-    ],
-    "method": "store",
-    "start": null,
-    "end": "2026-12-14T23:59:00+09:00",
-    "requirement": "神奈川・平塚のお店の抽選販売。応募の手順や条件はお店の公式X（@TTChiratsuka）の告知で確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "B",
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "tsutaya-hiratsuka-20261204-mega-dream-ex",
-    "store": "TSUTAYA Trading Card 平塚",
-    "products": [
-      "MEGAドリームex"
-    ],
-    "method": "store",
-    "start": null,
-    "end": "2026-12-14T23:59:00+09:00",
-    "requirement": "神奈川・平塚のお店の抽選販売。応募の手順や条件はお店の公式X（@TTChiratsuka）の告知で確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "B",
-    "url": null,
-    "verified": false
   },
   {
     "id": "cherumo-akiba-20261202-30th-box",
@@ -1877,96 +1701,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "furuichi-stores-20260916-cardset",
-    "store": "古本市場 各店（店ごとの抽選）",
-    "products": [
-      "30th CELEBRATION カードセット"
-    ],
-    "method": "web",
-    "start": "2026-11-26T10:00:00+09:00",
-    "end": "2026-12-14T22:00:00+09:00",
-    "requirement": "ふるいち・古本市場の店ごとのLivePocketの抽選。受付中はどれも9種セット（税込10,800円・1人1回）で、岡山の高島店（12/13 22時まで、当選発表12/14〜12/17、購入12/18〜12/20）、埼玉の蓮田店（12/13 22時まで、当選発表12/14〜12/16、購入12/19〜12/20）、大阪の久宝寺店（12/13 22時まで、当選発表12/14〜12/16、購入12/19〜12/20）、千葉の市川鬼高店の2回目（12/14 22時まで、当選発表12/15〜12/21、購入12/24〜12/26）。本人確認は顔写真付きの決められた書類の現物だけで、代理購入はできません。締切・応募方法は店ごとに違うので、各店の告知で確認してください",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "set"
-    ],
-    "receive": "A",
-    "url": "https://livepocket.jp/e/yu8t5il",
-    "verified": true,
-    "branches": [
-      {
-        "name": "野口店",
-        "end": "2026-11-28T22:00:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/limnc"
-      },
-      {
-        "name": "市川鬼高店",
-        "end": "2026-12-01T22:00:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/yu8t5il"
-      },
-      {
-        "name": "イオンモール今治新都市店",
-        "end": "2026-12-03T21:00:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/x6dsx"
-      },
-      {
-        "name": "イオンモール船橋店（千葉）",
-        "end": "2026-12-04T21:00:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/tuew2"
-      },
-      {
-        "name": "潮芦屋店（兵庫）",
-        "end": "2026-12-05T21:00:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/jxi9p"
-      },
-      {
-        "name": "イオンモール熱田店（愛知）",
-        "end": "2026-12-05T21:01:00+09:00",
-        "how": "LivePocket（アプリの会員番号が必要）",
-        "url": "https://livepocket.jp/e/andrn"
-      },
-      {
-        "name": "野口店（兵庫・2回目）",
-        "end": "2026-12-05T22:00:00+09:00",
-        "how": "LivePocket（9種を1種ずつ、各1,200円）",
-        "url": "https://livepocket.jp/e/g0hj4"
-      },
-      {
-        "name": "高島店",
-        "end": "2026-12-13T22:00:00+09:00",
-        "how": "LivePocket",
-        "url": "https://livepocket.jp/e/3xp-q"
-      },
-      {
-        "name": "蓮田店（埼玉）",
-        "end": "2026-12-13T22:00:00+09:00",
-        "how": "LivePocket（9種セット・当選発表12/14〜12/16）",
-        "url": "https://livepocket.jp/e/oiaub"
-      },
-      {
-        "name": "久宝寺店（大阪）",
-        "end": "2026-12-13T22:00:00+09:00",
-        "how": "LivePocket（9種セット・当選発表12/14〜12/16）",
-        "url": "https://livepocket.jp/e/eyh7x"
-      },
-      {
-        "name": "市川鬼高店（千葉・2回目）",
-        "end": "2026-12-14T22:00:00+09:00",
-        "how": "LivePocket（9種セット・当選発表12/15〜12/21・購入12/24〜12/26）",
-        "url": "https://livepocket.jp/e/26decsat11"
-      }
-    ],
-    "same_page": true
-  },
-  {
     "id": "fukufukutoreka-20261214",
     "store": "福福トレカ 通販店",
     "products": [
@@ -2142,52 +1876,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "sanyodo-hozu-20261212-hadou-seeker",
-    "store": "三洋堂トレカ館 穂積店",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-15T23:59:00+09:00",
-    "result": "2026-12-16",
-    "result_how": "X のDMで連絡（12/16〜12/17）",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-20",
-    "requirement": "穂積店（岐阜）の公式Xの抽選告知から応募。当選者にはDMで連絡",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "C",
-    "url": "https://x.com/sanyodoTCG_hozu/status/2131328150328189302",
-    "verified": true
-  },
-  {
-    "id": "sanyodo-hozu-20261212-start-deck-100",
-    "store": "三洋堂トレカ館 穂積店",
-    "products": [
-      "スタートデッキ100 バトルコレクション"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-15T23:59:00+09:00",
-    "result": "2026-12-16",
-    "result_how": "X のDMで連絡（12/16〜12/17）",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-20",
-    "requirement": "穂積店（岐阜）の公式Xの抽選告知から応募。当選者にはDMで連絡",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/sanyodoTCG_hozu/status/2131328150328189302",
-    "verified": true
-  },
-  {
     "id": "sanyodo-nagahama-20261214-hadou-seeker",
     "store": "三洋堂トレカ館 長浜店",
     "products": [
@@ -2237,75 +1925,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "tsutaya-utsunomiyaipv-20251219",
-    "store": "TSUTAYA Trading Card 宇都宮インターパークビレッジ",
-    "products": [
-      "スタートデッキ100 バトルコレクション"
-    ],
-    "method": "web",
-    "start": "2026-12-11T08:00:00+09:00",
-    "end": "2026-12-14T19:30:00+09:00",
-    "result": "2026-12-15",
-    "buy_start": "2026-12-18",
-    "buy_end": "2026-12-20",
-    "requirement": "栃木の店。カウンターで受け取るシリアルコードを使ってLivePocketで応募する1個（税込891円）の抽選。Vポイントカードと顔写真付きの本人確認書類が必要で、受け取りは店頭のみ",
-    "note": "1人1個まで",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "set"
-    ],
-    "receive": "C",
-    "url": "https://livepocket.jp/e/dmed6",
-    "verified": true
-  },
-  {
-    "id": "tsutaya-terafukuoka-20260916",
-    "store": "フタバ図書TSUTAYA TERAイオンモール福岡店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": "2026-12-12T15:00:00+09:00",
-    "end": "2026-12-15T21:00:00+09:00",
-    "result": "2026-12-16",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-21",
-    "requirement": "福岡の店（イオンモール福岡内）。店頭のQRコードからLivePocketで応募する再入荷分の抽選。受付は12/15の閉店まで、当選発表は12/16の営業時間中",
-    "conditions": null,
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/ftb_fukuoka_tcg/status/2131574851840475378",
-    "verified": true
-  },
-  {
-    "id": "gameplaza-genki-20261212",
-    "store": "ゲームプラザ元気",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": "2026-12-12T13:00:00+09:00",
-    "end": "2026-12-15T23:59:00+09:00",
-    "result": "2026-12-16",
-    "result_how": "当選者だけにメールで連絡（12/16以降）",
-    "requirement": "滋賀県大津市のお店の抽選で、応募フォームから申し込む。1BOX（税込6,000円）・1人（1家族）1回・1BOXまで。お店での受け取りのみで、代理の購入はできない。受け取りには顔写真つきの身分証が必要で、当選メールはスクリーンショット不可。BOX はシュリンクを外して渡される",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "C",
-    "url": "https://forms.gle/BFuV4yjVkQehGAuQ8",
-    "verified": true,
-    "buy_start": "2026-12-17",
-    "buy_end": "2026-12-21",
-    "note": "フォームに入れる名前・住所は身分証と同じに。gmail.com からのメールを受け取れるようにしておく"
-  },
-  {
     "id": "gameplaza-genki-20261219",
     "store": "ゲームプラザ元気",
     "products": [
@@ -2329,188 +1948,6 @@ window.LOTTERIES = [
     "buy_start": "2026-12-24",
     "buy_end": "2026-12-28",
     "note": "フォームに入れる名前・住所は身分証と同じに。gmail.com からのメールを受け取れるようにしておく"
-  },
-  {
-    "id": "kiddyland-fujimi-20261212-ninja-spinner",
-    "store": "キデイランド ららぽーと富士見店",
-    "products": [
-      "ニンジャスピナー"
-    ],
-    "method": "web",
-    "start": "2026-12-12T10:00:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "result": "2026-12-18T18:00:00+09:00",
-    "result_how": "LivePocketからメールで連絡",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-21",
-    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選すると拡張パックは各30パック（1BOX）まで、デッキ・セット商品は各1点まで購入できる。受け取りは12/19〜12/21に店頭レジで、本人確認書類（免許証・マイナンバーカード・在留カード）と当選のQRコードが必要。代理・同伴者の購入は不可。拡張パックのBOXはシュリンクを外して渡される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "B",
-    "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
-    "url": "https://livepocket.jp/e/3sunn",
-    "verified": true
-  },
-  {
-    "id": "kiddyland-fujimi-20261212-storm-emeralda",
-    "store": "キデイランド ららぽーと富士見店",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "web",
-    "start": "2026-12-12T10:00:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "result": "2026-12-18T18:00:00+09:00",
-    "result_how": "LivePocketからメールで連絡",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-21",
-    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選すると拡張パックは各30パック（1BOX）まで、デッキ・セット商品は各1点まで購入できる。受け取りは12/19〜12/21に店頭レジで、本人確認書類（免許証・マイナンバーカード・在留カード）と当選のQRコードが必要。代理・同伴者の購入は不可。拡張パックのBOXはシュリンクを外して渡される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "B",
-    "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
-    "url": "https://livepocket.jp/e/yhm-b",
-    "verified": true
-  },
-  {
-    "id": "kiddyland-fujimi-20261212-hadou-seeker",
-    "store": "キデイランド ららぽーと富士見店",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": "2026-12-12T10:00:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "result": "2026-12-18T18:00:00+09:00",
-    "result_how": "LivePocketからメールで連絡",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-21",
-    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選すると拡張パックは各30パック（1BOX）まで、デッキ・セット商品は各1点まで購入できる。受け取りは12/19〜12/21に店頭レジで、本人確認書類（免許証・マイナンバーカード・在留カード）と当選のQRコードが必要。代理・同伴者の購入は不可。拡張パックのBOXはシュリンクを外して渡される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "B",
-    "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
-    "url": "https://livepocket.jp/e/r6zl_",
-    "verified": true
-  },
-  {
-    "id": "kiddyland-fujimi-20261212-special-deck-mega",
-    "store": "キデイランド ららぽーと富士見店",
-    "products": [
-      "スペシャルデッキセットMEGA"
-    ],
-    "method": "web",
-    "start": "2026-12-12T10:00:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "result": "2026-12-18T18:00:00+09:00",
-    "result_how": "LivePocketからメールで連絡",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-21",
-    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選すると拡張パックは各30パック（1BOX）まで、デッキ・セット商品は各1点まで購入できる。受け取りは12/19〜12/21に店頭レジで、本人確認書類（免許証・マイナンバーカード・在留カード）と当選のQRコードが必要。代理・同伴者の購入は不可。拡張パックのBOXはシュリンクを外して渡される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "set"
-    ],
-    "receive": "B",
-    "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
-    "url": "https://livepocket.jp/e/rrp0t",
-    "verified": true
-  },
-  {
-    "id": "kiddyland-fujimi-20261212-build-miraidon",
-    "store": "キデイランド ららぽーと富士見店",
-    "products": [
-      "スターターデッキ＆ビルドセット 未来のミライドンex"
-    ],
-    "method": "web",
-    "start": "2026-12-12T10:00:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "result": "2026-12-18T18:00:00+09:00",
-    "result_how": "LivePocketからメールで連絡",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-21",
-    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選すると拡張パックは各30パック（1BOX）まで、デッキ・セット商品は各1点まで購入できる。受け取りは12/19〜12/21に店頭レジで、本人確認書類（免許証・マイナンバーカード・在留カード）と当選のQRコードが必要。代理・同伴者の購入は不可。拡張パックのBOXはシュリンクを外して渡される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "set"
-    ],
-    "receive": "B",
-    "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
-    "url": "https://livepocket.jp/e/zetgk",
-    "verified": true
-  },
-  {
-    "id": "kiddyland-fujimi-20261212-build-koraidon",
-    "store": "キデイランド ららぽーと富士見店",
-    "products": [
-      "スターターデッキ＆ビルドセット 古代のコライドンex"
-    ],
-    "method": "web",
-    "start": "2026-12-12T10:00:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "result": "2026-12-18T18:00:00+09:00",
-    "result_how": "LivePocketからメールで連絡",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-21",
-    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選すると拡張パックは各30パック（1BOX）まで、デッキ・セット商品は各1点まで購入できる。受け取りは12/19〜12/21に店頭レジで、本人確認書類（免許証・マイナンバーカード・在留カード）と当選のQRコードが必要。代理・同伴者の購入は不可。拡張パックのBOXはシュリンクを外して渡される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "set"
-    ],
-    "receive": "B",
-    "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
-    "url": "https://livepocket.jp/e/ttlu3",
-    "verified": true
-  },
-  {
-    "id": "kiddyland-fujimi-20261212-starter-set-ex-eevee",
-    "store": "キデイランド ららぽーと富士見店",
-    "products": [
-      "スターターセットex イーブイ"
-    ],
-    "method": "web",
-    "start": "2026-12-12T10:00:00+09:00",
-    "end": "2026-12-14T23:59:00+09:00",
-    "result": "2026-12-18T18:00:00+09:00",
-    "result_how": "LivePocketからメールで連絡",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-21",
-    "requirement": "LivePocket（無料の会員登録、本名・正しい生年月日で）で商品ごとに1人1回応募。当選すると拡張パックは各30パック（1BOX）まで、デッキ・セット商品は各1点まで購入できる。受け取りは12/19〜12/21に店頭レジで、本人確認書類（免許証・マイナンバーカード・在留カード）と当選のQRコードが必要。代理・同伴者の購入は不可。拡張パックのBOXはシュリンクを外して渡される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "set"
-    ],
-    "receive": "B",
-    "note": "応募ページは商品ごとに分かれています（店の案内から商品を選んで応募）",
-    "url": "https://livepocket.jp/e/omb3c",
-    "verified": true
   },
   {
     "id": "maxgame-hamamatsucho-20261208",
@@ -2879,107 +2316,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "furuichi-zama-20261215",
-    "store": "ふるいち座間店（神奈川）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-15T10:00:00+09:00",
-    "end": "2026-12-15T21:01:00+09:00",
-    "result": "2026-12-16",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-25",
-    "requirement": "ふるいちイオンモール座間店がLivePocketで受け付ける1BOX（税込7,200円）の抽選で、1人1回。当選した本人だけが店頭で購入でき、当選の二次元バーコードと現住所入りの顔写真付き本人確認書類が必要。お店のポイントアプリへの登録も案内されています。",
-    "conditions": [
-      "会員登録",
-      "本人確認",
-      "アプリ"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "B",
-    "url": "https://livepocket.jp/e/9xjhk",
-    "verified": true
-  },
-  {
-    "id": "furuichi-okayama-20261215",
-    "store": "ふるいち イオンモール岡山店（岡山）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-15T10:00:00+09:00",
-    "end": "2026-12-15T21:00:00+09:00",
-    "result": "2026-12-16",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-21",
-    "requirement": "ふるいちイオンモール岡山店がLivePocketで受け付ける抽選。箱なしの20パック（税込7,200円）で、1人1回、シュリンクは外して渡されます。当選した本人だけが店頭で購入でき、当選の二次元バーコードと現住所入りの顔写真付き本人確認書類の現物が必要。代理購入はできません。",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "pack"
-    ],
-    "receive": "C",
-    "url": "https://livepocket.jp/e/8vxjs",
-    "verified": true
-  },
-  {
-    "id": "furuichi-harayamadai-20261215-30th-box",
-    "store": "古本市場 原山台店（大阪）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-15T12:00:00+09:00",
-    "end": "2026-12-15T22:00:00+09:00",
-    "result": "2026-12-16",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-20",
-    "requirement": "古本市場原山台店がLivePocketで受け付ける1BOX（税込7,200円）の抽選で、1人1回。シュリンクは外して渡されます。当選した本人だけが店頭で購入でき、当選の二次元バーコード・現住所入りの顔写真付き本人確認書類・ふるいちアプリの提示が必要です。",
-    "conditions": [
-      "会員登録",
-      "本人確認",
-      "アプリ"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "C",
-    "url": "https://livepocket.jp/e/lnmv4",
-    "same_page": true,
-    "verified": true
-  },
-  {
-    "id": "furuichi-harayamadai-20261215-cardset",
-    "store": "古本市場 原山台店（大阪）",
-    "products": [
-      "30th CELEBRATION カードセット"
-    ],
-    "method": "web",
-    "start": "2026-12-15T12:00:00+09:00",
-    "end": "2026-12-15T22:00:00+09:00",
-    "result": "2026-12-16",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-20",
-    "requirement": "古本市場原山台店がLivePocketで受け付ける9種セット（税込10,800円）の抽選で、1人1回。当選した本人だけが店頭で購入でき、当選の二次元バーコード・現住所入りの顔写真付き本人確認書類・ふるいちアプリの提示が必要です。",
-    "conditions": [
-      "会員登録",
-      "本人確認",
-      "アプリ"
-    ],
-    "forms": [
-      "set"
-    ],
-    "receive": "C",
-    "url": "https://livepocket.jp/e/lnmv4",
-    "same_page": true,
-    "verified": true
-  },
-  {
     "id": "tsutaya-fukuitakayanagi-20260916",
     "store": "TSUTAYA 福井高柳店",
     "products": [
@@ -3184,110 +2520,6 @@ window.LOTTERIES = [
     ],
     "receive": "B",
     "url": "https://x.com/ayukawa027/status/2132282564341907688",
-    "verified": true
-  },
-  {
-    "id": "teez-utazu-20261215-storm-emeralda",
-    "store": "ティーズ イオンタウン宇多津（香川）",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "web",
-    "start": "2026-12-15T12:00:00+09:00",
-    "end": "2026-12-15T23:59:00+09:00",
-    "result": "2026-12-16T13:00:00+09:00",
-    "result_how": "応募結果確認ページで確認（通知なし）",
-    "buy_start": "2026-12-16",
-    "buy_end": "2026-12-20",
-    "requirement": "再販分の1BOX（6,000円）の購入権の抽選。4商品のうち1人1商品だけ応募できる。12/14までに会員登録した人だけが有効。当選したら本人確認証・会員カード・当選画面を持って来店。支払いは現金かPayPayのみ。お渡しのときにシュリンクは外される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "C",
-    "note": "1人1商品まで",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=0d3NZqHKj8",
-    "verified": true
-  },
-  {
-    "id": "teez-utazu-20261215-hadou-seeker",
-    "store": "ティーズ イオンタウン宇多津（香川）",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": "2026-12-15T12:00:00+09:00",
-    "end": "2026-12-15T23:59:00+09:00",
-    "result": "2026-12-16T13:00:00+09:00",
-    "result_how": "応募結果確認ページで確認（通知なし）",
-    "buy_start": "2026-12-16",
-    "buy_end": "2026-12-20",
-    "requirement": "再販分の1BOX（6,000円）の購入権の抽選。4商品のうち1人1商品だけ応募できる。12/14までに会員登録した人だけが有効。当選したら本人確認証・会員カード・当選画面を持って来店。支払いは現金かPayPayのみ。お渡しのときにシュリンクは外される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "C",
-    "note": "1人1商品まで",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=0d3NZqHKj8",
-    "verified": true
-  },
-  {
-    "id": "teez-utazu-20261215-munikis-zero",
-    "store": "ティーズ イオンタウン宇多津（香川）",
-    "products": [
-      "ムニキスゼロ"
-    ],
-    "method": "web",
-    "start": "2026-12-15T12:00:00+09:00",
-    "end": "2026-12-15T23:59:00+09:00",
-    "result": "2026-12-16T13:00:00+09:00",
-    "result_how": "応募結果確認ページで確認（通知なし）",
-    "buy_start": "2026-12-16",
-    "buy_end": "2026-12-20",
-    "requirement": "再販分の1BOX（6,000円）の購入権の抽選。4商品のうち1人1商品だけ応募できる。12/14までに会員登録した人だけが有効。当選したら本人確認証・会員カード・当選画面を持って来店。支払いは現金かPayPayのみ。お渡しのときにシュリンクは外される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "C",
-    "note": "1人1商品まで",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=0d3NZqHKj8",
-    "verified": true
-  },
-  {
-    "id": "teez-utazu-20261215-ninja-spinner",
-    "store": "ティーズ イオンタウン宇多津（香川）",
-    "products": [
-      "ニンジャスピナー"
-    ],
-    "method": "web",
-    "start": "2026-12-15T12:00:00+09:00",
-    "end": "2026-12-15T23:59:00+09:00",
-    "result": "2026-12-16T13:00:00+09:00",
-    "result_how": "応募結果確認ページで確認（通知なし）",
-    "buy_start": "2026-12-16",
-    "buy_end": "2026-12-20",
-    "requirement": "再販分の1BOX（6,000円）の購入権の抽選。4商品のうち1人1商品だけ応募できる。12/14までに会員登録した人だけが有効。当選したら本人確認証・会員カード・当選画面を持って来店。支払いは現金かPayPayのみ。お渡しのときにシュリンクは外される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "C",
-    "note": "1人1商品まで",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=0d3NZqHKj8",
     "verified": true
   },
   {
