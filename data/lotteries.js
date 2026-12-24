@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-23T22:35:00+09:00";
+window.SITE_UPDATED = "2026-12-24T11:15:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-himeji-20261223-30th",
@@ -1911,6 +1911,29 @@ window.LOTTERIES = [
     "buy_start": "2026-12-19",
     "buy_end": "2026-12-20",
     "note": "当選1通知につき1BOX。シュリンクを外して販売。複数アカウントでの当選は無効"
+  },
+  {
+    "id": "gangi-20261224",
+    "store": "ガンギ HOBBY SHOP（通販）",
+    "products": [
+      "ロストアビス"
+    ],
+    "method": "web",
+    "start": "2026-12-24T00:00:00+09:00",
+    "end": "2027-01-05T23:59:00+09:00",
+    "result_how": "抽選参加締切日以降に、当選者だけにメールで連絡",
+    "requirement": "ガンギ HOBBY SHOPの会員限定。公式X（@MS_GANGI）のフォローと対象ポストのリポストをして、ページ内のエントリーフォームから応募。1人1BOXまで（4,950円＋送料）",
+    "note": "当選メールの専用ページから期日内に注文しないとキャンセル",
+    "conditions": [
+      "会員登録",
+      "SNS"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://www.gangi.co.jp/blog/drawsale-736",
+    "verified": true
   },
   {
     "id": "gangi-20261217",

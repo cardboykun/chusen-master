@@ -19,6 +19,8 @@ window.PRODUCTS = [
     keys: ["スペシャルデッキセットMEGA"], article: null, top: false, colors: ["#4c1d95", "#f97316"] },
   { slug: "storm-emeralda", name: "ストームエメラルダ", kind: "拡張パック", release: "2026-07-31", price: "1パック200円",
     keys: ["ストームエメラルダ"], article: null, colors: ["#064e3b", "#10b981"] },
+  { slug: "lost-abyss", name: "ロストアビス", kind: "拡張パック", release: "2022-11-11", price: "1パック150円",
+    keys: ["ロストアビス"], article: null, top: false, colors: ["#3b0764", "#be185d"] },
   { slug: "abyss-eye", name: "アビスアイ", kind: "拡張パック", release: "2026-05-22", price: "1パック200円",
     keys: ["アビスアイ"], article: null, colors: ["#0c1445", "#6366f1"] },
   { slug: "starter-set-ex-2026", name: "スターターセットex", kind: "デッキ", release: "2026-07-31", price: null,
