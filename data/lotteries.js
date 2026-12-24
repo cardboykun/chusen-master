@@ -9,8 +9,31 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-24T13:05:00+09:00";
+window.SITE_UPDATED = "2026-12-24T16:50:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "rirai-20261224-30th-5pack",
+    "store": "カードゲームショップ りらい（福島）",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2026-12-25T23:59:00+09:00",
+    "result": "2026-12-26T11:00:00+09:00",
+    "result_how": "DMで連絡",
+    "buy_text": "当選発表〜12月27日（日）",
+    "requirement": "30th CELEBRATION（5パック）の抽選販売。お店の公式Xをフォローして、告知投稿をリポスト＆いいねで応募。店頭で商品を受け取れる人が対象。当選者にはDMで連絡",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [
+      "pack"
+    ],
+    "receive": "C",
+    "url": "https://x.com/LitaikaiR/status/2135977570948796709",
+    "verified": false
+  },
   {
     "id": "water-kashiwa-20261224",
     "store": "トレカショップ ワーテル 柏駅前店",
