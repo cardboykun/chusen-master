@@ -9,8 +9,30 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-24T12:30:00+09:00";
+window.SITE_UPDATED = "2026-12-24T13:05:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "water-kashiwa-20261224",
+    "store": "トレカショップ ワーテル 柏駅前店",
+    "products": [
+      "インフェルノX"
+    ],
+    "method": "x",
+    "start": "2026-12-24T12:24:00+09:00",
+    "end": "2026-12-25T12:25:00+09:00",
+    "result": "2026-12-25",
+    "result_how": "メールで連絡",
+    "buy_start": "2026-12-26",
+    "buy_end": "2026-12-28",
+    "requirement": "千葉県のトレカショップ ワーテル柏駅前店の抽選販売（定価・1BOX限定）。お店のXをフォロー＆リポストして応募",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "B",
+    "url": "https://x.com/TCGSwater/status/2135939521174962185",
+    "verified": true
+  },
   {
     "id": "cardlabo-himeji-20261223-30th",
     "store": "カードラボ 姫路店",
