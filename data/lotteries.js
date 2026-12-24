@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-24T16:50:00+09:00";
+window.SITE_UPDATED = "2026-12-24T18:29:00+09:00";
 window.LOTTERIES = [
   {
     "id": "rirai-20261224-30th-5pack",
@@ -3949,5 +3949,31 @@ window.LOTTERIES = [
     "receive": "B",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=BWLXbTlK1o",
     "verified": true
+  },
+  {
+    "id": "cardlabo-omiya-20261224",
+    "store": "カードラボ 大宮店（埼玉）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": "2026-12-24T00:00:00+09:00",
+    "end": "2026-12-26T23:59:00+09:00",
+    "result": "2026-12-27",
+    "result_how": "12/27(日) 当選者のみDMで連絡",
+    "buy_start": "2026-12-28",
+    "buy_end": "2026-12-31",
+    "requirement": "埼玉県のカードラボ大宮店の抽選販売。店の公式Xをフォローして告知投稿をリポストして応募。1人20パックまで（シュリンク・外箱なし）。店頭で本人のみ会計できる方限定、郵送・代理人は不可",
+    "note": "同店舗への応募は1人1回まで",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [
+      "pack"
+    ],
+    "receive": "B",
+    "url": "https://x.com/omiya_labo/status/2135996874679279721",
+    "verified": false
   }
 ];
