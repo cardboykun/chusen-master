@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-24T11:15:00+09:00";
+window.SITE_UPDATED = "2026-12-24T12:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-himeji-20261223-30th",
@@ -1258,29 +1258,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "bookoff-ikebukurosunshine60-20261208-30th-premium-deck",
-    "store": "ブックオフ 池袋サンシャイン60通り店",
-    "products": [
-      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-17T23:59:00+09:00",
-    "result": "2026-12-18",
-    "result_how": "当選者に X の DM で連絡",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-20",
-    "requirement": "お店の公式 X をフォローして抽選の投稿をリポストすると応募。購入は店頭のみで、レジで X の ID と当選の DM を提示（スクリーンショット・印刷は不可）。購入期限を過ぎるとキャンセル扱い",
-    "note": "1人1つまで。重複の申し込みは無効",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://x.com/SS60_ikebukuo/status/2130264464905970023",
-    "verified": true
-  },
-  {
     "id": "cherumo-akiba-20261202-30th-box",
     "store": "秋葉原チェルモ（BOX＋デッキのセット）",
     "products": [
@@ -1339,27 +1316,6 @@ window.LOTTERIES = [
     "receive": "A",
     "url": "https://x.com/cherumo2010/status/2127960685862924673",
     "verified": true
-  },
-  {
-    "id": "dorasuta-20261214-30th-box",
-    "store": "ドラゴンスター（通販）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-14T22:00:00+09:00",
-    "end": "2026-12-16T23:59:00+09:00",
-    "result": "2026-12-17",
-    "requirement": "ドラゴンスター通販の抽選応募ページから応募（再販分）。準備ができ次第順次発送",
-    "conditions": null,
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": "https://dorasuta.membercard.jp/lottery",
-    "verified": false,
-    "buy_start": "2026-12-17",
-    "buy_end": "2026-12-23"
   },
   {
     "id": "dmmmyca-20261218-fukubukuro",
@@ -1888,31 +1844,6 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "bookoffplus-tatomi-20261209-terastal-fes-ex",
-    "store": "ブックオフプラス 田富昭和通り店",
-    "products": [
-      "テラスタルフェスex"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-17T23:59:00+09:00",
-    "requirement": "山梨のお店の再販抽選。お店の公式X（@BO_TATOMI_HOBBY）をフォローして対象の投稿をリポスト。受け取りは店頭のみで郵送なし",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "C",
-    "url": "https://x.com/BO_TATOMI_HOBBY/status/2130469567776595986",
-    "verified": true,
-    "result": "2026-12-18",
-    "result_how": "当選者にXのDMで連絡",
-    "buy_start": "2026-12-19",
-    "buy_end": "2026-12-20",
-    "note": "当選1通知につき1BOX。シュリンクを外して販売。複数アカウントでの当選は無効"
-  },
-  {
     "id": "gangi-20261224",
     "store": "ガンギ HOBBY SHOP（通販）",
     "products": [
@@ -1959,29 +1890,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "gangi-20261210",
-    "store": "ガンギ HOBBY SHOP（通販）",
-    "products": [
-      "テラスタルフェスex"
-    ],
-    "method": "web",
-    "start": "2026-12-10T00:00:00+09:00",
-    "end": "2026-12-16T23:59:00+09:00",
-    "result_how": "締切後、当選者だけにメールで連絡",
-    "requirement": "ガンギ HOBBY SHOPの会員限定。公式X（@MS_GANGI）のフォローと対象ポストのリポストをして、ページ内のエントリーフォームから応募。1人1BOXまで（5,500円＋送料）",
-    "note": "当選メールの専用ページから期日内に注文しないとキャンセル",
-    "conditions": [
-      "会員登録",
-      "SNS"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": "https://www.gangi.co.jp/blog/drawsale-729",
-    "verified": true
-  },
-  {
     "id": "cardlabo-niigata-20261213-30th-box",
     "store": "カードラボ 新潟店",
     "products": [
@@ -2001,31 +1909,6 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://x.com/niigata_labo/status/2131327993092170217",
-    "verified": true
-  },
-  {
-    "id": "sanyodo-nagahama-20261214-hadou-seeker",
-    "store": "三洋堂トレカ館 長浜店",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "x",
-    "start": "2026-12-14T00:00:00+09:00",
-    "end": "2026-12-16T23:59:00+09:00",
-    "result": "2026-12-17",
-    "result_how": "X のDMで連絡（12/17頃）",
-    "buy_start": "2026-12-18",
-    "buy_end": "2026-12-20",
-    "requirement": "長浜店（滋賀）の公式Xをフォローし、抽選告知の投稿をリポスト。DMを受け取れる設定が必要。当選枠12名、1BOX定価6,000円。来店時に本人確認書類とDM画面を提示",
-    "conditions": [
-      "SNS",
-      "本人確認"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "C",
-    "url": "https://x.com/sanyodoTCG_naga/status/2132372783804088374",
     "verified": true
   },
   {
@@ -2152,54 +2035,6 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "aeon-20261215-30th-box",
-    "store": "イオンスタイルオンライン",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-15T11:00:00+09:00",
-    "end": "2026-12-16T23:59:00+09:00",
-    "result": "2026-12-23T12:00:00+09:00",
-    "buy_start": "2026-12-23T12:00:00+09:00",
-    "buy_end": "2026-12-24T23:59:00+09:00",
-    "requirement": "イオンスタイルオンライン会員限定で、支払いは本人名義のイオンカードのみ。2027年1月15日以降に順次出荷予定",
-    "conditions": [
-      "会員登録",
-      "購入実績"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": "https://aeonretail.com/Page/k-lottery_cardgame.aspx",
-    "same_page": true,
-    "verified": false
-  },
-  {
-    "id": "aeon-20261215-special-deck-mega",
-    "store": "イオンスタイルオンライン",
-    "products": [
-      "スペシャルデッキセットMEGA"
-    ],
-    "method": "web",
-    "start": "2026-12-15T11:00:00+09:00",
-    "end": "2026-12-16T23:59:00+09:00",
-    "result": "2026-12-23T12:00:00+09:00",
-    "buy_start": "2026-12-23T12:00:00+09:00",
-    "buy_end": "2026-12-24T23:59:00+09:00",
-    "requirement": "イオンスタイルオンライン会員限定で、支払いは本人名義のイオンカードのみ。再販分で、2027年1月15日以降に順次出荷予定",
-    "conditions": [
-      "会員登録",
-      "購入実績"
-    ],
-    "forms": [],
-    "receive": "A",
-    "url": "https://aeonretail.com/Page/k-lottery_cardgame.aspx",
-    "same_page": true,
-    "verified": false
-  },
-  {
     "id": "tsutaya-hiratsuka-20261214-30th-box",
     "store": "TSUTAYA Trading Card 平塚",
     "products": [
@@ -2233,75 +2068,6 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "B",
     "url": "https://x.com/TTChiratsuka/status/2132273788528328707",
-    "verified": true
-  },
-  {
-    "id": "hokkokushorin-tatsunokuchi-20261214-munikis-zero",
-    "store": "北国書林 辰口店",
-    "products": [
-      "ムニキスゼロ"
-    ],
-    "method": "web",
-    "start": "2026-12-14T00:00:00+09:00",
-    "end": "2026-12-17T00:00:00+09:00",
-    "result": "2026-12-18T18:00:00+09:00",
-    "result_how": "応募結果の確認ページで自分で確認（お店からの連絡はなし）",
-    "buy_end": "2026-12-21",
-    "requirement": "石川の店。ムニキスゼロ・ニンジャスピナー・ストームエメラルダのうち1BOXの購入権の抽選で、このお店で買える人だけが応募できる（1人1口）。来店時に顔写真付きの本人確認書類が必要で、代理購入はできない。取り置きは12/21の閉店まで",
-    "note": "3商品あわせて1人1口",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=mvSQHBsfFw",
-    "same_page": true,
-    "verified": true
-  },
-  {
-    "id": "hokkokushorin-tatsunokuchi-20261214-ninja-spinner",
-    "store": "北国書林 辰口店",
-    "products": [
-      "ニンジャスピナー"
-    ],
-    "method": "web",
-    "start": "2026-12-14T00:00:00+09:00",
-    "end": "2026-12-17T00:00:00+09:00",
-    "result": "2026-12-18T18:00:00+09:00",
-    "result_how": "応募結果の確認ページで自分で確認（お店からの連絡はなし）",
-    "buy_end": "2026-12-21",
-    "requirement": "石川の店。ムニキスゼロ・ニンジャスピナー・ストームエメラルダのうち1BOXの購入権の抽選で、このお店で買える人だけが応募できる（1人1口）。来店時に顔写真付きの本人確認書類が必要で、代理購入はできない。取り置きは12/21の閉店まで",
-    "note": "3商品あわせて1人1口",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=mvSQHBsfFw",
-    "same_page": true,
-    "verified": true
-  },
-  {
-    "id": "hokkokushorin-tatsunokuchi-20261214-storm-emeralda",
-    "store": "北国書林 辰口店",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "web",
-    "start": "2026-12-14T00:00:00+09:00",
-    "end": "2026-12-17T00:00:00+09:00",
-    "result": "2026-12-18T18:00:00+09:00",
-    "result_how": "応募結果の確認ページで自分で確認（お店からの連絡はなし）",
-    "buy_end": "2026-12-21",
-    "requirement": "石川の店。ムニキスゼロ・ニンジャスピナー・ストームエメラルダのうち1BOXの購入権の抽選で、このお店で買える人だけが応募できる（1人1口）。来店時に顔写真付きの本人確認書類が必要で、代理購入はできない。取り置きは12/21の閉店まで",
-    "note": "3商品あわせて1人1口",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=mvSQHBsfFw",
-    "same_page": true,
     "verified": true
   },
   {
@@ -2441,54 +2207,6 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://x.com/nanba2_labo/status/2132438516701569177",
-    "verified": true
-  },
-  {
-    "id": "tsutaya-fukuitakayanagi-20260916",
-    "store": "TSUTAYA 福井高柳店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": null,
-    "end": "2026-12-16T16:00:00+09:00",
-    "result_how": "当選はXで発表（申し込みのときの「あいことば」で確認。メールは届かない）",
-    "requirement": "福井の店。店頭のQRコードからGoogleフォームで応募する抽選。1人1回まで、未就学児は応募できない。購入のときにV会員証と顔写真付きの本人確認書類が必要で、受け取りは店頭のみ（郵送なし）。シュリンクを外し、テープを切って渡される",
-    "note": "1人1回まで",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noperi"
-    ],
-    "receive": "C",
-    "url": "https://x.com/TSUTAYA3512TCG/status/2131620134343319844",
-    "verified": true
-  },
-  {
-    "id": "tsutaya-chichibu-20260916",
-    "store": "TSUTAYA 秩父店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": null,
-    "end": "2026-12-16T20:00:00+09:00",
-    "result": "2026-12-18",
-    "result_how": "LivePocketで発表（店頭の掲示はなし）",
-    "buy_start": "2026-12-21T10:00:00+09:00",
-    "buy_end": "2026-12-23T20:00:00+09:00",
-    "requirement": "埼玉の店。スタッフに声をかけて、LivePocketで1BOXの購入権の抽選に応募する。本人確認書類と同じ名前で申し込み、購入のときに顔写真付きの公的な本人確認書類が必要。シュリンクと箱を開けて渡される",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noperi"
-    ],
-    "receive": "B",
-    "url": "https://x.com/TSUTAYA1410/status/2132293441577210293",
     "verified": true
   },
   {
