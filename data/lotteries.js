@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-25T12:30:00+09:00";
+window.SITE_UPDATED = "2026-12-25T17:55:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-ikebukuro-20261225-30th",
@@ -4013,5 +4013,28 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://livepocket.jp/e/3gfyl",
     "verified": true
+  },
+  {
+    "id": "plusalpha-20261225-30th-box",
+    "store": "ゲームショップ プラスアルファ（愛知）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2027-01-01T13:00:00+09:00",
+    "result": "2027-01-01",
+    "result_how": "当選者にDMで連絡（1月1日〜1月3日）",
+    "buy_start": "2027-01-01",
+    "buy_end": "2027-01-08T20:00:00+09:00",
+    "note": "お一人様1BOXまで・サブアカウントでの重複応募不可",
+    "requirement": "お店のXアカウントをフォローして対象の投稿をリポスト。1BOX 7,200円（開封品・販売時にシュリンクを開封）、お一人様1BOXまで。名古屋市名東区の店舗で購入できる方のみ、代理購入不可",
+    "conditions": [
+      "SNS"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/PLUS_ALPHA_ANMS/status/2136354942600491485",
+    "verified": false
   }
 ];
