@@ -9,8 +9,25 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-25T10:15:00+09:00";
+window.SITE_UPDATED = "2026-12-25T10:50:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "tsutaya-izumo-20261225",
+    "store": "TSUTAYA 出雲店（島根）",
+    "products": [
+      "MEGAドリームex"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2027-01-03T23:59:00+09:00",
+    "result_how": "DMで連絡",
+    "requirement": "MEGAドリームexの抽選販売。応募方法はお店のXの告知投稿を確認。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/tsutayaizumo/status/2136265687161049251",
+    "verified": true
+  },
   {
     "id": "rirai-20261224-30th-5pack",
     "store": "カードゲームショップ りらい（福島）",
