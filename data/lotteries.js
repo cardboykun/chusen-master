@@ -12,25 +12,6 @@
 window.SITE_UPDATED = "2026-12-25T10:15:00+09:00";
 window.LOTTERIES = [
   {
-    "id": "pokecen-online-20261225-30th-cardset-nyaoha",
-    "store": "ポケモンセンターオンライン",
-    "products": [
-      "30th CELEBRATION カードセット ニャオハ・ホゲータ・クワッス"
-    ],
-    "method": "web",
-    "start": "2026-12-25T10:07:00+09:00",
-    "end": null,
-    "requirement": "先着販売（抽選ではありません）。公式サイトの商品ページから購入。お一人様1点限り。在庫がなくなり次第終了",
-    "note": "先着販売・お一人様1点限り",
-    "conditions": null,
-    "forms": [
-      "set"
-    ],
-    "receive": "A",
-    "url": "https://www.pokemoncenter-online.com/4521329462400.html",
-    "verified": true
-  },
-  {
     "id": "rirai-20261224-30th-5pack",
     "store": "カードゲームショップ りらい（福島）",
     "products": [
