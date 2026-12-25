@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-26T00:20:00+09:00";
+window.SITE_UPDATED = "2026-12-26T00:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-chibachuo-20261226-30th",
@@ -1237,6 +1237,30 @@ window.LOTTERIES = [
         "url": "https://livepocket.jp/e/uzucj"
       }
     ]
+  },
+  {
+    "id": "oretan-20261226",
+    "store": "オレタン（西日本）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2027-01-03T23:59:00+09:00",
+    "requirement": "オレタンの抽選ページから応募（岡山本店）。オレタンモバイル会員「オレモバ」への会員登録が必要。1人1BOXまで。シュリンクとペリペリを外した状態での受け渡し。当選者のみ通知",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "C",
+    "note": "お一人様1BOXまで",
+    "url": "https://oretan.membercard.jp/lottery",
+    "verified": false,
+    "result": "2027-01-05",
+    "buy_start": "2027-01-08",
+    "buy_end": "2027-01-11"
   },
   {
     "id": "oretan-20261210-30th-premium-deck",
