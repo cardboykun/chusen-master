@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-25T11:10:00+09:00";
+window.SITE_UPDATED = "2026-12-25T12:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-ikebukuro-20261225-30th",
@@ -826,31 +826,6 @@ window.LOTTERIES = [
     ],
     "receive": "A",
     "url": "https://livepocket.jp/e/xelyi",
-    "verified": true
-  },
-  {
-    "id": "hobbystation-20261215",
-    "store": "ホビーステーション",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-15T12:00:00+09:00",
-    "end": "2026-12-17T23:59:00+09:00",
-    "result": "2026-12-24",
-    "buy_start": "2026-12-28",
-    "buy_end": "2027-01-07",
-    "requirement": "LivePocketでの抽選で、対象店舗の中から1店舗だけ応募できます（複数店舗に応募すると無効）。1BOX 7,200円（税込）で、当選者は2BOXまで購入できます。本人確認はマイナンバーカードのみで、BOXはシュリンクを外して渡されます。LivePocketの会員登録が必要で、受け取りは応募した店舗の店頭のみ（郵送なし）です。",
-    "note": "当選者は2BOXまで・1人1店舗のみ応募可",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "A",
-    "url": "https://livepocket.jp/e/4b2ri",
     "verified": true
   },
   {
@@ -4012,5 +3987,31 @@ window.LOTTERIES = [
     "receive": "B",
     "url": "https://x.com/omiya_labo/status/2135996874679279721",
     "verified": false
+  },
+  {
+    "id": "furuichi-atsuta-20261224-30th-box",
+    "store": "ふるいち イオンモール熱田店（愛知）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-24T10:19:00+09:00",
+    "end": "2026-12-26T21:01:00+09:00",
+    "result": "2026-12-27",
+    "result_how": "LivePocketで確認（12/27〜12/29のあいだに発表）",
+    "buy_start": "2026-12-30",
+    "buy_end": "2026-12-31",
+    "requirement": "愛知の店。LivePocketの抽選で、1人1回・1BOX（税込7,200円）。ふるいちポイントアプリの会員番号が必要で、ゲスト会員は応募できない。購入のときは当選の二次元バーコード・アプリの会員番号の画面・顔写真付きの本人確認書類が必要で、代理購入はできない",
+    "conditions": [
+      "会員登録",
+      "アプリ",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "C",
+    "url": "https://livepocket.jp/e/3gfyl",
+    "verified": true
   }
 ];
