@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-26T12:30:00+09:00";
+window.SITE_UPDATED = "2026-12-26T12:36:00+09:00";
 window.LOTTERIES = [
   {
     "id": "furuichi-koufushowa-20261225-30th-box",
@@ -4065,6 +4065,33 @@ window.LOTTERIES = [
       "box_shrink"
     ],
     "receive": "A",
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "biccamera-akiba-20261227",
+    "store": "ビックカメラ AKIBA",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "store",
+    "start": "2026-12-27T13:00:00+09:00",
+    "end": "2026-12-28T19:00:00+09:00",
+    "result": "2026-12-29T13:00:00+09:00",
+    "result_how": "7Fおもちゃコーナーとビックカメラ AKIBAのXで発表",
+    "buy_start": "2026-12-29",
+    "buy_end": "2026-12-30",
+    "requirement": "7Fおもちゃコーナーのレジで受付（12/27・12/28の各日13時〜19時）。ビックカメラSuicaカード（本カード）の会員が対象で、マイナンバーカードの現物が必要。12/1〜12/26にビックカメラ各店で同じ商品を買った人は対象外。1人20パックまで（外箱は回収）。応募時のレシートが抽選の控えになります。受付は途中で打ち切る場合あり",
+    "note": "1人1回まで。代理での受付・購入は不可",
+    "conditions": [
+      "会員登録",
+      "本人確認",
+      "その他"
+    ],
+    "forms": [
+      "pack"
+    ],
+    "receive": "B",
     "url": null,
     "verified": false
   }
