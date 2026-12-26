@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-26T00:30:00+09:00";
+window.SITE_UPDATED = "2026-12-26T10:10:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-chibachuo-20261226-30th",
@@ -4100,5 +4100,31 @@ window.LOTTERIES = [
     "receive": "B",
     "url": "https://x.com/mito_labo/status/2136342819904311781",
     "verified": false
+  },
+  {
+    "id": "kiddyland-fujimi-20261226-30th-box",
+    "store": "キデイランド ららぽーと富士見店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-26T10:00:00+09:00",
+    "end": "2026-12-28T23:59:00+09:00",
+    "result": "2026-12-31T18:00:00+09:00",
+    "result_how": "LivePocketの登録アドレスにメールで連絡（12/31 18時ごろまで）",
+    "buy_start": "2027-01-01",
+    "buy_end": "2027-01-04",
+    "requirement": "埼玉の店。LivePocket（無料の会員登録、本名・正しい生年月日で）で1人1回応募。1枚の当選で20パック（1BOX）まで、1パック360円（税込）。受け取りは1/1〜1/4に店頭レジで、名前と生年月日の載った身分証と当選のQRチケットが必要。本人以外への受け渡しは不可。BOXはシュリンクを外して渡される",
+    "note": "1人1回・店頭受け取りのみ",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "B",
+    "url": "https://livepocket.jp/e/dh-gf",
+    "verified": true
   }
 ];
