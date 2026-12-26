@@ -9,13 +9,109 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-26T10:55:00+09:00";
+window.SITE_UPDATED = "2026-12-26T12:30:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "furuichi-koufushowa-20261225-30th-box",
+    "store": "ふるいち イオンモール甲府昭和店（山梨）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-25T10:00:00+09:00",
+    "end": "2026-12-27T23:59:00+09:00",
+    "result": "2026-12-28",
+    "result_how": "LivePocketで確認（12/28〜12/29のあいだに発表）",
+    "buy_start": "2027-01-01",
+    "buy_end": "2027-01-03",
+    "requirement": "山梨の店。LivePocketの抽選で、1人1回・1BOX（税込7,200円）。購入のときは当選の二次元バーコードと顔写真付きの本人確認書類が必要で、代理購入はできない。受け取りは店頭のみ",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "C",
+    "url": "https://livepocket.jp/e/9tk4h",
+    "verified": true
+  },
+  {
+    "id": "furuichi-sendaiizumiosawa-20261225-30th-box",
+    "store": "ふるいち イオンタウン仙台泉大沢店（宮城）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-25T09:00:00+09:00",
+    "end": "2026-12-26T21:59:00+09:00",
+    "result": "2026-12-27",
+    "result_how": "LivePocketで確認（12/27〜12/28のあいだに発表）",
+    "buy_start": "2026-12-31",
+    "buy_end": "2026-12-31",
+    "requirement": "宮城の店。LivePocketの抽選で、1人1回・1BOX（税込7,200円）。応募にシリアルコードの入力が必要。購入のときは当選の二次元バーコードと顔写真付きの本人確認書類が必要で、代理購入はできない。受け取りは店頭のみ",
+    "conditions": [
+      "その他",
+      "本人確認"
+    ],
+    "forms": [
+      "box_noshrink"
+    ],
+    "receive": "C",
+    "url": "https://livepocket.jp/e/36wpy",
+    "verified": true
+  },
+  {
+    "id": "cardbox-miyakonojo-20261226-30th-box",
+    "store": "カードボックス 田中書店イオンモール都城駅前店（宮崎）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2026-12-26T10:00:00+09:00",
+    "end": "2026-12-28T20:00:00+09:00",
+    "result": "2026-12-30T18:00:00+09:00",
+    "result_how": "応募結果の確認ページで確認（お店からの通知はなし）",
+    "buy_start": "2027-01-01",
+    "buy_end": "2027-01-06",
+    "requirement": "宮崎・鹿児島に住んでいて、本人が店頭で買える人だけが対象の抽選。1BOX（税込7,200円）を買う権利で、1人1回。会員登録は不要。購入のときは現住所が分かる本人確認書類と当選の確認画面（スクリーンショットは不可）が必要。代理応募・代理購入はできない",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "C",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=wkoQdqN27B",
+    "verified": true
+  },
+  {
+    "id": "torejarasu-20261221-shinshun-bag",
+    "store": "とれじゃらす別館（大阪）",
+    "products": [
+      "新春お楽しみ袋（ポケモンカード）"
+    ],
+    "method": "web",
+    "start": "2026-12-21T12:00:00+09:00",
+    "end": "2026-12-27T20:00:00+09:00",
+    "result": "2026-12-30T16:00:00+09:00",
+    "result_how": "当選者だけにメールで連絡",
+    "buy_start": "2027-01-01",
+    "buy_end": "2027-01-03",
+    "requirement": "大阪の店。福袋（税込15,000円・未開封BOX2点とSR以上のシングル1枚）の抽選。応募にとれじゃらすのメンバーズカードが必要で、1人1回。購入のときは本人確認書類と応募時の名前・生年月日が必要",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://torejaras.com/lottery/",
+    "verified": true
+  },
   {
     "id": "cardlabo-kofu-20261226-30th",
     "store": "カードラボ 甲府店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -35,7 +131,7 @@ window.LOTTERIES = [
     "id": "cardlabo-chibachuo-20261226-30th",
     "store": "カードラボ 千葉中央店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -55,7 +151,7 @@ window.LOTTERIES = [
     "id": "cardlabo-ikebukuro-20261225-30th",
     "store": "カードラボ 池袋店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -92,7 +188,7 @@ window.LOTTERIES = [
     "id": "rirai-20261224-30th-5pack",
     "store": "カードゲームショップ りらい（福島）",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -137,7 +233,7 @@ window.LOTTERIES = [
     "id": "cardlabo-himeji-20261223-30th",
     "store": "カードラボ 姫路店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
@@ -622,62 +718,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "cardbox-fukuyama-20261214-30th-premium-deck",
-    "store": "カードボックス 福山店",
-    "products": [
-      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
-    ],
-    "method": "store",
-    "start": null,
-    "end": "2026-12-18T22:00:00+09:00",
-    "result": "2026-12-19T10:00:00+09:00",
-    "result_how": "応募結果の確認ページで確認（別の連絡はなし）",
-    "buy_start": "2026-12-19T13:00:00+09:00",
-    "buy_end": "2026-12-22T22:00:00+09:00",
-    "requirement": "広島の店の第2回の購入権の抽選で、1個（税込6,200円）・12名。12月13日までに会員登録した9歳以上の人が対象で、12月14日〜18日22時に会員カードを見せて1回1,000円以上買い、店のポケモンの進化クイズに答えると応募のQRコードがもらえます。購入のときは顔写真付きの本人確認書類と会員カードが必要。",
-    "note": "1人1回。商品は店員が箱から選んで渡す。受け取りは店頭のみ",
-    "conditions": [
-      "会員登録",
-      "購入実績",
-      "本人確認",
-      "その他"
-    ],
-    "forms": [
-      "set"
-    ],
-    "receive": "C",
-    "url": "https://cardbox.online/news/detail/?id=1911",
-    "verified": true
-  },
-  {
-    "id": "cardbox-fukuyama-20261214-30th-box",
-    "store": "カードボックス 福山店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": null,
-    "end": "2026-12-18T22:00:00+09:00",
-    "result": "2026-12-19T10:00:00+09:00",
-    "result_how": "応募結果の確認ページで確認（別の連絡はなし）",
-    "buy_start": "2026-12-19T13:00:00+09:00",
-    "buy_end": "2026-12-22T22:00:00+09:00",
-    "requirement": "広島の店の第2回の購入権の抽選で、1BOX（税込7,200円）・36名。12月13日までに会員登録した9歳以上の人が対象で、12月14日〜18日22時に会員カードを見せて1回1,000円以上買い、店のポケモンの進化クイズに答えると応募のQRコードがもらえます。購入のときは顔写真付きの本人確認書類と会員カードが必要。",
-    "note": "1人1回。商品は店員が箱から選んで渡す。受け取りは店頭のみ",
-    "conditions": [
-      "会員登録",
-      "購入実績",
-      "本人確認",
-      "その他"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "C",
-    "url": "https://cardbox.online/news/detail/?id=1911",
-    "verified": true
-  },
-  {
     "id": "trecaocean-20261215",
     "store": "トレカオーシャン",
     "products": [
@@ -778,29 +818,6 @@ window.LOTTERIES = [
     ],
     "receive": "C",
     "url": "https://livepocket.jp/e/45ds0",
-    "verified": true
-  },
-  {
-    "id": "tsutaya-irumabushi-20260916",
-    "store": "TSUTAYA 入間仏子店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-10T09:00:00+09:00",
-    "end": "2026-12-18T21:45:00+09:00",
-    "result": "2026-12-21",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-27",
-    "requirement": "埼玉の店。LivePocketで受け付ける再販分の抽選で、1BOX（20パック・税込7,200円）。当選した本人だけが店頭で購入でき、顔写真付きの公的な本人確認書類が必要。代理購入・譲渡はできません。",
-    "note": "受け取りは店頭のみ（郵送なし）",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://livepocket.jp/e/xo5nm",
     "verified": true
   },
   {
@@ -1379,66 +1396,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "cherumo-akiba-20261202-30th-box",
-    "store": "秋葉原チェルモ（BOX＋デッキのセット）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-18T23:59:00+09:00",
-    "buy_start": "2026-12-20",
-    "buy_end": "2026-12-23",
-    "requirement": "東京・秋葉原のお店の抽選。30th CELEBRATION BOXとプレミアムデッキセット エーフィ・ブラッキーを1箱ずつのセット（合計13,400円）で20名。お店のXアカウントをフォローして告知の画面をリポストすると応募できる。受け取りは店頭か国内発送（送料着払い）で12/20〜12/23",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "A",
-    "url": "https://x.com/cherumo2010/status/2127960685862924673",
-    "verified": true
-  },
-  {
-    "id": "cherumo-akiba-20261211-30th-box",
-    "store": "秋葉原チェルモ（追加抽選・店頭購入）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-18T23:59:00+09:00",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-27",
-    "requirement": "東京・秋葉原のお店の追加抽選（店頭購入専用）。30th CELEBRATION 1箱（7,200円）を12名。12/2のセットの抽選に応募して外れた人の中から選ばれ、12/2の告知とこの追加の告知の両方をリポストして待つ形。受け取りは12/25〜12/27に店頭で",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://x.com/cherumo2010/status/2131195733265281154",
-    "verified": true
-  },
-  {
-    "id": "cherumo-akiba-20261202-30th-premium-deck",
-    "store": "秋葉原チェルモ（BOX＋デッキのセット）",
-    "products": [
-      "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-18T23:59:00+09:00",
-    "buy_start": "2026-12-20",
-    "buy_end": "2026-12-23",
-    "requirement": "東京・秋葉原のお店の抽選。30th CELEBRATION BOXとプレミアムデッキセット エーフィ・ブラッキーを1箱ずつのセット（合計13,400円）で20名。お店のXアカウントをフォローして告知の画面をリポストすると応募できる。受け取りは店頭か国内発送（送料着払い）で12/20〜12/23",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "A",
-    "url": "https://x.com/cherumo2010/status/2127960685862924673",
-    "verified": true
-  },
-  {
     "id": "dmmmyca-20261218-fukubukuro",
     "store": "DMMマイカ",
     "products": [
@@ -2011,28 +1968,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "cardlabo-niigata-20261213-30th-box",
-    "store": "カードラボ 新潟店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-18T23:59:00+09:00",
-    "result": "2026-12-19",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-31",
-    "requirement": "お店のXの告知投稿から応募。新潟県の新潟店での抽選販売",
-    "note": "当選発表は12月19日〜24日にDMで連絡",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/niigata_labo/status/2131327993092170217",
-    "verified": true
-  },
-  {
     "id": "sanyodo-ssek-20261215",
     "store": "三洋堂トレカ館 新関店",
     "products": [
@@ -2133,26 +2068,6 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "B",
     "url": "https://x.com/TSUTAYA_CMTD/status/2132083512916443554",
-    "verified": false
-  },
-  {
-    "id": "cardlabo-takasaki-20261213",
-    "store": "カードラボ 高崎店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-18T23:59:00+09:00",
-    "result": "2026-12-19",
-    "result_how": "当選者にDMで連絡（12月19日〜24日）",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-31",
-    "requirement": "群馬・高崎のお店の抽選販売。応募はお店のXの告知の投稿から。応募期間は12月18日(金)まで",
-    "conditions": null,
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/takasaki_labo/status/2132066737860608229",
     "verified": false
   },
   {
@@ -2284,50 +2199,6 @@ window.LOTTERIES = [
     ],
     "receive": "A",
     "url": "https://x.com/supportchance2/status/2132420033297150150",
-    "verified": true
-  },
-  {
-    "id": "cardlabo-namba-20261214-inferno-x",
-    "store": "カードラボ 販売買取センターNAMBA店",
-    "products": [
-      "インフェルノX"
-    ],
-    "method": "x",
-    "start": "2026-12-14T00:00:00+09:00",
-    "end": "2026-12-18T23:59:00+09:00",
-    "result": "2026-12-21",
-    "result_how": "DMで連絡（12/21〜12/24）",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-31",
-    "requirement": "店舗の X アカウントをフォローし、告知の投稿をリポストして応募。当選者にはDMで連絡",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/nanba2_labo/status/2132440254951088336",
-    "verified": true
-  },
-  {
-    "id": "cardlabo-namba-20261214-mega-dream-ex",
-    "store": "カードラボ 販売買取センターNAMBA店",
-    "products": [
-      "MEGAドリームex"
-    ],
-    "method": "x",
-    "start": "2026-12-14T00:00:00+09:00",
-    "end": "2026-12-18T23:59:00+09:00",
-    "result": "2026-12-21",
-    "result_how": "DMで連絡（12/21〜12/24）",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-31",
-    "requirement": "店舗の X アカウントをフォローし、告知の投稿をリポストして応募。当選者にはDMで連絡",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/nanba2_labo/status/2132438516701569177",
     "verified": true
   },
   {
@@ -3313,7 +3184,7 @@ window.LOTTERIES = [
     "id": "tierone-20261220-30th",
     "store": "ティアワン 渋谷・浜松",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "web",
     "start": null,
@@ -3503,7 +3374,7 @@ window.LOTTERIES = [
     "id": "biccamera-hiroshimaekimae-20261223",
     "store": "ビックカメラ 広島駅前店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "store",
     "start": "2026-12-23T00:00:00+09:00",
@@ -4105,7 +3976,7 @@ window.LOTTERIES = [
     "id": "cardlabo-mito-20261225",
     "store": "カードラボ 水戸店（茨城）",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": null,
