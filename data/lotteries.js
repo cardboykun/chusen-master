@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-26T10:45:00+09:00";
+window.SITE_UPDATED = "2026-12-26T10:55:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-kofu-20261226-30th",
@@ -4146,5 +4146,55 @@ window.LOTTERIES = [
     "receive": "B",
     "url": "https://livepocket.jp/e/dh-gf",
     "verified": true
+  },
+  {
+    "id": "itoyokado-20261226-hadou-seeker",
+    "store": "イトーヨーカドー・アリオ（一部店舗・店頭QR）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "store",
+    "start": null,
+    "end": "2026-12-27T23:59:00+09:00",
+    "requirement": "店頭に掲示された二次元コードからLivePocketで申し込む抽選。当選時は顔写真付き身分証と当選画面の提示が必要で、本人以外は受け取れません。登録した氏名と身分証の表記が違うと無効。当落はLivePocketからの通知で、店舗では確認できません",
+    "result": null,
+    "result_how": "LivePocketからの通知（店舗では確認不可）",
+    "buy_start": "2027-01-15",
+    "buy_end": "2027-01-17",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "itoyokado-20261226-storm-emeralda",
+    "store": "イトーヨーカドー・アリオ（一部店舗・店頭QR）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "store",
+    "start": null,
+    "end": "2026-12-27T23:59:00+09:00",
+    "requirement": "店頭に掲示された二次元コードからLivePocketで申し込む抽選。当選時は顔写真付き身分証と当選画面の提示が必要で、本人以外は受け取れません。登録した氏名と身分証の表記が違うと無効。当落はLivePocketからの通知で、店舗では確認できません",
+    "result": null,
+    "result_how": "LivePocketからの通知（店舗では確認不可）",
+    "buy_start": "2027-01-15",
+    "buy_end": "2027-01-17",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": null,
+    "verified": false
   }
 ];
