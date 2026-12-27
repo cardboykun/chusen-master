@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-27T12:30:00+09:00";
+window.SITE_UPDATED = "2026-12-28T01:05:00+09:00";
 window.LOTTERIES = [
   {
     "id": "furuichi-koufushowa-20261225-30th-box",
@@ -4132,6 +4132,23 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://cardbox.online/news/detail/?id=1932",
+    "verified": true
+  },
+  {
+    "id": "cardbox-yokohamanishiguchi-20261227-30th-box",
+    "store": "カードボックス 横浜西口店（神奈川）",
+    "products": ["30th CELEBRATION BOX"],
+    "method": "web",
+    "start": "2026-12-27T00:00:00+09:00",
+    "end": "2027-01-03T23:59:00+09:00",
+    "result": "2027-01-04",
+    "buy_start": "2027-01-04",
+    "buy_end": "2027-01-11",
+    "requirement": "1BOXを買う権利の抽選。応募は横浜西口店で購入できる人のみ。当選後は本人確認書類・会員カード・当選確認画面（スクリーンショットは不可）を持って店頭で予約する。代理購入はできない",
+    "conditions": ["会員登録", "本人確認"],
+    "forms": ["box_shrink"],
+    "receive": "B",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=gdO89nJLHi",
     "verified": true
   }
 ];
