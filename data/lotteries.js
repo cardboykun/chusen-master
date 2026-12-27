@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-27T09:30:00+09:00";
+window.SITE_UPDATED = "2026-12-27T12:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "furuichi-koufushowa-20261225-30th-box",
@@ -425,7 +425,7 @@ window.LOTTERIES = [
     "id": "bookoff-aeonkuwana-20261226-30th-box",
     "store": "ブックオフ イオン桑名店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "x",
     "start": "2026-12-26T00:00:00+09:00",
@@ -764,34 +764,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "trecaocean-20261215",
-    "store": "トレカオーシャン",
-    "products": [
-      "ハドウシーカー"
-    ],
-    "method": "web",
-    "start": "2026-12-15T15:45:00+09:00",
-    "end": "2026-12-19T23:59:00+09:00",
-    "result": "2026-12-20",
-    "result_how": "LivePocketのメールで連絡",
-    "buy_start": "2026-12-23",
-    "buy_end": "2026-12-27",
-    "requirement": "千葉・行徳の店。LivePocketで受け付ける定価BOX（30パック・税込6,000円）の抽選で、1人1回。応募には店が案内するシリアルコードが必要で、店の X（@TorecaOcean）のフォローと抽選の投稿のリポストも条件。購入のときはマイナンバーカードの表面で本人確認があり、シュリンクとテープは外して渡されます。",
-    "note": "受け取りは店頭のみ（郵送なし）。支払いは現金か電子マネー",
-    "conditions": [
-      "会員登録",
-      "本人確認",
-      "SNS",
-      "その他"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "B",
-    "url": "https://livepocket.jp/e/b7mmi",
-    "verified": true
-  },
-  {
     "id": "tsutaya-beppukamihamagahama-20261214-mega-dream-ex",
     "store": "TSUTAYA 別府上人ヶ浜店",
     "products": [
@@ -839,31 +811,6 @@ window.LOTTERIES = [
     ],
     "receive": "C",
     "url": "https://livepocket.jp/e/w23e6",
-    "verified": true
-  },
-  {
-    "id": "tsutaya-kashima-20260916",
-    "store": "TSUTAYA 積文館書店鹿島店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-13T09:02:00+09:00",
-    "end": "2026-12-19T21:45:00+09:00",
-    "result": "2026-12-20",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-27T21:45:00+09:00",
-    "requirement": "佐賀の店。LivePocketで受け付ける抽選で、1BOX（20パック・税込7,200円）・1人1回。シュリンクは購入のときに目の前で外して渡されます。顔写真付きの公的な本人確認書類が必要で、代理購入はできません。",
-    "note": "受け取りは店頭のみ（郵送なし）",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "C",
-    "url": "https://livepocket.jp/e/45ds0",
     "verified": true
   },
   {
@@ -2178,30 +2125,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "sanyodo-ikuwa-20261214",
-    "store": "三洋堂 生桑店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-19T23:59:00+09:00",
-    "result": "2026-12-20",
-    "result_how": "X のDMで連絡",
-    "buy_start": "2026-12-20",
-    "buy_end": "2026-12-27",
-    "requirement": "生桑店（三重）の公式Xの抽選告知から応募。当選者にはDMで連絡",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "C",
-    "url": "https://x.com/sanyodoikuwa/status/2132309625974178031",
-    "verified": true
-  },
-  {
     "id": "supportchance-nipponbashi-20261218",
     "store": "サポートチャンス 大阪日本橋本店",
     "products": [
@@ -2480,29 +2403,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "trecalounge-akiba-20261217-storm-emeralda",
-    "store": "トレカラウンジ 秋葉原（グループ4店）",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "web",
-    "start": "2026-12-17T10:00:00+09:00",
-    "end": "2026-12-19T23:59:00+09:00",
-    "result": "2026-12-22",
-    "result_how": "当選者に登録メールアドレスへ連絡",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-27",
-    "requirement": "東京・秋葉原のトレカラウンジ本店・別館買取センター・ホビーラウンジ・ポケタウン秋葉原の購入券のLivePocketの抽選。4店のうち1店だけ応募でき、1人1BOX（税込6,000円）。本人確認はマイナンバーカードだけで、氏名はカードの表記どおりに登録する。引き換えは12/25〜12/27の13時〜20時に当選した店で。代理購入・譲渡は不可",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://livepocket.jp/e/klc-f",
-    "verified": true
-  },
-  {
     "id": "cardlabo-toyohashi-20261217",
     "store": "カードラボ 豊橋店",
     "products": [
@@ -2615,24 +2515,6 @@ window.LOTTERIES = [
     "same_page": true,
     "url": "https://edion-cp.com/yoko0101",
     "verified": false
-  },
-  {
-    "id": "tsutaya-fujihachimancho-20260916",
-    "store": "TSUTAYA 富士八幡町店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": "2026-12-19T22:00:00+09:00",
-    "requirement": "静岡の店。店頭のQRコードからLivePocketの応募画面に進み、レジで受け取ったシリアルコードを入れて申し込む抽選",
-    "conditions": [
-      "会員登録"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/TSUTAYAhachiman/status/2133726438268493975",
-    "verified": true
   },
   {
     "id": "tsutaya-kanazawa-20260916",
@@ -4118,7 +4000,7 @@ window.LOTTERIES = [
     "id": "biccamera-akiba-20261227",
     "store": "ビックカメラ AKIBA",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "store",
     "start": "2026-12-27T13:00:00+09:00",
@@ -4145,7 +4027,7 @@ window.LOTTERIES = [
     "id": "biccamera-shinjuku-higashiguchi-20261227",
     "store": "ビックカメラ 新宿東口店",
     "products": [
-      "30th CELEBRATION"
+      "30th CELEBRATION BOX"
     ],
     "method": "store",
     "start": "2026-12-27T13:00:00+09:00",
@@ -4232,5 +4114,24 @@ window.LOTTERIES = [
     "receive": "A",
     "url": null,
     "verified": false
+  },
+  {
+    "id": "cardbox-fukuyama-20261225-shinshun-bag",
+    "store": "カードボックス 福山店（広島）",
+    "products": ["新春お楽しみ袋（ポケモンカード）"],
+    "method": "store",
+    "start": "2026-12-25T00:00:00+09:00",
+    "end": "2026-12-31T18:00:00+09:00",
+    "result": "2026-12-31",
+    "result_how": "福山店のXで当選番号を発表",
+    "buy_start": "2027-01-01",
+    "buy_end": "2027-01-04T21:59:00+09:00",
+    "requirement": "広島県の店。店頭のレジで申し出て、表示される二次元コードから応募する抽選（税込11,000円のお楽しみ袋・全300口）。12/24までに入会したカードボックス各店の会員が対象で、当選後は本人確認書類と会員証が必要。代理購入と、カメラでのコード撮影は不可。",
+    "note": "お支払いは現金のみ",
+    "conditions": ["会員登録", "本人確認"],
+    "forms": [],
+    "receive": "C",
+    "url": "https://cardbox.online/news/detail/?id=1932",
+    "verified": true
   }
 ];
