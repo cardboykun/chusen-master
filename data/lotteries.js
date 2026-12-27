@@ -9,8 +9,28 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-28T01:05:00+09:00";
+window.SITE_UPDATED = "2026-12-28T01:15:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "redhouse-20261228-30th-box",
+    "store": "レッドハウス（青森）",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "x",
+    "start": "2026-12-28T01:00:00+09:00",
+    "end": null,
+    "result": "2026-12-28T12:00:00+09:00",
+    "result_how": "DMで連絡（12/28 12時ごろ）",
+    "buy_start": "2026-12-28",
+    "buy_end": "2027-01-11",
+    "requirement": "青森の店。応募方法はお店のX投稿で案内。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/ledhouse2011/status/2137025248101068964",
+    "verified": false
+  },
   {
     "id": "furuichi-koufushowa-20261225-30th-box",
     "store": "ふるいち イオンモール甲府昭和店（山梨）",
