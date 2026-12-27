@@ -1,4 +1,4 @@
-﻿// 抽選データ。自動更新はこのファイルの配列だけを書き換える。
+// 抽選データ。自動更新はこのファイルの配列だけを書き換える。
 // method: web | app | store | x | invite
 // start/end: JST の ISO 8601（不明なら null）
 // verified: お店の公式ページで日程を確認済みなら true（中の記録用。2026-11-26 から「公式未確認」の表示は出さない）
@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-28T01:10:00+09:00";
+window.SITE_UPDATED = "2026-12-28T09:00:00+09:00";
 window.LOTTERIES = [
   {
     "id": "redhouse-20261228-30th-box",
@@ -4249,6 +4249,48 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "C",
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSeuc3e1ROOkFW8_B_lyjtPXcyXoTO2G7j4FcaCdrKrz8L9f9Q/viewform",
+    "verified": false
+  },
+  {
+    "id": "joshin-app-20261228-hadou-seeker",
+    "store": "Joshin キッズランド（店頭・アプリの購入券）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "store",
+    "start": "2026-12-28T00:00:00+09:00",
+    "end": "2026-12-28T23:59:00+09:00",
+    "requirement": "抽選ではなく、ジョーシンアプリに出る購入券で店頭で買える販売（12/28の1日だけ）。ジョーシンカード会員限定・1人1回・30パックまで。品切れの場合あり。購入券はキッズランドのレジでスタッフの前で使う",
+    "conditions": [
+      "アプリ",
+      "会員登録"
+    ],
+    "forms": [
+      "pack"
+    ],
+    "receive": "A",
+    "url": null,
+    "verified": false
+  },
+  {
+    "id": "joshin-app-20261228-storm-emeralda",
+    "store": "Joshin キッズランド（店頭・アプリの購入券）",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "store",
+    "start": "2026-12-28T00:00:00+09:00",
+    "end": "2026-12-28T23:59:00+09:00",
+    "requirement": "抽選ではなく、ジョーシンアプリに出る購入券で店頭で買える販売（12/28の1日だけ）。ジョーシンカード会員限定・1人1回・30パックまで。品切れの場合あり。購入券はキッズランドのレジでスタッフの前で使う",
+    "conditions": [
+      "アプリ",
+      "会員登録"
+    ],
+    "forms": [
+      "pack"
+    ],
+    "receive": "A",
+    "url": null,
     "verified": false
   }
 ];
