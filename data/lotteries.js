@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-26T16:10:00+09:00";
+window.SITE_UPDATED = "2026-12-27T09:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "furuichi-koufushowa-20261225-30th-box",
@@ -4213,5 +4213,24 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSdK8hx6Kbj_zn1jDHPPpusEa4bVxoFuDi3V6i-HzIBsr74rEg/viewform",
     "verified": true
+  },
+  {
+    "id": "wondergoo-shinseido-ganryu-20261227",
+    "store": "新星堂・WonderGOO・Ganryu 各店",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "store",
+    "start": "2026-12-27T10:00:00+09:00",
+    "end": "2026-12-29T20:59:00+09:00",
+    "result": "2026-12-30T12:00:00+09:00",
+    "buy_start": "2027-01-01",
+    "buy_end": "2027-01-03",
+    "requirement": "店頭の二次元コードから応募。お1人様1回・1BOXのみ（7,200円・税込）。お1人様1回まで（重複応募は無効）。WonderGOO の奥州水沢店・瑞江店・下瀬谷店・名古屋大須店は対象外。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "A",
+    "url": null,
+    "verified": false
   }
 ];
