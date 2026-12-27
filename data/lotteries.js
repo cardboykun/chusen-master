@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-28T01:15:00+09:00";
+window.SITE_UPDATED = "2026-12-28T01:10:00+09:00";
 window.LOTTERIES = [
   {
     "id": "redhouse-20261228-30th-box",
@@ -4170,5 +4170,85 @@ window.LOTTERIES = [
     "receive": "B",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=gdO89nJLHi",
     "verified": true
+  },
+  {
+    "id": "tsutaya-fukuitakayanagi-20261228-30th-cardset",
+    "store": "TSUTAYA 福井高柳店",
+    "products": [
+      "30th CELEBRATION カードセット"
+    ],
+    "method": "web",
+    "start": "2026-12-28T01:07:00+09:00",
+    "end": "2026-12-30T16:00:00+09:00",
+    "result": "2026-12-31",
+    "result_how": "お店の公式Xで発表",
+    "buy_start": "2026-12-31",
+    "buy_end": "2027-01-05",
+    "requirement": "福井の店。Googleフォームから応募。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeuc3e1ROOkFW8_B_lyjtPXcyXoTO2G7j4FcaCdrKrz8L9f9Q/viewform",
+    "verified": false
+  },
+  {
+    "id": "tsutaya-fukuitakayanagi-20261228-ninja-spinner",
+    "store": "TSUTAYA 福井高柳店",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": "2026-12-28T01:07:00+09:00",
+    "end": "2026-12-30T16:00:00+09:00",
+    "result": "2026-12-31",
+    "result_how": "お店の公式Xで発表",
+    "buy_start": "2026-12-31",
+    "buy_end": "2027-01-05",
+    "requirement": "福井の店。Googleフォームから応募。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeuc3e1ROOkFW8_B_lyjtPXcyXoTO2G7j4FcaCdrKrz8L9f9Q/viewform",
+    "verified": false
+  },
+  {
+    "id": "tsutaya-fukuitakayanagi-20261228-munikis-zero",
+    "store": "TSUTAYA 福井高柳店",
+    "products": [
+      "ムニキスゼロ"
+    ],
+    "method": "web",
+    "start": "2026-12-28T01:07:00+09:00",
+    "end": "2026-12-30T16:00:00+09:00",
+    "result": "2026-12-31",
+    "result_how": "お店の公式Xで発表",
+    "buy_start": "2026-12-31",
+    "buy_end": "2027-01-05",
+    "requirement": "福井の店。Googleフォームから応募。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeuc3e1ROOkFW8_B_lyjtPXcyXoTO2G7j4FcaCdrKrz8L9f9Q/viewform",
+    "verified": false
+  },
+  {
+    "id": "tsutaya-fukuitakayanagi-20261228-storm-emeralda",
+    "store": "TSUTAYA 福井高柳店",
+    "products": [
+      "ストームエメラルダ"
+    ],
+    "method": "web",
+    "start": "2026-12-28T01:07:00+09:00",
+    "end": "2026-12-30T16:00:00+09:00",
+    "result": "2026-12-31",
+    "result_how": "お店の公式Xで発表",
+    "buy_start": "2026-12-31",
+    "buy_end": "2027-01-05",
+    "requirement": "福井の店。Googleフォームから応募。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeuc3e1ROOkFW8_B_lyjtPXcyXoTO2G7j4FcaCdrKrz8L9f9Q/viewform",
+    "verified": false
   }
 ];
