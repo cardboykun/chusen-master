@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-28T09:00:00+09:00";
+window.SITE_UPDATED = "2026-12-28T11:55:00+09:00";
 window.LOTTERIES = [
   {
     "id": "redhouse-20261228-30th-box",
@@ -4169,6 +4169,24 @@ window.LOTTERIES = [
     "forms": ["box_shrink"],
     "receive": "B",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=gdO89nJLHi",
+    "verified": true
+  },
+  {
+    "id": "cardbox-yokohamahonten-20261228-30th-box",
+    "store": "カードボックス ヨコハマ本店（神奈川）",
+    "products": ["30th CELEBRATION BOX"],
+    "method": "web",
+    "start": "2026-12-28T00:00:00+09:00",
+    "end": "2026-12-31T21:59:00+09:00",
+    "result": "2027-01-01",
+    "result_how": "応募結果の確認ページで確認（お店からの通知はなし）",
+    "buy_start": "2027-01-01",
+    "buy_end": "2027-01-05",
+    "requirement": "1BOXを買う権利の抽選。応募にはカードボックスの会員番号・電話番号・名前が必要。購入のときは会員カード・本人確認書類・当選の確認画面（スクリーンショットは不可）が必要。代理購入はできず、受け取りは店頭のみ",
+    "conditions": ["会員登録", "本人確認"],
+    "forms": ["box_shrink"],
+    "receive": "B",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=Lbv5Cudsm4",
     "verified": true
   },
   {
