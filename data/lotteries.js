@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-29T13:30:00+09:00";
+window.SITE_UPDATED = "2026-12-29T17:35:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -2888,5 +2888,51 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://livepocket.jp/e/2414u",
     "verified": false
+  },
+  {
+    "id": "superkabos-tsuruga-20261229-30th-box",
+    "store": "SuperKaBoS 敦賀店（福井）",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "web",
+    "start": "2026-12-29T10:00:00+09:00",
+    "end": "2027-01-03T22:00:00+09:00",
+    "result": "2027-01-06",
+    "result_how": "応募結果確認ページで確認（通知なし）",
+    "buy_start": "2027-01-08T00:00:00+09:00",
+    "buy_end": "2027-01-10T21:00:00+09:00",
+    "requirement": "福井・敦賀店の店頭受け取り。1BOX 7,200円。1人1商品・1口まで。購入時は顔写真付きの本人確認書類が必要",
+    "note": "当選発表は1/6〜1/7予定",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=6L8nYXeTfB",
+    "verified": true
+  },
+  {
+    "id": "superkabos-tsuruga-20261229-hadou-seeker",
+    "store": "SuperKaBoS 敦賀店（福井）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-29T10:00:00+09:00",
+    "end": "2027-01-03T22:00:00+09:00",
+    "result": "2027-01-06",
+    "result_how": "応募結果確認ページで確認（通知なし）",
+    "buy_start": "2027-01-08T00:00:00+09:00",
+    "buy_end": "2027-01-10T21:00:00+09:00",
+    "requirement": "福井・敦賀店の店頭受け取り。1BOX 6,000円。1人1商品・1口まで。購入時は顔写真付きの本人確認書類が必要",
+    "note": "当選発表は1/6〜1/7予定",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=6L8nYXeTfB",
+    "verified": true
   }
 ];
