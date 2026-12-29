@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-29T12:30:00+09:00";
+window.SITE_UPDATED = "2026-12-29T13:05:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -2840,6 +2840,29 @@ window.LOTTERIES = [
     ],
     "receive": "A",
     "url": null,
+    "verified": false
+  },
+  {
+    "id": "surugaya-takatsuki-20261228-30th-box",
+    "store": "駿河屋 高槻トレカ館（大阪）",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "web",
+    "start": "2026-12-28T15:30:00+09:00",
+    "end": "2027-01-03T23:59:00+09:00",
+    "result": "2027-01-04",
+    "result_how": "LivePocketで確認（1/4以降）",
+    "buy_start": "2027-01-08T13:00:00+09:00",
+    "buy_end": "2027-01-11T18:59:00+09:00",
+    "requirement": "大阪の店舗受け取り（発送なし）。LivePocketで応募（会員登録が必要・無料）。1人1回、1BOX 7,200円（税込）。購入時は本人確認とQRコードの提示が必要で、代理購入は不可",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [],
+    "receive": "C",
+    "url": "https://livepocket.jp/e/2414u",
     "verified": false
   }
 ];
