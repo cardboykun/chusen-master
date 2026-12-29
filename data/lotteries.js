@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-29T17:35:00+09:00";
+window.SITE_UPDATED = "2026-12-29T17:40:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -2934,5 +2934,27 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://shoplottery.e-starbox.com/lottery/entry?code=6L8nYXeTfB",
     "verified": true
+  },
+  {
+    "id": "dmmmyca-20261229-terastal-fes-ex",
+    "store": "DMMマイカ",
+    "products": [
+      "テラスタルフェスex"
+    ],
+    "method": "web",
+    "start": null,
+    "end": "2026-12-31T23:59:00+09:00",
+    "result": "2027-01-04",
+    "result_how": "メールで順次連絡",
+    "requirement": "DMMマイカの年末特別企画で、テラスタルフェスexのBOXを1円で買える抽選販売。応募できるのはDMMマイカ会員。受け取りは郵送。当選発表は1/4以降に順次メールで。くわしい条件はお店のページで確認",
+    "conditions": [
+      "会員登録"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://myca.dmm.com/campaign/terastalfes-ex-1yen-2026",
+    "verified": false
   }
 ];
