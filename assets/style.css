@@ -1183,16 +1183,17 @@ a:hover>.ac-eye img{transform:scale(1.04)}
   .ce-grid b{font-size:.78rem}
 }
 
-/* ---------- i-mobile の固定広告（assets/share.js）。左右は本文（幅1080px）の外、下はスマホだけ ---------- */
-.im-side{position:fixed;top:max(72px,calc(50vh - 300px));width:160px;z-index:10}
+/* ---------- i-mobile の固定広告（assets/share.js）。左右は本文（幅1080px）の外、下はスマホとPC ---------- */
+.im-side{position:fixed;top:max(72px,min(calc(50vh - 300px),calc(100vh - 690px)));width:160px;z-index:10}
 .im-side-left{right:calc(50% + 548px)}
 .im-side-right{left:calc(50% + 548px)}
 @media (max-width:1419px),(max-height:679px){.im-side{display:none}}
-@media (max-width:767px){
-  body{padding-bottom:var(--ad-bottom,0px)}
-  .shr-fab{bottom:calc(10px + var(--ad-bottom,0px))}
-  .shr-bar{bottom:calc(52px + var(--ad-bottom,0px))}
-  .shr-toast{bottom:calc(64px + var(--ad-bottom,0px))}
-  .toast{bottom:calc(70px + var(--ad-bottom,0px))}
-}
+body{padding-bottom:var(--ad-bottom,0px)}
+.shr-toast{bottom:calc(64px + var(--ad-bottom,0px))}
+@media (min-width:601px){.shr-fab,.shr-bar{bottom:calc(14px + var(--ad-bottom,0px))}.toast{bottom:calc(18px + var(--ad-bottom,0px))}}
+@media (max-width:600px){.shr-fab{bottom:calc(10px + var(--ad-bottom,0px))}.shr-bar{bottom:calc(52px + var(--ad-bottom,0px))}.toast{bottom:calc(70px + var(--ad-bottom,0px))}}
+.im-pcbottom{position:fixed;left:0;right:0;bottom:0;z-index:99998}
+.im-pcad{display:flex;justify-content:center;background:rgba(0,0,0,.7)}
+.im-close{position:absolute;left:8px;bottom:100%;padding:4px 10px;border:0;border-radius:6px 6px 0 0;background:rgba(0,0,0,.7);color:#fff;font-size:13px;cursor:pointer}
+.im-close[hidden]{display:none}
 @media print{.im-side,.im-bottom{display:none}}

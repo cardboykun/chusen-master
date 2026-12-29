@@ -112,7 +112,7 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 
-/* i-mobile の固定広告（2026-12-29）：広いPCは左右に縦長（160×600）、スマホは下に固定（320×50）。
+/* i-mobile の固定広告（2026-12-29）：広いPCは左右に縦長（160×600）、スマホは下に固定（320×50）、幅768px以上のPCは下にも固定（728×90・閉じるボタンつき）。
    TAGS は管理画面で発行した広告タグそのまま（書き換えない）。本番のドメイン以外ではタグを読まず、位置を確かめる灰色の箱を出す。 */
 (function(){
   var TAGS={
@@ -129,13 +129,17 @@
   <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
   <script>(window.adsbyimobile=window.adsbyimobile||[]).push({pid:85994,mid:600047,asid:1959816,type:"banner",display:"inline",elementid:"im-a9fa603909264a27bd87ac785e8eee15"})</script>
 </div>
-</div></div>`
+</div></div>`,
+    pcbottom:`<div id="im-2ca3255c62e048f6b36aaa650fd19a39">
+  <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+  <script>(window.adsbyimobile=window.adsbyimobile||[]).push({pid:85994,mid:600046,asid:1959876,type:"banner",display:"inline",elementid:"im-2ca3255c62e048f6b36aaa650fd19a39"})</script>
+</div>`
   };
   var live=location.hostname==='chusen-master.com';
   function put(box,key){
     if(live){box.appendChild(document.createRange().createContextualFragment(TAGS[key]));return;}
     var d=document.createElement('div');
-    d.style.cssText=key==='bottom'?'position:fixed;left:0;right:0;bottom:0;height:50px;z-index:99998;background:#999':'width:160px;height:600px;background:#999';
+    d.style.cssText=key==='bottom'?'position:fixed;left:0;right:0;bottom:0;height:50px;z-index:99998;background:#999':key==='pcbottom'?'width:728px;height:90px;background:#999':'width:160px;height:600px;background:#999';
     d.textContent='広告';box.appendChild(d);
   }
   function side(key){
@@ -150,9 +154,25 @@
     /* 広告の高さの分だけ、ページの下と右下のボタンを上にずらす（広告が無ければ0） */
     new ResizeObserver(function(){document.documentElement.style.setProperty('--ad-bottom',bar.offsetHeight+'px')}).observe(bar);
   }
+  /* PCの下固定。タグは中身だけなので、固定する帯と閉じるボタンはこちらで付ける */
+  function pcBottom(){
+    var box=document.createElement('div');
+    box.className='im-bottom im-pcbottom';
+    var x=document.createElement('button');
+    x.type='button';x.className='im-close';x.textContent='× 閉じる';x.hidden=true;
+    var ad=document.createElement('div');ad.className='im-pcad';
+    box.appendChild(x);box.appendChild(ad);document.body.appendChild(box);put(ad,'pcbottom');
+    function height(h){document.documentElement.style.setProperty('--ad-bottom',h+'px')}
+    var ro=window.ResizeObserver&&new ResizeObserver(function(){var h=ad.offsetHeight;x.hidden=!h;height(h)});
+    if(ro)ro.observe(ad);
+    x.addEventListener('click',function(){if(ro)ro.disconnect();box.remove();height(0)});
+  }
   function start(){
-    if(matchMedia('(max-width:767px)').matches)bottom();
-    else if(matchMedia('(min-width:1420px) and (min-height:680px)').matches){side('left');side('right');}
+    if(matchMedia('(max-width:767px)').matches){bottom();return;}
+    var sides=matchMedia('(min-width:1420px) and (min-height:680px)').matches;
+    if(sides){side('left');side('right');}
+    /* 広いPCで高さが足りないときは、左右と重なるので下は出さない（左右の2枠を残す） */
+    if(!sides||matchMedia('(min-height:762px)').matches)pcBottom();
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
