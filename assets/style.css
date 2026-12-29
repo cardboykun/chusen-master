@@ -1182,3 +1182,17 @@ a:hover>.ac-eye img{transform:scale(1.04)}
   .ce-one{grid-template-columns:124px minmax(0,1fr);gap:12px}
   .ce-grid b{font-size:.78rem}
 }
+
+/* ---------- i-mobile の固定広告（assets/share.js）。左右は本文（幅1080px）の外、下はスマホだけ ---------- */
+.im-side{position:fixed;top:max(72px,calc(50vh - 300px));width:160px;z-index:10}
+.im-side-left{right:calc(50% + 548px)}
+.im-side-right{left:calc(50% + 548px)}
+@media (max-width:1419px),(max-height:679px){.im-side{display:none}}
+@media (max-width:767px){
+  body{padding-bottom:var(--ad-bottom,0px)}
+  .shr-fab{bottom:calc(10px + var(--ad-bottom,0px))}
+  .shr-bar{bottom:calc(52px + var(--ad-bottom,0px))}
+  .shr-toast{bottom:calc(64px + var(--ad-bottom,0px))}
+  .toast{bottom:calc(70px + var(--ad-bottom,0px))}
+}
+@media print{.im-side,.im-bottom{display:none}}

@@ -111,3 +111,48 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
+
+/* i-mobile の固定広告（2026-12-29）：広いPCは左右に縦長（160×600）、スマホは下に固定（320×50）。
+   TAGS は管理画面で発行した広告タグそのまま（書き換えない）。本番のドメイン以外ではタグを読まず、位置を確かめる灰色の箱を出す。 */
+(function(){
+  var TAGS={
+    left:`<div id="im-b0c8a41ae32244afa0e4ce696668aa9c">
+  <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+  <script>(window.adsbyimobile=window.adsbyimobile||[]).push({pid:85994,mid:600046,asid:1959817,type:"banner",display:"inline",elementid:"im-b0c8a41ae32244afa0e4ce696668aa9c"})</script>
+</div>`,
+    right:`<div id="im-b9f8b43f49304a1a8ddf2c3ea25bf504">
+  <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+  <script>(window.adsbyimobile=window.adsbyimobile||[]).push({pid:85994,mid:600046,asid:1959818,type:"banner",display:"inline",elementid:"im-b9f8b43f49304a1a8ddf2c3ea25bf504"})</script>
+</div>`,
+    bottom:`<div style="position:fixed; bottom:0;left:0;right:0;width:100%;background: rgba(0, 0, 0, 0.7); z-index:99998;text-align:center;transform:translate3d(0, 0, 0);"><div style="margin:auto;z-index:99999;" >
+<div id="im-a9fa603909264a27bd87ac785e8eee15">
+  <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+  <script>(window.adsbyimobile=window.adsbyimobile||[]).push({pid:85994,mid:600047,asid:1959816,type:"banner",display:"inline",elementid:"im-a9fa603909264a27bd87ac785e8eee15"})</script>
+</div>
+</div></div>`
+  };
+  var live=location.hostname==='chusen-master.com';
+  function put(box,key){
+    if(live){box.appendChild(document.createRange().createContextualFragment(TAGS[key]));return;}
+    var d=document.createElement('div');
+    d.style.cssText=key==='bottom'?'position:fixed;left:0;right:0;bottom:0;height:50px;z-index:99998;background:#999':'width:160px;height:600px;background:#999';
+    d.textContent='広告';box.appendChild(d);
+  }
+  function side(key){
+    var box=document.createElement('aside');
+    box.className='im-side im-side-'+key;document.body.appendChild(box);put(box,key);
+  }
+  function bottom(){
+    var box=document.createElement('div');
+    box.className='im-bottom';document.body.appendChild(box);put(box,'bottom');
+    var bar=box.firstElementChild;
+    if(!bar||!window.ResizeObserver)return;
+    /* 広告の高さの分だけ、ページの下と右下のボタンを上にずらす（広告が無ければ0） */
+    new ResizeObserver(function(){document.documentElement.style.setProperty('--ad-bottom',bar.offsetHeight+'px')}).observe(bar);
+  }
+  function start(){
+    if(matchMedia('(max-width:767px)').matches)bottom();
+    else if(matchMedia('(min-width:1420px) and (min-height:680px)').matches){side('left');side('right');}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
