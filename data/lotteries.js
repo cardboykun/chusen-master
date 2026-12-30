@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-29T17:40:00+09:00";
+window.SITE_UPDATED = "2026-12-30T12:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -518,86 +518,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "ganryu-akihabara-20261219-mega-symphonia",
-    "store": "Ganryu秋葉原店",
-    "products": [
-      "メガシンフォニア"
-    ],
-    "method": "store",
-    "start": "2026-12-19T10:00:00+09:00",
-    "end": "2026-12-22T20:59:00+09:00",
-    "result": "2026-12-23",
-    "result_how": "当選者のみ応募時のメールアドレスに連絡（12月23日12時以降に抽選）",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-27",
-    "requirement": "秋葉原店の店頭に掲示される二次元コードから応募。お1人様1回・対象6アイテムの中から1アイテムのみ。メールで当選連絡（当選者のみ）。くわしい条件はお店で確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "B",
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "ganryu-akihabara-20261219-mega-brave",
-    "store": "Ganryu秋葉原店",
-    "products": [
-      "メガブレイブ"
-    ],
-    "method": "store",
-    "start": "2026-12-19T10:00:00+09:00",
-    "end": "2026-12-22T20:59:00+09:00",
-    "result": "2026-12-23",
-    "result_how": "当選者のみ応募時のメールアドレスに連絡（12月23日12時以降に抽選）",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-27",
-    "requirement": "秋葉原店の店頭に掲示される二次元コードから応募。お1人様1回・対象6アイテムの中から1アイテムのみ。メールで当選連絡（当選者のみ）。くわしい条件はお店で確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "B",
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "ganryu-akihabara-20261219-mega-dream-ex",
-    "store": "Ganryu秋葉原店",
-    "products": [
-      "MEGAドリームex"
-    ],
-    "method": "store",
-    "start": "2026-12-19T10:00:00+09:00",
-    "end": "2026-12-22T20:59:00+09:00",
-    "result": "2026-12-23",
-    "result_how": "当選者のみ応募時のメールアドレスに連絡（12月23日12時以降に抽選）",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-27",
-    "requirement": "秋葉原店の店頭に掲示される二次元コードから応募。お1人様1回・対象6アイテムの中から1アイテムのみ。メールで当選連絡（当選者のみ）。くわしい条件はお店で確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "B",
-    "url": null,
-    "verified": false
-  },
-  {
-    "id": "ganryu-akihabara-20261219-30th",
-    "store": "Ganryu秋葉原店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": "2026-12-19T10:00:00+09:00",
-    "end": "2026-12-22T20:59:00+09:00",
-    "result": "2026-12-23",
-    "result_how": "当選者のみ応募時のメールアドレスに連絡（12月23日12時以降に抽選）",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-27",
-    "requirement": "秋葉原店の店頭に掲示される二次元コードから応募。お1人様1回・対象6アイテムの中から1アイテムのみ。メールで当選連絡（当選者のみ）。くわしい条件はお店で確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "B",
-    "url": null,
-    "verified": false
-  },
-  {
     "id": "eightman-20261216-30th-box",
     "store": "カードショップ エイトマン通販部",
     "products": [
@@ -689,24 +609,6 @@ window.LOTTERIES = [
     "receive": "B",
     "url": "https://x.com/bomoazutoreka/status/2133040642360271048",
     "verified": true
-  },
-  {
-    "id": "carderia-ikebukuro-20261215",
-    "store": "カーデリア池袋店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-22T23:59:00+09:00",
-    "requirement": "店舗の X 投稿から応募する抽選販売。応募は12月22日(火)まで。",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://x.com/carderia_ikb/status/2132750004419018811",
-    "verified": false
   },
   {
     "id": "oretan-20261226",
@@ -1445,31 +1347,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "gameplaza-genki-20261219",
-    "store": "ゲームプラザ元気",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-19T12:00:00+09:00",
-    "end": "2026-12-22T23:59:00+09:00",
-    "result": "2026-12-23",
-    "result_how": "当選者だけにメールで連絡（12/23以降）",
-    "requirement": "滋賀県大津市のお店の抽選で、応募フォームから申し込む。1BOX（20パック・税込7,200円）・1人（1家族）1回・1BOXまで。お店での受け取りのみ。受け取りには顔写真つきの身分証が必要で、BOX はシュリンクを外して渡される",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "C",
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc2RQot1oBKDr97z_2wDn8PpUTzNpyCom6-3jDbaatqc9OAIw/viewform",
-    "verified": true,
-    "buy_start": "2026-12-24",
-    "buy_end": "2026-12-28",
-    "note": "フォームに入れる名前・住所は身分証と同じに。gmail.com からのメールを受け取れるようにしておく"
-  },
-  {
     "id": "redzone-ikebukuro-20261213",
     "store": "レッドゾーン 池袋店",
     "products": [
@@ -1596,28 +1473,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "tsutaya-mitsuyoshi-20260916",
-    "store": "TSUTAYA 光吉店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": "2026-12-16T10:00:00+09:00",
-    "end": "2026-12-22T22:59:00+09:00",
-    "result": "2026-12-25T10:00:00+09:00",
-    "buy_start": "2027-01-01T12:00:00+09:00",
-    "buy_end": "2027-01-05T22:59:00+09:00",
-    "requirement": "大分の店の新春初売りの抽選（LivePocket）。1BOX（20パック・税込7,200円）で1人1回。購入は2027/1/1 12時〜1/5 22:59に店頭で、Vポイントカードの提示が必要。配送はなし",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://livepocket.jp/e/xa2l1",
-    "verified": true
-  },
-  {
     "id": "yellowsubmarine-20261220",
     "store": "イエローサブマリン",
     "products": [
@@ -1643,26 +1498,6 @@ window.LOTTERIES = [
     "url": "https://livepocket.jp/e/5znwl",
     "verified": true,
     "result_how": "当選者に案内メールで連絡"
-  },
-  {
-    "id": "tsutaya-totsuka-20261219-30th-box",
-    "store": "TSUTAYA 戸塚店（店頭QRの抽選）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": "2026-12-19T10:30:00+09:00",
-    "end": "2026-12-22T21:00:00+09:00",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-30",
-    "requirement": "神奈川の店。店頭カウンターのQRコードからLivePocketで申し込む抽選（QRの撮影は禁止）。商品は開封口を開けて渡される",
-    "conditions": [
-      "会員登録"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://x.com/TSUTAYA_Card_tk/status/2134098893470060770",
-    "verified": true
   },
   {
     "id": "dorasuta-20261220-30th-box",
