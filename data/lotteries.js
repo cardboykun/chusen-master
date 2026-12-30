@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-30T12:30:00+09:00";
+window.SITE_UPDATED = "2026-12-30T13:25:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -2790,6 +2790,32 @@ window.LOTTERIES = [
     ],
     "receive": "A",
     "url": "https://myca.dmm.com/campaign/terastalfes-ex-1yen-2026",
+    "verified": false
+  },
+  {
+    "id": "joshin-20270105",
+    "store": "Joshin（ジョーシン）店頭",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "app",
+    "start": "2027-01-05T00:00:00+09:00",
+    "end": "2027-01-07T23:59:00+09:00",
+    "result": "2027-01-09T11:00:00+09:00",
+    "result_how": "店頭に当選番号を掲示",
+    "buy_start": "2027-01-09T11:00:00+09:00",
+    "buy_end": "2027-01-11T23:59:00+09:00",
+    "requirement": "ジョーシンアプリ会員のゴールドスマイルランク以上（申込時のランク）が対象。1人1回・20パックまで。シュリンクは外して販売。購入時は抽選申込票と申込時の携帯端末が必要で、申込した店舗でのみ購入できる",
+    "note": "1人1回まで（重複は無効）",
+    "conditions": [
+      "アプリ",
+      "会員登録"
+    ],
+    "forms": [
+      "pack"
+    ],
+    "receive": "A",
+    "url": null,
     "verified": false
   }
 ];
