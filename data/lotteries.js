@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-30T13:25:00+09:00";
+window.SITE_UPDATED = "2026-12-31T12:05:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -2817,5 +2817,55 @@ window.LOTTERIES = [
     "receive": "A",
     "url": null,
     "verified": false
+  },
+  {
+    "id": "geowasse-20261231-30th-box",
+    "store": "SuperKaBoS+ゲオwasse店（福井）",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "web",
+    "start": "2026-12-31T11:00:00+09:00",
+    "end": "2027-01-04T23:59:00+09:00",
+    "result": "2027-01-06",
+    "result_how": "応募結果確認ページで自分で確認（夕方頃予定）",
+    "buy_start": "2027-01-09T00:00:00+09:00",
+    "buy_end": "2027-01-11T23:59:00+09:00",
+    "requirement": "1BOXの抽選販売。1人1回まで。本人確認書類と同じ氏名・電話番号で応募し、当選後は本人が来店して購入（運転免許証・マイナンバーカード・在留カードのみ可）",
+    "note": "1人1回まで（重複は無効）",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "C",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=KZsflak4QL",
+    "verified": true
+  },
+  {
+    "id": "geowasse-20261231-hadou-seeker",
+    "store": "SuperKaBoS+ゲオwasse店（福井）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2026-12-31T11:00:00+09:00",
+    "end": "2027-01-04T23:59:00+09:00",
+    "result": "2027-01-06",
+    "result_how": "応募結果確認ページで自分で確認（夕方頃予定）",
+    "buy_start": "2027-01-09T00:00:00+09:00",
+    "buy_end": "2027-01-11T23:59:00+09:00",
+    "requirement": "1BOXの抽選販売。1人1回まで。本人確認書類と同じ氏名・電話番号で応募し、当選後は本人が来店して購入（運転免許証・マイナンバーカード・在留カードのみ可）",
+    "note": "1人1回まで（重複は無効）",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "C",
+    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=KZsflak4QL",
+    "verified": true
   }
 ];
