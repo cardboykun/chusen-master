@@ -1,4 +1,4 @@
-/* 抽選マスター — スタイル
+/* じずじず情報局 — スタイル
    デザインの方針：パック・カードの形をCSSだけで表現する。ポケモンのキャラクター・ロゴ・マーク・公式画像は一切使わない。
    2026-12-03 から白ベース（ファイルの最後の「白ベースのデザイン」が上の指定を上書きする。ダークモードは端末の設定にあわせる）。 */
 
@@ -1197,3 +1197,5 @@ body{padding-bottom:var(--ad-bottom,0px)}
 .im-close{position:absolute;left:8px;bottom:100%;padding:4px 10px;border:0;border-radius:6px 6px 0 0;background:rgba(0,0,0,.7);color:#fff;font-size:13px;cursor:pointer}
 .im-close[hidden]{display:none}
 @media print{.im-side,.im-bottom{display:none}}
+/* 名前を変えた案内（2026-12-31〜。なじんだら（2027年4月ごろ）この2行を消す） */
+html:lang(ja) .logo-text::after{content:"旧：抽選マスター";display:block;font-size:.58rem;font-weight:700;line-height:1.1;color:#6b6b73;white-space:nowrap}
