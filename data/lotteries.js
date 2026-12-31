@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2026-12-31T12:05:00+09:00";
+window.SITE_UPDATED = "2026-12-31T12:20:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -320,26 +320,6 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "cardlabo-nipponbashi-20261223",
-    "store": "カードラボ 大阪日本橋店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24",
-    "result_how": "12/24にDMで連絡",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-31",
-    "requirement": "大阪府のカードラボ大阪日本橋店の抽選販売。応募は店の公式Xの告知投稿から。くわしい条件はお店のページで確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/nipponbashi_lab/status/2135626828991926542",
-    "verified": false
-  },
-  {
     "id": "tsutaya-fuchu-ekimae-20261224",
     "store": "TSUTAYA 府中駅前店",
     "products": [
@@ -398,56 +378,6 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://x.com/fktenjin_labo/status/2135346453761675288",
     "verified": false
-  },
-  {
-    "id": "cardlabo-hiroshima-20261221",
-    "store": "カードラボ 広島店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24",
-    "result_how": "X のDMで連絡（12/24〜12/25）",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-31",
-    "requirement": "店の公式Xをフォローして、対象の投稿をリポストして応募。1人20パック（1BOX分）まで、バラパックでの受け渡し。購入時に顔写真つきの本人確認書類が必要。DMを受け取れる設定にしておく",
-    "conditions": [
-      "SNS",
-      "本人確認"
-    ],
-    "forms": [
-      "pack"
-    ],
-    "receive": "C",
-    "url": "https://www.c-labo.jp/blog/621589/",
-    "verified": true
-  },
-  {
-    "id": "cardlabo-okayamanishi-20261222",
-    "store": "カードラボ 岡山西口店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24",
-    "result_how": "X のDMで連絡（12/24〜12/25）",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-31",
-    "requirement": "店の公式Xをフォローして、対象の投稿をリポストして応募。1人20パック（1BOX分）まで、バラパックでの受け渡し。購入時に顔写真つきの本人確認書類が必要。DMを受け取れる設定にしておく",
-    "conditions": [
-      "SNS",
-      "本人確認"
-    ],
-    "forms": [
-      "pack"
-    ],
-    "receive": "C",
-    "url": "https://www.c-labo.jp/shop/okayamanishi/blog/633662/",
-    "verified": true
   },
   {
     "id": "bookoff-aeonmallnarita-20261221-30th-premium-deck",
@@ -1324,51 +1254,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "gangi-20261217",
-    "store": "ガンギ HOBBY SHOP（通販）",
-    "products": [
-      "黒炎の支配者"
-    ],
-    "method": "web",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": "2026-12-23T23:59:00+09:00",
-    "result_how": "当選者だけにメールで連絡",
-    "requirement": "ガンギ HOBBY SHOPの会員限定。公式X（@MS_GANGI）のフォローと対象ポストのリポストをして、ページ内のエントリーフォームから応募。1人1BOXまで（5,400円＋送料）",
-    "note": "当選メールの専用ページから期日内に注文しないとキャンセル",
-    "conditions": [
-      "会員登録",
-      "SNS"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": "https://www.gangi.co.jp/blog/drawsale-732",
-    "verified": true
-  },
-  {
-    "id": "redzone-ikebukuro-20261213",
-    "store": "レッドゾーン 池袋店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": "2026-12-13T14:37:00+09:00",
-    "end": "2026-12-23T17:00:00+09:00",
-    "result": "2026-12-25",
-    "result_how": "当選者のみX（Twitter）のDMで連絡",
-    "buy_start": "2026-12-25",
-    "buy_end": "2027-01-31",
-    "requirement": "東京・池袋の店。お店のXアカウントをフォローして、告知の投稿をリポストして応募する未開封BOXの定価抽選販売。当選者にだけDMで連絡が来る",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://x.com/Redzone_Ike/status/2131964841263018183",
-    "verified": true
-  },
-  {
     "id": "tsutaya-hiratsuka-20261214-30th-box",
     "store": "TSUTAYA Trading Card 平塚",
     "products": [
@@ -1449,77 +1334,6 @@ window.LOTTERIES = [
     "receive": "A",
     "url": "https://x.com/supportchance2/status/2132420033297150150",
     "verified": true
-  },
-  {
-    "id": "cardlabo-akiba-gamers-b1-20261216-30th-box",
-    "store": "カードラボ AKIHABARAゲーマーズB1店（東京）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": "2026-12-16T16:46:00+09:00",
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24T18:00:00+09:00",
-    "result_how": "X で画像発表",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-29",
-    "requirement": "店舗に来店できる人だけが応募できる。BOX はレジで開封し、パックのみ渡し。購入ルールを守れる人のみ",
-    "conditions": [],
-    "forms": [
-      "pack"
-    ],
-    "receive": "B",
-    "url": "https://x.com/gm_b1xxx/status/2133102728109027512",
-    "verified": true
-  },
-  {
-    "id": "yellowsubmarine-20261220",
-    "store": "イエローサブマリン",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-20T09:00:00+09:00",
-    "end": "2026-12-23T20:05:00+09:00",
-    "result": "2026-12-28",
-    "buy_start": "2026-12-28",
-    "buy_end": "2026-12-31",
-    "note": "1人1回まで・購入は1人2BOXまで",
-    "requirement": "LivePocketから応募・1人1回まで。過去に購入権に当選して購入済みの方は応募不可。当選後はマイナンバーカードの提示が必要。新規の方は300円以上のレシートが必要",
-    "conditions": [
-      "会員登録",
-      "本人確認",
-      "その他"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": "https://livepocket.jp/e/5znwl",
-    "verified": true,
-    "result_how": "当選者に案内メールで連絡"
-  },
-  {
-    "id": "dorasuta-20261220-30th-box",
-    "store": "ドラゴンスター",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-20T22:00:00+09:00",
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-25",
-    "buy_start": "2026-12-27",
-    "buy_end": "2026-12-29",
-    "requirement": "ドラゴンスターのモバイル会員限定。メンバーサービスの抽選申込ページから応募。1人1アカウントまで、1BOX 7,200円（税込）。店頭販売のみで発送なし。購入時に身分証明書で本人確認",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "A",
-    "url": "https://dorasuta.membercard.jp/lottery",
-    "verified": false
   },
   {
     "id": "tierone-20261220-30th",
@@ -1838,86 +1652,6 @@ window.LOTTERIES = [
     ]
   },
   {
-    "id": "cardlabo-kokura-20261221",
-    "store": "カードラボ 小倉店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24",
-    "result_how": "12/24〜12/25にDMで連絡",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-31",
-    "requirement": "福岡県のカードラボ小倉店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/kokuralabo/status/2134964036471324840",
-    "verified": false
-  },
-  {
-    "id": "cardlabo-kumamoto-20261221",
-    "store": "カードラボ 熊本店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24",
-    "result_how": "12/24〜12/25にDMで連絡",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-31",
-    "requirement": "熊本県のカードラボ熊本店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/kumamoto_clabo/status/2134937529191448642",
-    "verified": false
-  },
-  {
-    "id": "cardlabo-oita-20261221",
-    "store": "カードラボ 大分店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24",
-    "result_how": "12/24〜12/25にDMで連絡",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-31",
-    "requirement": "大分県のカードラボ大分店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/oita_labo/status/2134972764595642613",
-    "verified": false
-  },
-  {
-    "id": "cardlabo-kagoshima-20261221",
-    "store": "カードラボ 鹿児島店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24",
-    "result_how": "12/24〜12/25にDMで連絡",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-31",
-    "requirement": "鹿児島県のカードラボ鹿児島店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/kagoshima_clabo/status/2134955462512828856",
-    "verified": false
-  },
-  {
     "id": "kiddyland-kichijoji-20261222-30th-box",
     "store": "キデイランド 吉祥寺店",
     "products": [
@@ -1967,90 +1701,6 @@ window.LOTTERIES = [
     ],
     "receive": "B",
     "url": "https://livepocket.jp/e/op4eg",
-    "verified": true
-  },
-  {
-    "id": "girafull-20261222-30th-box",
-    "store": "GIRAFULL 各店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-22T12:00:00+09:00",
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-25",
-    "buy_start": "2026-12-27",
-    "buy_end": "2026-12-29",
-    "requirement": "なんば・オタロード・京都・広島・名古屋大須の5店舗が対象（再入荷分）。LivePocketで応募、1人1BOXまで。当選したら購入期間内に来店して購入（期間の延長・郵送は不可）。購入時に写真付きの身分証での本人確認あり。当選発表は12/25までで、当日までに通知がなければ落選",
-    "note": "1人1BOXまで・店頭受け取りのみ",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://livepocket.jp/p/puf0p",
-    "verified": true
-  },
-  {
-    "id": "cardlabo-namba-20261222-30th-box",
-    "store": "カードラボ なんば店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24",
-    "result_how": "DMで連絡",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-31",
-    "requirement": "大阪府のカードラボなんば店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/namba_clabo/status/2135238090952491391",
-    "verified": false
-  },
-  {
-    "id": "cardlabo-otaroad-20261222-30th-box",
-    "store": "カードラボ オタロード本店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24",
-    "result_how": "DMで連絡",
-    "buy_start": "2026-12-25",
-    "buy_end": "2026-12-31",
-    "requirement": "大阪府のカードラボ オタロード本店の抽選販売。応募は店の公式Xの告知投稿から。当選者にはDMで連絡。くわしい条件はお店のページで確認",
-    "conditions": null,
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/otaro_labo/status/2135309830701334551",
-    "verified": false
-  },
-  {
-    "id": "cardlabo-namba-20261222-30th-cardset",
-    "store": "カードラボ 販売買取センターNAMBA店",
-    "products": [
-      "30th CELEBRATION カードセット"
-    ],
-    "method": "x",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": "2026-12-23T23:59:00+09:00",
-    "result": "2026-12-24",
-    "result_how": "DMで連絡（12/24〜12/25）",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-31",
-    "requirement": "9種セットの抽選販売。応募は店舗の X の告知投稿から。当選者にはDMで連絡。くわしい条件はお店の投稿で確認",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": "https://x.com/nanba2_labo/status/2135242918218895688",
     "verified": true
   },
   {
@@ -2118,7 +1768,9 @@ window.LOTTERIES = [
       "本人確認",
       "その他"
     ],
-    "forms": [],
+    "forms": [
+      "box_shrink"
+    ],
     "receive": "B",
     "url": "https://livepocket.jp/e/h_s-u",
     "verified": true
@@ -2501,7 +2153,9 @@ window.LOTTERIES = [
     "buy_end": "2027-01-03",
     "requirement": "店頭の二次元コードから応募。お1人様1回・1BOXのみ（7,200円・税込）。お1人様1回まで（重複応募は無効）。WonderGOO の奥州水沢店・瑞江店・下瀬谷店・名古屋大須店は対象外。くわしい条件はお店のページで確認",
     "conditions": null,
-    "forms": [],
+    "forms": [
+      "box_shrink"
+    ],
     "receive": "A",
     "url": null,
     "verified": false
