@@ -1199,3 +1199,6 @@ body{padding-bottom:var(--ad-bottom,0px)}
 @media print{.im-side,.im-bottom{display:none}}
 /* 名前を変えた案内（2026-12-31〜。なじんだら（2027年4月ごろ）この2行を消す） */
 html:lang(ja) .logo-text::after{content:"旧：抽選マスター";display:block;font-size:.58rem;font-weight:700;line-height:1.1;color:#6b6b73;white-space:nowrap}
+/* 優勝デッキのまとめの過去の週（押すと開く） */
+.week-fold{margin:12px 0;border:1px solid var(--line);border-radius:8px;background:#fff;padding:0 12px}
+.week-fold>summary{cursor:pointer;padding:14px 0;font-weight:700}
