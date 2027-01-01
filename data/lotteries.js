@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2027-01-01T12:30:00+09:00";
+window.SITE_UPDATED = "2027-01-01T16:32:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -2340,5 +2340,31 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://x.com/tsutaya_natsume/status/2138787321117847974",
     "verified": false
+  },
+  {
+    "id": "hareruya2-20270101-hadou-seeker",
+    "store": "晴れる屋2（通販）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2027-01-01T15:00:00+09:00",
+    "end": "2027-01-06T15:00:00+09:00",
+    "result": "2027-01-12",
+    "result_how": "購入案内がメールで届く",
+    "buy_start": "2027-01-12",
+    "buy_end": "2027-01-15T15:00:00+09:00",
+    "requirement": "晴れる屋2のLINE会員登録とLivePocketアカウントが必要。当選者は1BOX（税込6,000円・別途送料）を購入。店頭受け取りは不可で、発送は1月20日から順次",
+    "note": "1人1回まで",
+    "conditions": [
+      "会員登録",
+      "アプリ"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "url": "https://livepocket.jp/e/3p59a",
+    "verified": true
   }
 ];
