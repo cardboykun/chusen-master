@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2027-01-01T10:00:00+09:00";
+window.SITE_UPDATED = "2027-01-01T12:05:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -1746,6 +1746,29 @@ window.LOTTERIES = [
     "receive": "A",
     "result": "2026-12-30",
     "url": "https://myca.dmm.com/campaign/30th-celebration-box-ekyc",
+    "verified": false
+  },
+  {
+    "id": "dmmmyca-20270101-30th-box",
+    "store": "DMMマイカ",
+    "products": [
+      "30th CELEBRATION BOX"
+    ],
+    "method": "web",
+    "start": "2027-01-01T12:00:00+09:00",
+    "end": "2027-01-07T23:59:00+09:00",
+    "requirement": "DMMマイカの抽選販売。DMMマイカの会員登録が必要で、1人1回まで、本人のみ購入できる。くわしい条件はお店のページで確認",
+    "conditions": [
+      "会員登録",
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "A",
+    "result": "2027-01-08",
+    "note": "1人1回まで",
+    "url": "https://myca.dmm.com/campaign/newyear-30th-celebration-2027",
     "verified": false
   },
   {
