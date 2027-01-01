@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2027-01-01T16:32:00+09:00";
+window.SITE_UPDATED = "2027-01-01T23:20:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -2366,5 +2366,105 @@ window.LOTTERIES = [
     "receive": "A",
     "url": "https://livepocket.jp/e/3p59a",
     "verified": true
+  },
+  {
+    "id": "cardlabo-fukuokatenjin-20270101-30th",
+    "store": "カードラボ 福岡天神店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2027-01-04T23:59:00+09:00",
+    "result": "2027-01-05",
+    "result_how": "1/5〜1/7 DMで連絡",
+    "buy_start": "2027-01-08",
+    "buy_end": "2027-01-14",
+    "requirement": "応募はお店のXの告知投稿から。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/fktenjin_labo/status/2138959720329441400",
+    "verified": false
+  },
+  {
+    "id": "cardlabo-kokura-20270101-30th",
+    "store": "カードラボ 小倉店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2027-01-04T23:59:00+09:00",
+    "result": "2027-01-05",
+    "result_how": "1/5〜1/7 DMで連絡",
+    "buy_start": "2027-01-08",
+    "buy_end": "2027-01-14",
+    "requirement": "応募はお店のXの告知投稿から。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/kokuralabo/status/2138944083473428675",
+    "verified": false
+  },
+  {
+    "id": "cardlabo-hiroshima-20270101-30th",
+    "store": "カードラボ 広島店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2027-01-04T23:59:00+09:00",
+    "result": "2027-01-05",
+    "result_how": "1/5〜1/7 DMで連絡",
+    "buy_start": "2027-01-08",
+    "buy_end": "2027-01-14",
+    "requirement": "応募はお店のXの告知投稿から。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/hiroshimalabo/status/2138948579930890513",
+    "verified": false
+  },
+  {
+    "id": "cardlabo-oita-20270101-30th",
+    "store": "カードラボ 大分店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2027-01-04T23:59:00+09:00",
+    "result": "2027-01-05",
+    "result_how": "1/5〜1/7 DMで連絡",
+    "buy_start": "2027-01-08",
+    "buy_end": "2027-01-14",
+    "requirement": "応募はお店のXの告知投稿から。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/oita_labo/status/2138945918875693427",
+    "verified": false
+  },
+  {
+    "id": "cardlabo-okayamanishiguchi-20270101-30th",
+    "store": "カードラボ 岡山西口店",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": null,
+    "end": "2027-01-04T23:59:00+09:00",
+    "result": "2027-01-05",
+    "result_how": "1/5〜1/7 DMで連絡",
+    "buy_start": "2027-01-08",
+    "buy_end": "2027-01-14",
+    "requirement": "応募はお店のXの告知投稿から。くわしい条件はお店のページで確認",
+    "conditions": null,
+    "forms": [],
+    "receive": "C",
+    "url": "https://x.com/okayama_clabo/status/2138984470493737078",
+    "verified": false
   }
 ];
