@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2027-01-01T23:20:00+09:00";
+window.SITE_UPDATED = "2027-01-02T10:35:00+09:00";
 window.LOTTERIES = [
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
@@ -2466,5 +2466,57 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://x.com/okayama_clabo/status/2138984470493737078",
     "verified": false
+  },
+  {
+    "id": "pokemoncardlounge-20270102-ninja-spinner",
+    "store": "ポケモンカードラウンジ（SHIBUYA TSUTAYA）",
+    "products": [
+      "ニンジャスピナー"
+    ],
+    "method": "web",
+    "start": "2027-01-02T10:00:00+09:00",
+    "end": "2027-01-04T23:59:00+09:00",
+    "result": "2027-01-11",
+    "result_how": "1/11 18時以降に順次発表",
+    "buy_start": "2027-01-15",
+    "buy_end": "2027-01-21",
+    "requirement": "CLOUD PASSから受取日と数量（1〜2BOX）を選んで応募。1BOX 6,000円。受け取りはSHIBUYA TSUTAYA 5階のラウンジ店頭のみ。顔写真付き本人確認書類が必要、支払いはキャッシュレスのみ",
+    "note": "1人1回まで",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "B",
+    "url": "https://cloud-pass.jp/pr/ddfffb73ca347cbe3281d0cfa89a31e277362e6eab8002835e7d1f4470ccf32a",
+    "same_page": true,
+    "verified": true
+  },
+  {
+    "id": "pokemoncardlounge-20270102-hadou-seeker",
+    "store": "ポケモンカードラウンジ（SHIBUYA TSUTAYA）",
+    "products": [
+      "ハドウシーカー"
+    ],
+    "method": "web",
+    "start": "2027-01-02T10:00:00+09:00",
+    "end": "2027-01-04T23:59:00+09:00",
+    "result": "2027-01-11",
+    "result_how": "1/11 18時以降に順次発表",
+    "buy_start": "2027-01-15",
+    "buy_end": "2027-01-21",
+    "requirement": "CLOUD PASSから受取日と数量（1〜2BOX）を選んで応募。1BOX 6,000円。受け取りはSHIBUYA TSUTAYA 5階のラウンジ店頭のみ。顔写真付き本人確認書類が必要、支払いはキャッシュレスのみ",
+    "note": "1人1回まで",
+    "conditions": [
+      "本人確認"
+    ],
+    "forms": [
+      "box_shrink"
+    ],
+    "receive": "B",
+    "url": "https://cloud-pass.jp/pr/ddfffb73ca347cbe3281d0cfa89a31e277362e6eab8002835e7d1f4470ccf32a",
+    "same_page": true,
+    "verified": true
   }
 ];
