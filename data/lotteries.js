@@ -9,8 +9,33 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2027-01-02T10:45:00+09:00";
+window.SITE_UPDATED = "2027-01-02T11:10:00+09:00";
 window.LOTTERIES = [
+  {
+    "id": "cardlabo-tokorozawa-20270102-30th",
+    "store": "カードラボ 所沢店（埼玉）",
+    "products": [
+      "30th CELEBRATION"
+    ],
+    "method": "x",
+    "start": "2027-01-02T00:00:00+09:00",
+    "end": "2027-01-03T23:59:00+09:00",
+    "requirement": "埼玉県のカードラボ所沢店の抽選販売。店の公式Xをフォローして告知投稿をリポストして応募。1人20パックまで（バラパックのみ・シュリンクや外箱なし）、7,200円（税込）。当選連絡はXのチャットで、購入時に本人確認書類を確認する場合あり。店頭で本人のみ会計できる方限定、代理不可",
+    "result": "2027-01-05",
+    "result_how": "Xのチャットで連絡",
+    "buy_start": "2027-01-09",
+    "buy_end": "2027-01-11",
+    "receive": "B",
+    "conditions": [
+      "SNS",
+      "本人確認"
+    ],
+    "forms": [
+      "pack"
+    ],
+    "url": "https://x.com/tokorozawa_clab/status/2139171939453485187",
+    "verified": false
+  },
   {
     "id": "kiddyland-futakotamagawa-20261228-hadou-seeker",
     "store": "キデイランド 二子玉川店",
