@@ -9,7 +9,7 @@
 // result_how: 結果の確認方法（任意）。例「当選者だけにメールで連絡」。不明なら書かない
 // receive: 当選後の受け取り（任意）。A = 郵送・配送（郵送と店舗を選べる／全国チェーン・複数地域の店から選ぶ／コンビニ受け取りも含む）、B = 関東の店舗だけ（東京・神奈川・埼玉・千葉・茨城）、C = それ以外の地域の店舗だけ。分からなければ書かない
 // forms: 販売形態。[] = 不明。値は box_shrink / box_noshrink / box_noperi / pack / set
-window.SITE_UPDATED = "2027-01-02T11:10:00+09:00";
+window.SITE_UPDATED = "2027-01-02T12:30:00+09:00";
 window.LOTTERIES = [
   {
     "id": "cardlabo-tokorozawa-20270102-30th",
@@ -236,29 +236,6 @@ window.LOTTERIES = [
     "verified": true
   },
   {
-    "id": "rirai-20261224-30th-5pack",
-    "store": "カードゲームショップ りらい（福島）",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-25T23:59:00+09:00",
-    "result": "2026-12-26T11:00:00+09:00",
-    "result_how": "DMで連絡",
-    "buy_text": "当選発表〜12月27日（日）",
-    "requirement": "30th CELEBRATION（5パック）の抽選販売。お店の公式Xをフォローして、告知投稿をリポスト＆いいねで応募。店頭で商品を受け取れる人が対象。当選者にはDMで連絡",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [
-      "pack"
-    ],
-    "receive": "C",
-    "url": "https://x.com/LitaikaiR/status/2135977570948796709",
-    "verified": false
-  },
-  {
     "id": "rirai-20260108-30th-5pack",
     "store": "カードゲームショップ りらい（福島）",
     "products": [
@@ -281,28 +258,6 @@ window.LOTTERIES = [
     "receive": "C",
     "url": "https://x.com/litaikair/status/2137746923310522455",
     "verified": false
-  },
-  {
-    "id": "water-kashiwa-20261224",
-    "store": "トレカショップ ワーテル 柏駅前店",
-    "products": [
-      "インフェルノX"
-    ],
-    "method": "x",
-    "start": "2026-12-24T12:24:00+09:00",
-    "end": "2026-12-25T12:25:00+09:00",
-    "result": "2026-12-25",
-    "result_how": "メールで連絡",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-28",
-    "requirement": "千葉県のトレカショップ ワーテル柏駅前店の抽選販売（定価・1BOX限定）。お店のXをフォロー＆リポストして応募",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://x.com/TCGSwater/status/2135939521174962185",
-    "verified": true
   },
   {
     "id": "bookoff-aeonkuwana-20261226-30th-box",
@@ -466,31 +421,6 @@ window.LOTTERIES = [
     "result": "2027-01-05",
     "buy_start": "2027-01-08",
     "buy_end": "2027-01-11"
-  },
-  {
-    "id": "cardbox-osaka-20261221-30th-box",
-    "store": "カードボックス オーサカ店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": null,
-    "end": "2026-12-25T23:59:00+09:00",
-    "result": "2026-12-26",
-    "result_how": "応募結果の確認ページで確認（お店からの通知はなし）",
-    "buy_start": "2026-12-26",
-    "buy_end": "2027-01-03",
-    "requirement": "1BOXを買う権利の抽選。応募にはカードボックスの会員番号が必要。購入のときは会員カード・本人確認書類・当選の確認画面（スクリーンショットは不可）が必要。代理購入はできず、受け取りは店頭のみ",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "C",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=TZvg8erUKy",
-    "verified": true
   },
   {
     "id": "cardbox-kyoto-20261223-30th-box",
@@ -954,7 +884,9 @@ window.LOTTERIES = [
       "会員登録",
       "購入実績"
     ],
-    "forms": [],
+    "forms": [
+      "box_shrink"
+    ],
     "receive": "A",
     "url": "https://pokemon.fukufukutoreka.com/lottery/37",
     "verified": true
@@ -975,7 +907,9 @@ window.LOTTERIES = [
       "会員登録",
       "購入実績"
     ],
-    "forms": [],
+    "forms": [
+      "box_shrink"
+    ],
     "receive": "A",
     "url": "https://pokemon.fukufukutoreka.com/lottery/38",
     "verified": true
@@ -996,7 +930,9 @@ window.LOTTERIES = [
       "会員登録",
       "購入実績"
     ],
-    "forms": [],
+    "forms": [
+      "box_shrink"
+    ],
     "receive": "A",
     "url": "https://pokemon.fukufukutoreka.com/lottery/39",
     "verified": true
@@ -1017,7 +953,9 @@ window.LOTTERIES = [
       "会員登録",
       "購入実績"
     ],
-    "forms": [],
+    "forms": [
+      "box_shrink"
+    ],
     "receive": "A",
     "url": "https://pokemon.fukufukutoreka.com/lottery/40",
     "verified": true
@@ -1142,52 +1080,6 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "B",
     "url": "https://x.com/TTChiratsuka/status/2132273788528328707",
-    "verified": true
-  },
-  {
-    "id": "supportchance-nipponbashi-20261218",
-    "store": "サポートチャンス 大阪日本橋本店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-25T20:00:00+09:00",
-    "result": "2026-12-26T19:00:00+09:00",
-    "result_how": "店舗の公式Xで発表",
-    "requirement": "店舗の公式X（@supportchance_）をフォローし、告知投稿をリポスト、リプ欄に「サポチャン」とコメントして応募。定価販売の抽選",
-    "note": "受け取りは店舗か郵送",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [],
-    "receive": "A",
-    "url": "https://x.com/supportchance_/status/2133884779800285316",
-    "verified": true
-  },
-  {
-    "id": "supportchance-otaroad-20261214",
-    "store": "サポートチャンス オタロード店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "x",
-    "start": null,
-    "end": "2026-12-25T20:00:00+09:00",
-    "result": "2026-12-26T19:00:00+09:00",
-    "result_how": "店舗の公式Xで発表",
-    "buy_start": null,
-    "buy_end": null,
-    "requirement": "公式X（@supportchance2）をフォローし、告知投稿をリポスト、コメント欄に「サポチャン」と書いて応募。定価での購入権の抽選。支払いは銀行振込、郵送対応も可",
-    "note": "受け取りは店舗か郵送",
-    "conditions": [
-      "SNS"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": "https://x.com/supportchance2/status/2132420033297150150",
     "verified": true
   },
   {
@@ -1359,30 +1251,6 @@ window.LOTTERIES = [
     "verified": false
   },
   {
-    "id": "biccamera-hiroshimaekimae-20261223",
-    "store": "ビックカメラ 広島駅前店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "store",
-    "start": "2026-12-23T00:00:00+09:00",
-    "end": "2026-12-25T23:59:00+09:00",
-    "result": "2026-12-27",
-    "buy_start": "2026-12-27T00:00:00+09:00",
-    "buy_end": "2026-12-28T23:59:00+09:00",
-    "requirement": "3Fおもちゃコーナーレジで受付。ビックカメラのポイントカード会員（アプリ可）限定で、受付時と受取時にマイナンバーカード実物が必要。2024年12月21日〜2026年12月21日に1回以上の購入履歴が必要。おひとり様1BOXまで。くわしい条件はお店のページで確認",
-    "conditions": [
-      "会員登録",
-      "アプリ",
-      "購入実績",
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "C",
-    "url": null,
-    "verified": false
-  },
-  {
     "store": "MINT GAMES 池袋店",
     "method": "web",
     "start": null,
@@ -1456,55 +1324,6 @@ window.LOTTERIES = [
     "products": [
       "MEGAドリームex"
     ]
-  },
-  {
-    "id": "kiddyland-kichijoji-20261222-30th-box",
-    "store": "キデイランド 吉祥寺店",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-22T10:00:00+09:00",
-    "end": "2026-12-24T23:59:00+09:00",
-    "result": "2026-12-25T18:00:00+09:00",
-    "result_how": "LivePocketからメールで連絡（12/25〜12/30 18時ごろまで）",
-    "buy_start": "2027-01-03",
-    "buy_end": "2027-01-05",
-    "requirement": "東京の店。LivePocket（無料の会員登録、本名・正しい生年月日で）で1人1回応募。1枚の当選で20パック（1BOX）まで、1パック360円（税込）。受け取りは1/3〜1/5に店頭レジで、本人確認書類と当選のチケットが必要。同伴者の購入は不可。BOXはシュリンクを外して渡される",
-    "note": "1人1回・店頭受け取りのみ",
-    "conditions": [
-      "会員登録",
-      "本人確認"
-    ],
-    "forms": [
-      "box_noshrink"
-    ],
-    "receive": "B",
-    "url": "https://livepocket.jp/e/h8sjx",
-    "verified": true
-  },
-  {
-    "id": "aeon-20261224-storm-emeralda",
-    "store": "イオンスタイルオンライン",
-    "products": [
-      "ストームエメラルダ"
-    ],
-    "method": "web",
-    "start": "2026-12-24T11:00:00+09:00",
-    "end": "2026-12-25T23:59:00+09:00",
-    "result": "2027-01-13T12:00:00+09:00",
-    "buy_start": "2027-01-13T12:00:00+09:00",
-    "buy_end": "2027-01-14T23:59:00+09:00",
-    "requirement": "60パックセット（税込11,946円・送料550円）で、お一人さま1回・1点限り。イオンスタイルオンライン会員限定で、支払いは注文者と同じ名義のイオンカードのみ。2027年1月29日以降に順次出荷予定",
-    "conditions": [
-      "会員登録"
-    ],
-    "forms": [
-      "box_shrink"
-    ],
-    "receive": "A",
-    "url": "https://aeonretail.com/Page/k-lottery_oneitem_02.aspx",
-    "verified": false
   },
   {
     "id": "dmmmyca-20261223-30th-box",
@@ -1646,29 +1465,6 @@ window.LOTTERIES = [
     "forms": [],
     "receive": "B",
     "url": "https://x.com/TSUTAYA_Card_tk/status/2135680615228031067",
-    "verified": true
-  },
-  {
-    "id": "bookcenter-edoya-20261223-30th-box",
-    "store": "ブックセンター江戸屋",
-    "products": [
-      "30th CELEBRATION BOX"
-    ],
-    "method": "web",
-    "start": "2026-12-23T21:00:00+09:00",
-    "end": "2026-12-25T21:00:00+09:00",
-    "result": "2026-12-25T21:00:00+09:00",
-    "result_how": "応募結果確認ページで確認（お店からの通知はなし）",
-    "buy_start": "2026-12-26",
-    "buy_end": "2026-12-27",
-    "requirement": "1BOX（税込7,200円）を買う権利の抽選。茨城県八千代町の店舗で受け取り。購入時は現住所の分かる身分証明書と当選画面が必要。お支払いは現金のみ。代理購入・未就学児の応募は不可",
-    "note": "お1人様（1家族）1BOXまで",
-    "conditions": [
-      "本人確認"
-    ],
-    "forms": [],
-    "receive": "B",
-    "url": "https://shoplottery.e-starbox.com/lottery/entry?code=BWLXbTlK1o",
     "verified": true
   },
   {
